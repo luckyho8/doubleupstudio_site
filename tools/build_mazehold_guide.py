@@ -8,6 +8,7 @@ Reads the game repository (read-only) and regenerates the data-driven parts of
   * 16 gate cards   -> <!-- BEGIN guide:gates -->   ... <!-- END guide:gates -->
   * store screenshots -> <!-- BEGIN guide:shots --> ... <!-- END guide:shots -->
   * raid score rule  -> <!-- BEGIN guide:raidrule --> ... <!-- END guide:raidrule -->  (Localization ui.raidRule)
+  * monster tips     -> <!-- BEGIN guide:tips --> ... <!-- END guide:tips -->  (monster.<k>.name + the in-game notice ui.<k>Notice)
 
 Only the text between those markers is replaced; hand-written copy elsewhere
 on the page is left alone. Images are written to assets/img/games/mazehold/.
@@ -162,6 +163,21 @@ def stages_html(lang, loc, stages, waves_per_stage, W):
     return '        <ul class="stage-list">\n' + '\n'.join(items) + '\n        </ul>'
 
 
+# monsters that get an in-game "how to beat it" notice: (monster key, notice key)
+TIPS = [('ironHide', 'ui.ironNotice'), ('slime', 'ui.slimeNotice')]
+
+
+def tips_html(loc):
+    cards = []
+    for k, note in TIPS:
+        lines = '<br />'.join(esc(x) for x in loc[note].split('\n'))
+        cards.append(f'''          <li class="panel mode-card">
+            <h3>{esc(loc[f'monster.{k}.name'])}</h3>
+            <p>{lines}</p>
+          </li>''')
+    return '        <ul class="mode-grid">\n' + '\n'.join(cards) + '\n        </ul>'
+
+
 def towers_html(lang, loc, towers, W):
     out = []
     for grade in TOWER_GRADES:
@@ -252,6 +268,7 @@ def main():
         text = replace_block(text, 'gates', gates_html(lang, loc, gates, W))
         text = replace_block(text, 'shots', shots_html(lang, a.game, W))
         text = replace_block(text, 'raidrule', '            <p>%s</p>' % esc(loc['ui.raidRule']))
+        text = replace_block(text, 'tips', tips_html(loc))
         with open(path, 'w', encoding='utf-8', newline='\n') as f:
             f.write(text)
         print(f'{page}: stages {len(stages.get("stageNames", {}))}, towers {len(towers)}, gates {len(gates)}')
