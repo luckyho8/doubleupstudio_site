@@ -9,7 +9,10 @@ desktop.ini
 /sortini/
 
 # local working notes (not published)
+# PROGRESS.md moved to the private repo luckyho8/doubleupstudio_notes, cloned into _notes/
 PROGRESS.md
+/_notes/
+CLAUDE.local.md
 
 # unused logo variant (kept locally only)
 /doubleupstudio_logo_03.png
