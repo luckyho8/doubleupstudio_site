@@ -45,7 +45,7 @@
   "operatingSystem": "Android",
   "image": "https://doubleupstudio.com/assets/img/games/mazehold-og.jpg",
   "url": "https://doubleupstudio.com/games/mazehold/en/",
-  "softwareVersion": "1.3.5",
+  "softwareVersion": "1.3.6",
   "datePublished": "2026-11-24",
   "downloadUrl": "https://play.google.com/store/apps/details?id=com.doubleupstudio.mazehold",
   "offers": {
@@ -109,7 +109,7 @@
               <img src="/assets/img/badges/google-play-en.png" alt="Get it on Google Play" width="145" height="56" />
             </a>
           </div>
-          <p class="release-date">v1.3.5 · UPDATED 2026.12.05 · RELEASED 2026.11.24</p>
+          <p class="release-date">v1.3.6 · UPDATED 2026.12.14 · RELEASED 2026.11.24</p>
           <p class="game-links">
             <span class="game-links__notice">Includes random items (paid)</span>
             <a href="/games/mazehold/probability/en/">Probability</a>
@@ -223,11 +223,11 @@
         <ul class="mode-grid">
           <li class="panel mode-card">
             <h3>Iron Hide</h3>
-            <p>Iron Hides deflect area, chain and poison attacks.<br />Use single-target towers like Basic, Long-Range and Sniper.</p>
+            <p>Iron Hides deflect area, chain and poison attacks.<br />Use single-target towers like Basic, Long-Range and Sniper.<br />They also ignore freeze, stun, pull, push and gate effects from deflected hits.</p>
           </li>
           <li class="panel mode-card">
             <h3>Slime Mob</h3>
-            <p>Ordinary towers cannot target slimes.<br />Towers that can: Slime Radar, Mine, Earthquake, Shock Grid, Poseidon<br />On two-entrance maps, cover both paths.</p>
+            <p>Ordinary towers cannot target slimes.<br />Towers that can: Slime Radar, Mine, Earthquake, Shock Grid, Hammer, Homing, Poseidon and cannon blasts<br />On two-entrance maps, cover both paths.</p>
           </li>
         </ul>
         <!-- END guide:tips -->
@@ -411,7 +411,7 @@
             <div class="unit-card__body">
               <b class="unit-card__name">Upper Cannon Tower</b>
               <span class="unit-card__role">Explosion special (nearby mob damage)</span>
-              <p class="unit-card__desc">Direct hit deals 100% of attack power; monsters within 1 tile of the target take 80% of attack power as explosion damage</p>
+              <p class="unit-card__desc">Direct hit deals 100% of attack power; monsters within 1 tile of the target take 40% of attack power as explosion damage</p>
             </div>
           </li>
           <li class="unit-card unit-card--rare">
@@ -443,7 +443,7 @@
             <div class="unit-card__body">
               <b class="unit-card__name">Mine Tower</b>
               <span class="unit-card__role">Single-use trap burst damage</span>
-              <p class="unit-card__desc">Triggers when a monster steps on its tile; explodes 1.5 sec later. Detects and hits Slime Mobs. Single use</p>
+              <p class="unit-card__desc">Triggers when a monster steps on its tile; explodes 0.3 sec later. Detects and hits Slime Mobs. Single use</p>
             </div>
           </li>
           <li class="unit-card unit-card--rare">
@@ -510,7 +510,7 @@
             <div class="unit-card__body">
               <b class="unit-card__name">Homing Tower</b>
               <span class="unit-card__role">Path-tracking pierce attack</span>
-              <p class="unit-card__desc">Every 7s, fires a homing missile back along the monster path toward the entrance, dealing 20 damage to every monster it meets</p>
+              <p class="unit-card__desc">Every 7s, fires a homing missile back along the monster path toward the entrance, dealing 12 damage to every monster it meets</p>
             </div>
           </li>
           <li class="unit-card unit-card--superRare">
@@ -534,7 +534,7 @@
             <div class="unit-card__body">
               <b class="unit-card__name">Virus Node Tower</b>
               <span class="unit-card__role">Spreading infection</span>
-              <p class="unit-card__desc">Single target + 4s infection (5 dmg/sec). When an infected monster dies, it spreads to the 3 nearest within 1.5 tiles, Slime Mobs too</p>
+              <p class="unit-card__desc">Single target + 4s infection (5 dmg/sec, grows with upgrades). On death, spreads to the 3 nearest within 1.5 tiles, Slime Mobs too</p>
             </div>
           </li>
           <li class="unit-card unit-card--superRare">
@@ -542,7 +542,7 @@
             <div class="unit-card__body">
               <b class="unit-card__name">Holo Mirror Tower</b>
               <span class="unit-card__role">Copies a neighbor&#x27;s shot</span>
-              <p class="unit-card__desc">Repeats the shot of the priciest tower in the 8 tiles around at another enemy. Not with Divine, trap, chance-effect or area towers</p>
+              <p class="unit-card__desc">Copies the priciest neighbor&#x27;s shot onto another enemy: bullet towers, Upper Cannon, Thundercloud, Laser, Acid, Virus</p>
             </div>
           </li>
           <li class="unit-card unit-card--superRare">
@@ -653,7 +653,7 @@
             <div class="unit-card__body">
               <b class="unit-card__name">Hades</b>
               <span class="unit-card__role">Seals revival and splitting</span>
-              <p class="unit-card__desc">Hits one for 40. Deaths in range can&#x27;t revive or split; up to 3 souls fly 4 tiles back, 40 each. Soul kills make no soul</p>
+              <p class="unit-card__desc">Hits one for 40. Deaths in range can&#x27;t revive/split; up to 3 souls fly 4 tiles back, same damage. Soul kills make no soul</p>
             </div>
           </li>
         </ul>
@@ -704,7 +704,7 @@
             <div class="unit-card__body">
               <b class="unit-card__name">Electric Gate</b>
               <span class="unit-card__role">HP 21 · 100 rubies</span>
-              <p class="unit-card__desc">When hit, 40% chance to deal 25 electric damage to the attacker</p>
+              <p class="unit-card__desc">When hit, 20% chance to deal 25 electric damage to the attacker</p>
             </div>
           </li>
           <li class="unit-card unit-card--gate unit-card--rare">
@@ -787,7 +787,7 @@
             <div class="unit-card__body">
               <b class="unit-card__name">Mirror Gate</b>
               <span class="unit-card__role">HP 33 · 300 rubies</span>
-              <p class="unit-card__desc">When hit, 30% chance to negate the damage and deal 100 fixed damage to the attacker</p>
+              <p class="unit-card__desc">When hit, 15% chance to negate the damage and deal 80 fixed damage to the attacker</p>
             </div>
           </li>
           <li class="unit-card unit-card--gate unit-card--superRare">
@@ -795,7 +795,7 @@
             <div class="unit-card__body">
               <b class="unit-card__name">Gate of the Void</b>
               <span class="unit-card__role">HP 34 · 250 rubies</span>
-              <p class="unit-card__desc">50% chance to completely nullify a monster&#x27;s attack</p>
+              <p class="unit-card__desc">50% chance to completely nullify a monster&#x27;s attack; monsters attacking the gate attack 30% slower</p>
             </div>
           </li>
           <li class="unit-card unit-card--gate unit-card--superRare">
@@ -803,7 +803,7 @@
             <div class="unit-card__body">
               <b class="unit-card__name">Gate of the World Tree</b>
               <span class="unit-card__role">HP 35 · 300 rubies</span>
-              <p class="unit-card__desc">Every 10s, max HP +1 and current HP +1 (stacks all battle)</p>
+              <p class="unit-card__desc">Every 10s, max HP +1 and current HP +1 (stacks all battle, up to 100 max HP)</p>
             </div>
           </li>
         </ul>
@@ -873,6 +873,24 @@
           <span>Update news, new coupons, bug reports and strategy talk in one place</span>
         </a>
         <ul class="changelog">
+          <li>
+            <div class="changelog__head">
+              <span class="changelog__ver">1.3.6 Update</span>
+              <span class="changelog__date">2026.12.14</span>
+            </div>
+            <ul>
+              <li>Formation: tap a card for info and Go Upgrade</li>
+              <li>Quick links to Upgrade, Codex and Storage; the Codex shows your level</li>
+              <li>Red dot on Storage when you have cards to use</li>
+              <li>X button on popups that close when you tap outside</li>
+              <li>New lobby hologram panels, golden Ranking button</li>
+              <li>Nerfs: Homing, Upper Cannon, Amp ruby boost; Thundercloud and Zeus chain only within range</li>
+              <li>Buffs: Virus Node and Hades scale with upgrades; Amp also boosts Holo Mirror, Hammer and Earthquake</li>
+              <li>Iron Hide and Bee Swarm mobs also block the effects of deflected hits (freeze, stun, pull, push, gate effects)</li>
+              <li>Gate and accessory values adjusted (Electric, Mirror, Void, World Tree gates; Star Core, Eternal Heart)</li>
+              <li>A notice on launch when a new version is out</li>
+            </ul>
+          </li>
           <li>
             <div class="changelog__head">
               <span class="changelog__ver">1.3.5 Update</span>

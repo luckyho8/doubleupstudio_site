@@ -45,7 +45,7 @@
   "operatingSystem": "Android",
   "image": "https://doubleupstudio.com/assets/img/games/mazehold-og.jpg",
   "url": "https://doubleupstudio.com/games/mazehold/",
-  "softwareVersion": "1.3.5",
+  "softwareVersion": "1.3.6",
   "datePublished": "2026-11-24",
   "downloadUrl": "https://play.google.com/store/apps/details?id=com.doubleupstudio.mazehold",
   "offers": {
@@ -123,7 +123,7 @@
               <img src="/assets/img/badges/google-play-ko.png" alt="Google Play에서 다운로드" width="145" height="56" />
             </a>
           </div>
-          <p class="release-date">v1.3.5 · UPDATED 2026.12.05 · RELEASED 2026.11.24</p>
+          <p class="release-date">v1.3.6 · UPDATED 2026.12.14 · RELEASED 2026.11.24</p>
           <p class="game-links">
             <span class="game-links__notice">확률형 아이템 포함</span>
             <a href="/games/mazehold/probability/">확률 정보</a>
@@ -237,11 +237,11 @@
         <ul class="mode-grid">
           <li class="panel mode-card">
             <h3>철피몹</h3>
-            <p>철피몹은 범위 · 연쇄 · 독 공격을 튕겨 냅니다.<br />화염방사 · 번개구름 · 독 타워로는 피해를 주지 못합니다.<br />기본 · 장거리 · 저격처럼 한 마리를 겨누는 타워로 잡으세요.</p>
+            <p>철피몹은 범위 · 연쇄 · 독 공격을 튕겨 냅니다.<br />화염방사 · 번개구름 · 독 타워로는 피해를 주지 못합니다.<br />기본 · 장거리 · 저격처럼 한 마리를 겨누는 타워로 잡으세요.<br />튕겨 낸 공격의 빙결 · 기절 · 끌림 · 밀림 · 대문 효과도 받지 않습니다.</p>
           </li>
           <li class="panel mode-card">
             <h3>슬라임몹</h3>
-            <p>슬라임몹은 보통 타워가 노리지 못합니다.<br />잡을 수 있는 타워: 슬라임 탐지 · 지뢰 · 지진 · 전류 장판 · 포세이돈<br />입구가 둘인 맵에서는 탐지 타워를 두 길 모두에 두세요.</p>
+            <p>슬라임몹은 보통 타워가 노리지 못합니다.<br />잡을 수 있는 타워: 슬라임 탐지 · 지뢰 · 지진 · 전류 장판 · 망치 · 유도탄 · 포세이돈 · 대포 폭발<br />입구가 둘인 맵에서는 탐지 타워를 두 길 모두에 두세요.</p>
           </li>
         </ul>
         <!-- END guide:tips -->
@@ -425,7 +425,7 @@
             <div class="unit-card__body">
               <b class="unit-card__name">상위대포 타워</b>
               <span class="unit-card__role">폭발특수기능 (주변몹 피해)</span>
-              <p class="unit-card__desc">직접 맞은 몬스터는 공격력 100%, 맞은 몬스터 중심 1칸 이내 주변 몬스터는 공격력 80% 폭발 피해</p>
+              <p class="unit-card__desc">직접 맞은 몬스터는 공격력 100%, 맞은 몬스터 중심 1칸 이내 주변 몬스터는 공격력 40% 폭발 피해</p>
             </div>
           </li>
           <li class="unit-card unit-card--rare">
@@ -457,7 +457,7 @@
             <div class="unit-card__body">
               <b class="unit-card__name">지뢰 타워</b>
               <span class="unit-card__role">1회용 함정 폭딜</span>
-              <p class="unit-card__desc">설치한 칸을 몬스터가 밟으면 즉시 감지하고 1.5초 후 폭발. 슬라임몹도 감지·공격 가능. 폭발 후 지뢰는 사라짐</p>
+              <p class="unit-card__desc">설치한 칸을 몬스터가 밟으면 즉시 감지하고 0.3초 후 폭발. 슬라임몹도 감지·공격 가능. 폭발 후 지뢰는 사라짐</p>
             </div>
           </li>
           <li class="unit-card unit-card--rare">
@@ -524,7 +524,7 @@
             <div class="unit-card__body">
               <b class="unit-card__name">유도탄 타워</b>
               <span class="unit-card__role">경로 추적 관통 공격</span>
-              <p class="unit-card__desc">7초마다 유도탄이 타워에서 발사되어 몬스터 경로를 따라 입구 방향으로 이동하며 마주치는 모든 몬스터에게 20 피해</p>
+              <p class="unit-card__desc">7초마다 유도탄이 타워에서 발사되어 몬스터 경로를 따라 입구 방향으로 이동하며 마주치는 모든 몬스터에게 12 피해</p>
             </div>
           </li>
           <li class="unit-card unit-card--superRare">
@@ -548,7 +548,7 @@
             <div class="unit-card__body">
               <b class="unit-card__name">바이러스 노드 타워</b>
               <span class="unit-card__role">퍼지는 감염</span>
-              <p class="unit-card__desc">단일 공격 + 감염 4초(1초마다 5 피해). 감염된 몬스터가 죽으면 1.5칸 안 가까운 3마리에게 옮음. 슬라임몹에게도 옮음</p>
+              <p class="unit-card__desc">단일 공격 + 감염 4초(1초마다 5 피해 · 강화만큼 오름). 감염된 몬스터가 죽으면 1.5칸 안 가까운 3마리에게 옮음. 슬라임몹에게도 옮음</p>
             </div>
           </li>
           <li class="unit-card unit-card--superRare">
@@ -556,7 +556,7 @@
             <div class="unit-card__body">
               <b class="unit-card__name">홀로 복제기 타워</b>
               <span class="unit-card__role">옆 타워 공격을 한 발 더</span>
-              <p class="unit-card__desc">혼자 쏘지 않음. 이웃 8칸에서 가장 비싼 타워가 쏠 때마다 그 표적이 아닌 다른 몬스터에게 같은 공격을 한 발 더. 신 · 덫 · 확률 효과 · 둘레 공격(화염 · 망치 · 지진) 타워와는 안 됨</p>
+              <p class="unit-card__desc">이웃 8칸 중 가장 비싼 복제 대상이 쏘면 다른 몬스터에게 한 발 더. 대상: 기본, 연사, 대포, 저격, 경량, 중기관, 장거리, 중포, 상위대포, 번개구름, 레이저, 산성, 바이러스</p>
             </div>
           </li>
           <li class="unit-card unit-card--superRare">
@@ -667,7 +667,7 @@
             <div class="unit-card__body">
               <b class="unit-card__name">하데스</b>
               <span class="unit-card__role">부활 · 분열 봉인</span>
-              <p class="unit-card__desc">한 마리에 40. 사거리 안에서 죽으면 부활, 분열 등 불가. 망령(최대 3)이 길을 거꾸로 4칸 날며 40씩. 망령에 죽으면 망령 없음</p>
+              <p class="unit-card__desc">한 마리에 40. 사거리 안에서 죽으면 부활, 분열 등 불가. 망령(최대 3)이 길을 거꾸로 4칸 날며 40씩(강화만큼 오름). 망령에 죽으면 망령 없음</p>
             </div>
           </li>
         </ul>
@@ -718,7 +718,7 @@
             <div class="unit-card__body">
               <b class="unit-card__name">전기 대문</b>
               <span class="unit-card__role">체력 21 · 100루비</span>
-              <p class="unit-card__desc">피격 시 40% 확률로 공격한 몬스터에게 전기 피해 25</p>
+              <p class="unit-card__desc">피격 시 20% 확률로 공격한 몬스터에게 전기 피해 25</p>
             </div>
           </li>
           <li class="unit-card unit-card--gate unit-card--rare">
@@ -801,7 +801,7 @@
             <div class="unit-card__body">
               <b class="unit-card__name">거울의 대문</b>
               <span class="unit-card__role">체력 33 · 300루비</span>
-              <p class="unit-card__desc">피격 시 30% 확률로 피해 무효화 및 공격한 몬스터에게 고정 피해 100</p>
+              <p class="unit-card__desc">피격 시 15% 확률로 피해 무효화 및 공격한 몬스터에게 고정 피해 80</p>
             </div>
           </li>
           <li class="unit-card unit-card--gate unit-card--superRare">
@@ -809,7 +809,7 @@
             <div class="unit-card__body">
               <b class="unit-card__name">공허의 대문</b>
               <span class="unit-card__role">체력 34 · 250루비</span>
-              <p class="unit-card__desc">몬스터의 공격을 50% 확률로 완전히 무효화</p>
+              <p class="unit-card__desc">몬스터의 공격을 50% 확률로 완전히 무효화 · 대문을 공격하는 몬스터의 공격속도 -30%</p>
             </div>
           </li>
           <li class="unit-card unit-card--gate unit-card--superRare">
@@ -817,7 +817,7 @@
             <div class="unit-card__body">
               <b class="unit-card__name">세계수의 대문</b>
               <span class="unit-card__role">체력 35 · 300루비</span>
-              <p class="unit-card__desc">10초마다 최대 체력 +1, 현재 체력 +1 (전투 종료까지 누적)</p>
+              <p class="unit-card__desc">10초마다 최대 체력 +1, 현재 체력 +1 (전투 종료까지 누적 · 최대 체력 100 까지)</p>
             </div>
           </li>
         </ul>
@@ -887,6 +887,24 @@
           <span>업데이트 공지 · 새 쿠폰 · 버그 제보 · 공략 질문을 한곳에서</span>
         </a>
         <ul class="changelog">
+          <li>
+            <div class="changelog__head">
+              <span class="changelog__ver">1.3.6 업데이트</span>
+              <span class="changelog__date">2026.12.14</span>
+            </div>
+            <ul>
+              <li>편성: 카드를 누르면 정보 창 · 「강화하러 가기」</li>
+              <li>강화 · 도감 · 저장고 바로 가기, 도감에 내 레벨 표시</li>
+              <li>쓸 카드가 있으면 저장고에 빨간 점</li>
+              <li>바깥을 누르면 닫히는 창에 X 버튼</li>
+              <li>로비 홀로그램 판 새 디자인 · 랭킹 버튼 금빛</li>
+              <li>하향: 유도탄 · 상위대포 · 증폭기 루비 강화, 번개구름 · 제우스 연쇄는 사거리 안만</li>
+              <li>상향: 바이러스 노드 · 하데스가 강화만큼 세짐, 증폭기가 홀로 복제기 · 망치 · 지진도 키움</li>
+              <li>철피몹 · 벌떼몹은 튕겨 낸 공격의 상태이상(빙결 · 기절 · 끌림 · 밀림 · 대문 효과)도 막음</li>
+              <li>대문 · 액세서리 수치 조정(전기 · 거울 · 공허 · 세계수 대문, 별빛 핵 · 영원의 심장)</li>
+              <li>새 버전이 나오면 앱을 켤 때 안내</li>
+            </ul>
+          </li>
           <li>
             <div class="changelog__head">
               <span class="changelog__ver">1.3.5 업데이트</span>
