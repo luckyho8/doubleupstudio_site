@@ -8,7 +8,7 @@ Reads the game repository (read-only) and regenerates the data-driven parts of
   * 16 gate cards   -> <!-- BEGIN guide:gates -->   ... <!-- END guide:gates -->
   * store screenshots -> <!-- BEGIN guide:shots --> ... <!-- END guide:shots -->
   * raid score rule  -> <!-- BEGIN guide:raidrule --> ... <!-- END guide:raidrule -->  (Localization ui.raidRule)
-  * monster tips     -> <!-- BEGIN guide:tips --> ... <!-- END guide:tips -->  (monster.<k>.name + the in-game notice ui.<k>Notice)
+  * monster tips     -> <!-- BEGIN guide:tips --> ... <!-- END guide:tips -->  (monster.<k>.name + the in-game notice ui.<k>Notice, unless TIP_OVERRIDES replaces it)
 
 Only the text between those markers is replaced; hand-written copy elsewhere
 on the page is left alone. Images are written to assets/img/games/mazehold/.
@@ -166,11 +166,19 @@ def stages_html(lang, loc, stages, waves_per_stage, W):
 # monsters that get an in-game "how to beat it" notice: (monster key, notice key)
 TIPS = [('ironHide', 'ui.ironNotice'), ('slime', 'ui.slimeNotice')]
 
+# Site wording that replaces the in-game notice. The 1.4.0 Iron Hide notice wrongly said poison
+# is deflected; the game text is fixed in the next update, but it leaves out gate effects, so the
+# site keeps its own line. Remove an entry once the game text says the same thing.
+TIP_OVERRIDES = {
+    'ko': {'ui.ironNotice': '철피몹은 범위 · 연쇄 공격을 튕겨 냅니다(꼬마핵탄 예외).\n화염방사 · 번개구름으로는 피해를 주지 못합니다.\n튕긴 공격은 빙결 · 거미줄 · 밀림도 안 통합니다. 대문 효과도 받지 않습니다.\n기본 · 장거리 · 저격처럼 한 마리를 겨누는 타워로 잡으세요.'},
+    'en': {'ui.ironNotice': "Area and chain attacks bounce off (not Nuke Kid),\nand so do their freeze, web and push effects. Gate effects don't work either.\nUse single-target towers like Basic, Long-Range and Sniper."},
+}
 
-def tips_html(loc):
+
+def tips_html(lang, loc):
     cards = []
     for k, note in TIPS:
-        lines = '<br />'.join(esc(x) for x in loc[note].split('\n'))
+        lines = '<br />'.join(esc(x) for x in TIP_OVERRIDES[lang].get(note, loc[note]).split('\n'))
         cards.append(f'''          <li class="panel mode-card">
             <h3>{esc(loc[f'monster.{k}.name'])}</h3>
             <p>{lines}</p>
@@ -268,7 +276,7 @@ def main():
         text = replace_block(text, 'gates', gates_html(lang, loc, gates, W))
         text = replace_block(text, 'shots', shots_html(lang, a.game, W))
         text = replace_block(text, 'raidrule', '            <p>%s</p>' % esc(loc['ui.raidRule']))
-        text = replace_block(text, 'tips', tips_html(loc))
+        text = replace_block(text, 'tips', tips_html(lang, loc))
         with open(path, 'w', encoding='utf-8', newline='\n') as f:
             f.write(text)
         print(f'{page}: stages {len(stages.get("stageNames", {}))}, towers {len(towers)}, gates {len(gates)}')
