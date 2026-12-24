@@ -983,6 +983,40 @@ main { flex: 1 0 auto; }
 .doc table.odds td:last-child { text-align: right; white-space: nowrap; font-variant-numeric: tabular-nums; }
 .doc table.history td:first-child { width: 1%; white-space: nowrap; font-variant-numeric: tabular-nums; }
 
+/* MAZEHOLD rewards page (/games/mazehold/rewards/) — phones first: the daily table shows on the first screen */
+.reward-page { padding-top: 1.75rem; }
+.reward-doc h1 { display: flex; flex-wrap: wrap; align-items: center; gap: .4rem .8rem; margin-bottom: .6rem; }
+.reward-doc > p { margin-bottom: .9rem; }
+.reward-page .eyebrow a { color: inherit; text-decoration: none; }
+.reward-toc { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: .4rem; margin: 0 0 1.25rem; }
+@media (min-width: 620px) { .reward-toc { grid-template-columns: repeat(6, minmax(0, 1fr)); } }
+.reward-toc a {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 44px;
+  border: 2px solid var(--line);
+  background: var(--bg-panel);
+  color: var(--ink);
+  font-family: var(--font-pixel);
+  font-size: .88rem;
+  text-decoration: none;
+}
+.reward-toc a:hover, .reward-toc a:focus-visible { border-color: var(--sky-deep); color: var(--sky); }
+.doc.reward-doc > h2:first-of-type { margin-top: 0; padding-top: 1.1rem; }
+.reward-doc li { word-break: keep-all; overflow-wrap: break-word; }
+.doc table.reward th, .doc table.reward td { word-break: keep-all; overflow-wrap: break-word; }
+.doc table.reward th small { display: block; font-family: var(--font-body); font-weight: 400; font-size: .84rem; line-height: 1.5; color: var(--ink-mid); }
+.doc table.reward .n { text-align: right; font-variant-numeric: tabular-nums; }
+.doc table.reward tr > :last-child.n:nth-child(2) { white-space: nowrap; }
+.doc table.reward td.n { color: var(--ink); font-weight: 700; }
+.doc table.reward .total > * { background: var(--bg-raised); color: var(--amber); }
+.reward-doc .fold { margin-bottom: .6rem; }
+@media (max-width: 480px) {
+  .doc table.reward { font-size: .88rem; }
+  .doc table.reward th, .doc table.reward td { padding: .5rem .5rem; }
+}
+
 /* game info line under the store row: random-item notice + probability / privacy links */
 .game-links {
   display: flex;
