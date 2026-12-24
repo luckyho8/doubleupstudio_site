@@ -685,6 +685,155 @@ main { flex: 1 0 auto; }
 .link-card--wide { max-width: 720px; }
 .site-footer__note { margin: .75rem 0 0; font-size: .78rem; color: var(--ink-dim); }
 
+/* 10d. MAZEHOLD — folds, rule table, new-player guide (2026-12, v1.4.3) ------ */
+/* one look for every "tap to open" row: rules, odds tables, updates */
+.fold { border: 2px solid var(--line); background: var(--bg-panel); }
+.fold + .fold { margin-top: .6rem; }
+.fold > summary, .changelog summary {
+  list-style: none;
+  cursor: pointer;
+  position: relative;
+  padding-right: 2rem;
+}
+.fold > summary { padding: .85rem 2.6rem .85rem 1.1rem; min-height: 48px; }
+.fold > summary::-webkit-details-marker, .changelog summary::-webkit-details-marker { display: none; }
+.fold > summary::after, .changelog summary::after {
+  content: "+";
+  position: absolute;
+  right: .25rem;
+  top: .1rem;
+  font-family: var(--font-arcade);
+  font-size: .85rem;
+  line-height: 2;
+  color: var(--sky);
+}
+.fold > summary::after { right: 1.1rem; top: .75rem; }
+.fold[open] > summary::after, .changelog details[open] > summary::after { content: "-"; }
+.fold > summary:hover, .changelog summary:hover .changelog__ver { color: #7dd3fc; }
+.fold > summary b { display: block; font-family: var(--font-pixel); color: var(--ink); }
+.fold > summary span { display: block; color: var(--ink-mid); font-size: .88rem; line-height: 1.5; }
+.fold__body { padding: .2rem 1.1rem 1.1rem; color: var(--ink-mid); font-size: .95rem; }
+.fold__body > p { margin: 0 0 .6rem; }
+.fold__body > :last-child { margin-bottom: 0; }
+.fold__body ul:not(.mode-grid) { margin: 0 0 .6rem; padding-left: 1.2rem; }
+.fold__body .mode-grid { grid-template-columns: minmax(0, 1fr); gap: .75rem; }
+
+.fact-table { width: 100%; border-collapse: collapse; margin: 0 0 1.5rem; font-size: .95rem; }
+.fact-table th, .fact-table td {
+  border: 2px solid var(--line);
+  padding: .65rem .8rem;
+  text-align: left;
+  vertical-align: top;
+  color: var(--ink-mid);
+  word-break: keep-all;
+  overflow-wrap: break-word;
+}
+.fact-table th { background: var(--bg-raised); color: var(--ink); font-family: var(--font-pixel); }
+.fact-table tbody th { width: 6.8em; }
+@media (min-width: 620px) { .fact-table tbody th { width: 1%; white-space: nowrap; padding-right: 1.4rem; } }
+.fact-table td b { color: var(--ink); }
+.fact-table--stages { max-width: 760px; }
+.fact-table--stages tbody th { width: auto; }
+.fact-table--stages th small { display: block; font-family: var(--font-body); font-weight: 400; color: var(--ink-mid); }
+.rule-cols { display: grid; gap: 1.75rem; }
+@media (min-width: 860px) { .rule-cols { grid-template-columns: repeat(2, minmax(0, 1fr)); align-items: start; } }
+.rule-cols .guide-sub { margin-top: 0; }
+
+/* hero: new-player button + three shortcuts */
+.quick-links { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: .6rem; max-width: 640px; margin: 1.1rem 0 0; }
+.quick-links .btn { grid-column: 1 / -1; justify-content: center; text-align: center; }
+.quick-links a:not(.btn) {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 46px;
+  border: 2px solid var(--line);
+  background: var(--bg-panel);
+  color: var(--ink);
+  font-family: var(--font-pixel);
+  font-weight: 700;
+  font-size: .9rem;
+  text-decoration: none;
+}
+.quick-links a:not(.btn):hover { border-color: var(--sky-deep); color: var(--sky); }
+
+/* updates: one line per version, tap for details */
+.link-card + .changelog { margin-top: var(--gap); }
+.changelog__line { display: block; color: var(--ink-mid); font-size: .93rem; line-height: 1.6; }
+.changelog summary .changelog__head { margin-bottom: .2rem; }
+.changelog__group { margin: .9rem 0 .3rem; font-family: var(--font-pixel); font-size: .88rem; color: var(--amber); }
+.changelog__shot { display: block; width: 100%; max-width: 520px; height: auto; margin: .75rem 0 0; border: 2px solid var(--line); }
+
+/* odds: grade bars */
+.odds-bars { list-style: none; margin: 0 0 1.25rem !important; padding: 0 !important; display: grid; gap: .55rem; }
+.odds-bars li { display: grid; grid-template-columns: 6.2em minmax(0, 1fr) 4.2em; gap: .7rem; align-items: center; margin: 0; }
+.odds-bars b { font-family: var(--font-pixel); color: var(--gc); }
+.odds-bars i { display: block; height: 14px; background: var(--line-soft); }
+.odds-bars i::before { content: ""; display: block; height: 100%; width: max(3px, var(--p)); background: var(--gc); }
+.odds-bars span { text-align: right; color: var(--ink); font-variant-numeric: tabular-nums; }
+.g-basic { --gc: #a8b2c8; }
+.g-rare { --gc: var(--sky); }
+.g-superRare { --gc: #c79bff; }
+.g-hero { --gc: var(--amber); }
+.g-god { --gc: var(--lime); }
+.fold[class*="g-"] { border-left: 6px solid var(--gc); }
+.fold[class*="g-"] > summary b { color: var(--gc); }
+.odds-doc .fold table { margin: 0; }
+
+/* new-player guide page */
+.shot { margin: 0; }
+.shot img, .shot video { display: block; width: 100%; height: auto; border: 2px solid var(--line); background: #05070c; }
+.shot figcaption { margin-top: .35rem; font-size: .84rem; line-height: 1.5; color: var(--ink-mid); }
+.shot video { cursor: pointer; }
+/* the screenshots are 20:9 — cut to the battle map so it stays readable */
+.shot--map img, .shot--map video { aspect-ratio: 6 / 5; object-fit: cover; object-position: 46% 50%; }
+@media (min-width: 620px) { .shot--wide img, .shot--wide video { aspect-ratio: 20 / 9; } }
+.walk { list-style: none; margin: 1.5rem 0 0; padding: 0; display: grid; gap: var(--gap); counter-reset: step; }
+.walk > li { counter-increment: step; border: 2px solid var(--line); background: var(--bg-panel); padding: 1.1rem; display: grid; gap: 1rem; }
+.walk h3 { margin: 0 0 .35rem; display: flex; gap: .7rem; align-items: baseline; }
+.walk h3::before { content: counter(step); font-family: var(--font-arcade); font-size: .9rem; color: var(--amber); }
+.walk p { margin: 0; color: var(--ink-mid); }
+.walk__shots { display: grid; gap: .75rem; }
+.walk__shots--pair { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+@media (min-width: 760px) {
+  .walk > li { grid-template-columns: minmax(0, 5fr) minmax(0, 6fr); align-items: start; gap: 1.5rem; }
+}
+.wave-jump { display: flex; flex-wrap: wrap; gap: .5rem; margin: 0 0 1.5rem; }
+.wave-jump a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  padding: 0 .85rem;
+  border: 2px solid var(--line);
+  background: var(--bg-panel);
+  color: var(--ink);
+  font-family: var(--font-pixel);
+  font-weight: 700;
+  font-size: .9rem;
+  text-decoration: none;
+}
+.wave-jump a:hover { border-color: var(--sky-deep); color: var(--sky); }
+.wave-card { border: 2px solid var(--line); background: var(--bg-panel); padding: 1.1rem; scroll-margin-top: 76px; }
+.wave-card + .wave-card { margin-top: var(--gap); }
+.wave-card > h3 { margin: 0 0 1rem; color: var(--sky); }
+.wave-card > h3 span { color: var(--ink); margin-left: .4rem; }
+.wave-card__grid { display: grid; gap: 1.25rem; }
+.wave-card__shots { display: grid; gap: .75rem; align-content: start; }
+@media (min-width: 860px) { .wave-card__grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.75rem; } }
+.wave-facts { margin: 0; }
+.wave-facts dt { font-family: var(--font-pixel); font-weight: 700; color: var(--amber); font-size: .92rem; }
+.wave-facts dd { margin: .15rem 0 1rem; color: var(--ink-mid); }
+.wave-facts dd:last-child { margin-bottom: 0; }
+.wave-facts ul { margin: 0; padding-left: 1.1rem; }
+.wave-facts b, .plain-list b { color: var(--ink); }
+.wave-facts .tower-row { list-style: none; padding: 0; display: grid; gap: .45rem; }
+.tower-row li { display: grid; grid-template-columns: 40px minmax(0, 1fr); gap: .65rem; align-items: center; line-height: 1.5; }
+.tower-row img { width: 40px; height: 40px; }
+.plain-list { margin: 0; padding-left: 1.2rem; color: var(--ink-mid); max-width: 74ch; }
+.plain-list li { margin-bottom: .55rem; }
+.trio { display: grid; gap: var(--gap); margin: 0 0 1.5rem; }
+@media (min-width: 760px) { .trio { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+
 /* 11. About --------------------------------------------------------------- */
 .stat-row { display: grid; gap: var(--gap); }
 @media (min-width: 620px) { .stat-row { grid-template-columns: repeat(3, 1fr); } }

@@ -28,7 +28,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin />
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap" />
-  <link rel="stylesheet" href="/assets/css/style.css?v=2026120701" />
+  <link rel="stylesheet" href="/assets/css/style.css?v=2026122401" />
   <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -45,7 +45,7 @@
   "operatingSystem": "Android",
   "image": "https://doubleupstudio.com/assets/img/games/mazehold-og.jpg",
   "url": "https://doubleupstudio.com/games/mazehold/en/",
-  "softwareVersion": "1.4.0",
+  "softwareVersion": "1.4.3",
   "datePublished": "2026-11-24",
   "downloadUrl": "https://play.google.com/store/apps/details?id=com.doubleupstudio.mazehold",
   "offers": {
@@ -103,13 +103,21 @@
           <h1 style="margin-top:.85rem">MAZEHOLD</h1>
           <p class="lead"><strong>Don't block the maze. Bend it.</strong> A neon pixel tower defense where your towers <em>are</em> the maze.</p>
 
+          <!-- 게임 안 「메이즈홀드 홈페이지」 카드로 들어온 분이 휴대폰 첫 화면에서 바로 찾는 칸 -->
+          <nav class="quick-links" aria-label="Quick links">
+            <a class="btn btn--solid" href="/games/mazehold/guide/en/">New here? Reach wave 50, step by step</a>
+            <a href="#how">Rules</a>
+            <a href="#odds">Odds</a>
+            <a href="#news">Updates</a>
+          </nav>
+
           <div class="store-row">
             <a class="store-badge" href="https://play.google.com/store/apps/details?id=com.doubleupstudio.mazehold&amp;referrer=utm_source%3Dsite%26utm_medium%3Dbadge%26utm_campaign%3Dopen"
                target="_blank" rel="noopener">
               <img src="/assets/img/badges/google-play-en.png" alt="Get it on Google Play" width="145" height="56" />
             </a>
           </div>
-          <p class="release-date">v1.4.0 · UPDATED 2026.12.21 · RELEASED 2026.11.24</p>
+          <p class="release-date">v1.4.3 · UPDATED (release date) · RELEASED 2026.11.24</p>
           <p class="game-links">
             <span class="game-links__notice">Includes random items (paid)</span>
             <a href="/games/mazehold/probability/en/">Probability</a>
@@ -134,8 +142,9 @@
     <!-- ============================== on-page nav ============================== -->
     <nav class="guide-nav" aria-label="On this page">
       <div class="wrap guide-nav__inner">
+          <a href="/games/mazehold/guide/en/">New here?</a>
           <a href="#about">Game Guide</a>
-          <a href="#how">How to play</a>
+          <a href="#how">Rules</a>
           <a href="#stages">Stages</a>
           <a href="#towers">Towers</a>
           <a href="#gates">Gates</a>
@@ -181,6 +190,7 @@
           <img src="/assets/img/games/mazehold/en/shot-4.jpg" alt="Gacha — Draw once, Draw x10 and Free x10" width="960" height="540" loading="lazy" />
           <img src="/assets/img/games/mazehold/en/shot-5.jpg" alt="Boost — power up towers with rubies" width="960" height="540" loading="lazy" />
           <img src="/assets/img/games/mazehold/en/shot-6.jpg" alt="Lobby — stage select, Raid and Start" width="960" height="540" loading="lazy" />
+          <img src="/assets/img/games/mazehold/en/shot-7.jpg" alt="Stage 6 Abyss Circuit — a battle around gravity wells and black holes" width="960" height="540" loading="lazy" />
         </div>
         <!-- END guide:shots -->
       </div>
@@ -190,35 +200,63 @@
     <section class="section" id="how">
       <div class="wrap">
         <div class="section-head">
-          <p class="eyebrow">How to play</p>
-          <h2>How to play</h2>
+          <p class="eyebrow">Rules</p>
+          <h2>Game rules</h2>
         </div>
-        <ol class="guide-steps">
-          <li><b>Build a maze with towers</b><span>Spend gold to place towers during a battle. Each tower becomes a wall, and monsters find their own way from the entrance to your gate. You can't block the path completely, so bend it as long as you can.</span></li>
-          <li><b>Waves and the timer</b><span>Every wave has a timer. When it runs out, the next wave spawns and piles onto the last one. Ready early? Call it in with "NEXT WAVE". Over 500 monsters on the map locks calling the next wave early; over 1,000 means defeat in 10 seconds.</span></li>
-          <li><b>Hold the gate</b><span>Monsters that reach the gate lower its "Gate HP". On the final wave, defeat every monster on the map before time runs out to clear the stage.</span></li>
-          <li><b>Pause</b><span>Tap ⏸ during a battle for Continue · Restart · Lobby · music and sound effects on/off, all in one menu.</span></li>
-          <li><b>Tickets</b><span>Tapping "Start" uses one ticket. Get tickets daily and from ads, or buy them with rubies.</span></li>
-          <li><b>Deck and Gate</b><span>In the lobby, choose the towers you bring in "Deck" and the gate you defend in "Gate". Unlock more deck slots and gates with rubies.</span></li>
-          <li><b>Gacha and Storage</b><span>Draw new towers in "Gacha" (it unlocks after you clear wave 20). Duplicates go to "Storage" as cards. "Free x10" fills with 3 ads and can be drawn once a day.</span></li>
-          <li><b>Boost</b><span>In "Boost", power up towers with rubies ("Ruby Boost") or with Storage cards ("+1 from duplicate"). You can also get rubies in the "Ruby Shop".</span></li>
-          <li><b>Coupon</b><span>Go to "Option" → "Coupon", enter a code and tap "Redeem" to get the reward. Codes ignore capital letters and spaces, and each code works once per save. We share codes in our update news, YouTube Shorts and on <a href="/discord/" target="_blank" rel="noopener">Discord</a>.</span></li>
-        </ol>
-        <!-- Lobby panels (1.3.5, hand-written) -->
-        <h3 class="guide-sub">Daily Missions · My Info</h3>
-        <ul class="mode-grid">
-          <li class="panel mode-card">
-            <h3>Daily Missions</h3>
-            <p>Right-side lobby panel. 6 missions a day plus a Daily Bonus, up to 65 rubies a day. They reset at your device's midnight, and unclaimed rewards are paid automatically in the lobby the next day. "Claim All" collects everything at once.</p>
-            <p>Stage ×2 (reach W5) 10 rubies · Boost ×1 5 · Watch ad ×1 5 · Endless ×1 (start W101) 10 · Raid ×1 10 · Gacha ×1 5 (free draws count) + Daily Bonus 20.</p>
-            <p>Missions you can't do yet (Endless, Raid, no tower to boost, ads off) are hidden and left out of the bonus. The ad mission doesn't count toward the bonus. Missions unlocked during the day appear from the next day.</p>
-          </li>
-          <li class="panel mode-card">
-            <h3>My Info</h3>
-            <p>Left-side lobby panel. Current stage, stages cleared, Endless best, towers and gates at a glance. Endless best is your farthest record across all stages and its stage (the higher stage on a tie).</p>
-          </li>
-        </ul>
-        <h3 class="guide-sub">Watch out for</h3>
+        <table class="fact-table">
+          <tbody>
+            <tr><th scope="row">Goal</th><td>Hold the gate. When gate HP hits 0, you lose.</td></tr>
+            <tr><th scope="row">Towers = walls</th><td>Every tower is also a wall. You can't block the path completely.</td></tr>
+            <tr><th scope="row">Stages</th><td><b>6</b> stages · <b>100 waves</b> each</td></tr>
+            <tr><th scope="row">Wave time</th><td>Normal <b>30s</b> · boss <b>55s</b> · final wave <b>120s</b></td></tr>
+            <tr><th scope="row">Monster limit</th><td>Go over <b>1,000</b> on the map and fail to cut it down within 10 seconds, and you lose.</td></tr>
+            <tr><th scope="row">Calling early</th><td>NEXT locks above <b>500</b> monsters and unlocks once you are below <b>250</b>.</td></tr>
+            <tr><th scope="row">Final wave</th><td>Defeat every monster on the map within 120 seconds to clear. If any are left, you lose.</td></tr>
+          </tbody>
+        </table>
+        <div class="rule-cols">
+          <div>
+            <h3 class="guide-sub">In battle</h3>
+            <details class="fold">
+              <summary><b>Build a maze with towers</b><span>Towers you buy with gold become walls</span></summary>
+              <div class="fold__body">
+                <p>Spend gold to place towers during a battle. Each tower becomes a wall, and monsters find their own way from the entrance to your gate. You can't block the path completely, so bend it as long as you can.</p>
+              </div>
+            </details>
+            <details class="fold">
+              <summary><b>Waves and the timer</b><span>When time runs out, waves pile up</span></summary>
+              <div class="fold__body">
+                <p>Every wave has a timer. When it runs out, the next wave spawns and piles onto the last one. Ready early? Call it in with "NEXT".</p>
+                <p>Over 500 monsters on the map locks calling the next wave early (it unlocks below 250); over 1,000 means defeat in 10 seconds, unless you cut them down in time.</p>
+              </div>
+            </details>
+            <details class="fold">
+              <summary><b>Hold the gate</b><span>Monsters that reach it lower Gate HP</span></summary>
+              <div class="fold__body">
+                <p>Monsters that reach the gate lower its "Gate HP". On the final wave, defeat every monster on the map before time runs out to clear the stage.</p>
+              </div>
+            </details>
+            <details class="fold">
+              <summary><b>A head start on Stage 1</b><span>Gift towers · rubies to wave 50 · free 2x speed</span></summary>
+              <div class="fold__body">
+                <ul>
+                  <li>New players skip the lobby and start right in battle.</li>
+                  <li>Gift towers join every run until you clear wave 50.</li>
+                  <li>The first time you clear wave 10, 20, 30, 40 and 50, you get 100 rubies each.</li>
+                  <li>2x speed is free on Stage 1 after wave 10.</li>
+                </ul>
+                <p><a href="/games/mazehold/guide/en/">Reach wave 50, step by step →</a></p>
+              </div>
+            </details>
+            <details class="fold">
+              <summary><b>Pause</b><span>Restart, lobby and sound under one ⏸</span></summary>
+              <div class="fold__body">
+                <p>Tap ⏸ during a battle for Continue · Restart · Lobby · music and sound effects on/off, all in one menu.</p>
+              </div>
+            </details>
+            <details class="fold">
+              <summary><b>Watch out for</b><span>Iron Hide · Slime Mob · flying monsters</span></summary>
+              <div class="fold__body">
         <!-- BEGIN guide:tips (generated by tools/build_mazehold_guide.py — do not edit by hand) -->
         <ul class="mode-grid">
           <li class="panel mode-card">
@@ -238,6 +276,64 @@
             <p>They ignore the maze and fly straight from the entrance to the gate.<br />Ground-only towers can't hit them.<br />Use towers that hit air, like the Anti-Air Tower.</p>
           </li>
         </ul>
+              </div>
+            </details>
+          </div>
+          <div>
+            <h3 class="guide-sub">In the lobby</h3>
+            <details class="fold">
+              <summary><b>Tickets and Start</b><span>One ticket per run</span></summary>
+              <div class="fold__body">
+                <p>Tapping "Start" uses one ticket. Get tickets daily and from ads, or buy them with rubies.</p>
+              </div>
+            </details>
+            <details class="fold">
+              <summary><b>Deck and Gate</b><span>Choose your towers and your gate</span></summary>
+              <div class="fold__body">
+                <p>In the lobby, choose the towers you bring in "Deck" and the gate you defend in "Gate". Unlock more deck slots and gates with rubies.</p>
+              </div>
+            </details>
+            <details class="fold">
+              <summary><b>Gacha and Storage</b><span>Unlocks after you clear wave 20</span></summary>
+              <div class="fold__body">
+                <p>Draw new towers in "Gacha" (it unlocks after you clear wave 20). Duplicates go to "Storage" as cards. "Free x10" fills with 3 ads and can be drawn once a day.</p>
+                <p><a href="/games/mazehold/probability/en/">See the odds →</a></p>
+              </div>
+            </details>
+            <details class="fold">
+              <summary><b>Boost</b><span>Power up towers with rubies or duplicates</span></summary>
+              <div class="fold__body">
+                <p>In "Boost", power up towers with rubies ("Ruby Boost") or with Storage cards ("+1 from duplicate"). You can also get rubies in the "Ruby Shop".</p>
+              </div>
+            </details>
+            <details class="fold">
+              <summary><b>Daily Missions</b><span>Up to 65 rubies a day</span></summary>
+              <div class="fold__body">
+                <p>Right-side lobby panel. 6 missions a day plus a Daily Bonus, up to 65 rubies a day. They reset at your device's midnight, and unclaimed rewards are paid automatically in the lobby the next day. "Claim All" collects everything at once.</p>
+                <p>Stage ×2 (reach W5) 10 rubies · Boost ×1 5 · Watch ad ×1 5 · Endless ×1 (start W101) 10 · Raid ×1 10 · Gacha ×1 5 (free draws count) + Daily Bonus 20.</p>
+                <p>Missions you can't do yet (Endless, Raid, no tower to boost, ads off) are hidden and left out of the bonus. The ad mission doesn't count toward the bonus. Missions unlocked during the day appear from the next day.</p>
+              </div>
+            </details>
+            <details class="fold">
+              <summary><b>My Info</b><span>Your records, towers and gates at a glance</span></summary>
+              <div class="fold__body">
+                <p>Left-side lobby panel. Current stage, stages cleared, Endless best, towers and gates at a glance. Endless best is your farthest record across all stages and its stage (the higher stage on a tie).</p>
+              </div>
+            </details>
+            <details class="fold">
+              <summary><b>Ranking</b><span>Join with just a name</span></summary>
+              <div class="fold__body">
+                <p>You can see the rankings without signing in, and join with just a name. Change the name in "Options". Raid rankings need a sign-in.</p>
+              </div>
+            </details>
+            <details class="fold">
+              <summary><b>Coupon</b><span>Enter a code, get a reward</span></summary>
+              <div class="fold__body">
+                <p>Go to "Options" → "Coupon", enter a code and tap "Redeem" to get the reward. Codes ignore capital letters and spaces, and each code works once per save. We share codes in our update news, YouTube Shorts and on <a href="/discord/" target="_blank" rel="noopener">Discord</a>.</p>
+              </div>
+            </details>
+          </div>
+        </div>
       </div>
     </section>
 
@@ -248,7 +344,24 @@
           <p class="eyebrow">Stages</p>
           <h2>Stages</h2>
         </div>
-        <p class="guide-lead">In Cross Circuit, monsters come at you from two sides. Lockdown Circuit opens once you clear Stage 3 and is a tough one. It uses the Cross Circuit map (two entrances, top and left, and two gates) and gives 60 ruby every 10 waves and 150 ruby for the first clear. Sky Circuit opens once you clear Stage 4: flying monsters cross your maze straight to the gate, and the same tower costs more from the 9th one. It gives 70 ruby every 10 waves (W10–W90) and 400 ruby for the first clear. Abyss Circuit opens once you clear Stage 5. On a black hole's rim — flyers, Iron Hides and terrain shape the fight. It gives 80 ruby every 10 waves (W10–W90) and 600 ruby for the first clear.</p>
+        <p class="guide-lead">Clear a stage to open the next one. Rubies are paid the first time you clear the listed waves on each stage.</p>
+        <table class="fact-table fact-table--stages">
+          <thead><tr><th scope="col">Stage</th><th scope="col">Every 10 waves</th><th scope="col">First clear</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">1 Outer Circuit<small>Where you start</small></th><td>100 rubies<br />(W10–W50)</td><td>Divine Shot tower</td></tr>
+            <tr><th scope="row">2 Core Sector</th><td>50 rubies<br />(W10–W90)</td><td>100 rubies</td></tr>
+            <tr><th scope="row">3 Cross Circuit<small>Two entrances, two gates</small></th><td>50 rubies<br />(W10–W90)</td><td>100 rubies</td></tr>
+            <tr><th scope="row">4 Lockdown Circuit<small>A tough one</small></th><td>60 rubies<br />(W10–W90)</td><td>150 rubies</td></tr>
+            <tr><th scope="row">5 Sky Circuit<small>Flying monsters</small></th><td>70 rubies<br />(W10–W90)</td><td>400 rubies</td></tr>
+            <tr><th scope="row">6 Abyss Circuit<small>Gravity wells, black holes</small></th><td>80 rubies<br />(W10–W90)</td><td>600 rubies</td></tr>
+          </tbody>
+        </table>
+        <ul class="plain-list" style="margin-bottom:1.75rem">
+          <li><b>Cross Circuit</b> — monsters come at you from two sides.</li>
+          <li><b>Lockdown Circuit</b> — uses the Cross Circuit map (two entrances, top and left, and two gates), only tougher.</li>
+          <li><b>Sky Circuit</b> — flying monsters cross your maze straight to the gate, and the same tower costs more from the 9th one.</li>
+          <li><b>Abyss Circuit</b> — on a black hole's rim — flyers, Iron Hides and terrain shape the fight. Ground monsters slow down near gravity wells, and black holes swallow the tiles they mark.</li>
+        </ul>
         <!-- BEGIN guide:stages (generated by tools/build_mazehold_guide.py — do not edit by hand) -->
         <ul class="stage-list">
           <li class="stage-card">
@@ -884,29 +997,9 @@
           <p class="eyebrow">Updates</p>
           <h2>Updates</h2>
         </div>
-        <!-- 1.4 odds pre-notice (2026-12-14) — the probability page banner links to #odds-1-4. Take it down when the version after 1.4 is out -->
-        <div class="note note--sky" id="odds-1-4" style="scroll-margin-top:5rem">
-          <p style="margin:0 0 .5rem"><strong>[Notice] Gacha odds change in update 1.4 (new towers)</strong> <span class="muted">(posted 2026.12.14)</span><br>Update 1.4 adds 2 new towers to the Gacha.</p>
-          <ul style="margin:0 0 .5rem">
-            <li>Little Poseidon (★★ Rare) · Nuke Kid (★★★★ Hero)</li>
-            <li>Grade odds (Basic 60% · Rare 31.4% · Super Rare 7.5% · Hero 1% · Divine 0.1%), the ruby x10 guarantee (one Super Rare or better), pity at 300 draws and the Free x10 (ads) grade odds stay the same.</li>
-            <li>With more towers in the same grade, the odds of each Rare and Hero tower go down slightly:</li>
-          </ul>
-          <p style="margin:0 0 .25rem"><strong>Ruby draws</strong></p>
-          <ul style="margin:0 0 .5rem">
-            <li>Rare: Magnet · Mine · Confusion · Bounty Beacon 3.925% → 3.6231% / Slime Radar · Gear Saw · Ice · Acid Sprayer 2.6167% → 2.4154% / Flamethrower · Upper Cannon · Hammer · Stun 1.3083% → 1.2077% / Little Poseidon (new) 2.4154%</li>
-            <li>Hero: Life Spring 0.3% → 0.25% / Laser · Glacier 0.2% → 0.1667% / Curse · Reaper · Overclock Amp 0.1% → 0.0833% / Nuke Kid (new) 0.1667%</li>
-          </ul>
-          <p style="margin:0 0 .25rem"><strong>Free x10 (ads)</strong></p>
-          <ul style="margin:0 0 .5rem">
-            <li>Rare: Magnet · Mine · Confusion · Bounty Beacon 3.625% → 3.3462% / Slime Radar · Gear Saw · Ice · Acid Sprayer 2.4167% → 2.2308% / Flamethrower · Upper Cannon · Hammer · Stun 1.2083% → 1.1154% / Little Poseidon (new) 2.2308%</li>
-            <li>Free x10 still has no Hero or Divine towers.</li>
-          </ul>
-          <p style="margin:0">After update 1.4, see every tower's odds in the in-game odds table and on our website's <a href="/games/mazehold/probability/en/">odds page</a>.</p>
-        </div>
         <!-- coupon codes box (2026-11-30) — delete this whole box when the codes expire (after 2027-12-31). No private/special codes here -->
         <div class="note">
-          <p style="margin:0 0 .5rem"><strong>Coupon codes</strong> — In the lobby, go to "Option" → "Coupon", enter a code and tap "Redeem". Each code works once per save.</p>
+          <p style="margin:0 0 .5rem"><strong>Coupon codes</strong> — In the lobby, go to "Options" → "Coupon", enter a code and tap "Redeem". Each code works once per save.</p>
           <ul style="margin:0">
             <li><code>ThankyouPlay</code> — 200 ruby · until 2027-12-31</li>
             <li><code>Shorts100</code> — 100 ruby · until 2027-12-31</li>
@@ -918,139 +1011,234 @@
         </a>
         <ul class="changelog">
           <li>
-            <div class="changelog__head">
-              <span class="changelog__ver">1.4.0 Update</span>
-              <span class="changelog__date">2026.12.21</span>
-            </div>
-            <ul>
-              <li>New Stage 6, Abyss Circuit: gravity wells, black holes and a mid-map rift</li>
-              <li>New towers: Nuke Kid (Hero) and Little Poseidon (Rare)</li>
-              <li>Rankings start fresh for everyone; rubies, towers and personal bests stay</li>
-              <li>Tap a stage card in the lobby to see its details</li>
-              <li>Formation info shows the install cost</li>
-              <li>Clearer tower descriptions, wave preview and placement hints</li>
-              <li>With 2 new towers, odds per Rare and Hero tower change slightly (grade odds unchanged)</li>
-            </ul>
+            <details open>
+              <summary>
+                <span class="changelog__head"><span class="changelog__ver">1.4.3 Update</span><span class="changelog__date">(release date)</span></span>
+                <span class="changelog__line">An easier first run: gift towers · straight into battle · rankings with just a name</span>
+              </summary>
+              <p class="changelog__group">New</p>
+              <ul>
+                <li>New players start right in battle, with a short hands-on guide</li>
+                <li>Borrowed towers help you on Stage 1 until you clear wave 50</li>
+                <li>See the rankings without signing in, and join with just a name</li>
+                <li>Get 50 rubies the first time you visit our website from Options (once)</li>
+              </ul>
+              <p class="changelog__group">Balance</p>
+              <ul>
+                <li>Stage 1 is easier, with 100 rubies every 10 waves up to wave 50 (waves you already cleared count too)</li>
+                <li>Raid bosses resist confusion and magnets for 5 seconds after each one ends</li>
+              </ul>
+              <p class="changelog__group">Quality of life</p>
+              <ul>
+                <li>2x speed is free on Stage 1 after wave 10</li>
+                <li>New Options screen: one clear list you can scroll</li>
+              </ul>
+              <p class="changelog__group">Fixes</p>
+              <ul>
+                <li>Raid bosses skipping several tiles or getting stuck</li>
+              </ul>
+              <img class="changelog__shot" src="/assets/img/games/mazehold/guide/en/16_option.webp" alt="The 1.4.3 Options screen — sound and vibration switches and the MAZEHOLD Website card" width="1600" height="720" loading="lazy" />
+            </details>
           </li>
           <li>
-            <div class="changelog__head">
-              <span class="changelog__ver">1.3.6 Update</span>
-              <span class="changelog__date">2026.12.14</span>
-            </div>
-            <ul>
-              <li>Formation: tap a card for info and Go Upgrade</li>
-              <li>Quick links to Upgrade, Codex and Storage; the Codex shows your level</li>
-              <li>Red dot on Storage when you have cards to use</li>
-              <li>X button on popups that close when you tap outside</li>
-              <li>New lobby hologram panels, golden Ranking button</li>
-              <li>Nerfs: Homing, Upper Cannon, Amp ruby boost; Thundercloud and Zeus chain only within range</li>
-              <li>Buffs: Virus Node and Hades scale with upgrades; Amp also boosts Holo Mirror, Hammer and Earthquake</li>
-              <li>Iron Hide and Bee Swarm mobs also block the effects of deflected hits (freeze, stun, pull, push, gate effects)</li>
-              <li>Gate and accessory values adjusted (Electric, Mirror, Void, World Tree gates; Star Core, Eternal Heart)</li>
-              <li>A notice on launch when a new version is out</li>
-            </ul>
+            <details>
+              <summary>
+                <span class="changelog__head"><span class="changelog__ver">1.4.0 Update</span><span class="changelog__date">2026.12.21</span></span>
+                <span class="changelog__line">Stage 6 Abyss Circuit · Nuke Kid · Little Poseidon · rankings start fresh</span>
+              </summary>
+              <p class="changelog__group">New</p>
+              <ul>
+                <li>New Stage 6, Abyss Circuit: gravity wells, black holes and a mid-map rift</li>
+                <li>Stage 6 gives 80 rubies every 10 waves (waves 10–90) and 600 for the first clear</li>
+                <li>Ground monsters slow down near gravity wells, and black holes swallow the tiles they mark</li>
+                <li>New towers: Nuke Kid (Hero) and Little Poseidon (Rare)</li>
+                <li>Rankings start fresh for everyone; rubies, towers and personal bests stay</li>
+              </ul>
+              <p class="changelog__group">Balance</p>
+              <ul>
+                <li>With 2 new towers, odds per Rare and Hero tower change slightly (grade odds unchanged)</li>
+              </ul>
+              <p class="changelog__group">Quality of life</p>
+              <ul>
+                <li>Tap a stage card in the lobby to see its details</li>
+                <li>Formation info shows the install cost</li>
+                <li>Clearer tower descriptions, wave preview and placement hints</li>
+              </ul>
+            </details>
           </li>
           <li>
-            <div class="changelog__head">
-              <span class="changelog__ver">1.3.5 Update</span>
-              <span class="changelog__date">2026.12.05</span>
-            </div>
-            <ul>
-              <li>Daily Missions — right-side lobby panel. 6 missions a day plus a completion bonus, up to 65 rubies a day. They reset at your device's midnight, and unclaimed rewards are paid automatically in the lobby the next day. "Claim All" collects everything at once.</li>
-              <li>My Info — left-side lobby panel. Current stage, stages cleared, Endless best (which stage and wave), towers and gates at a glance.</li>
-              <li>Endless rubies — every 10 waves you pass in Endless (W110, W120 …) pays rubies (Stage 1–5: 4 · 5 · 5 · 6 · 7, up to 60 a day across all stages). Reaching a new 10-wave mark beyond your Endless best pays record rubies (10 · 12 · 12 · 15 · 18 — outside the daily limit). Endless milestone rubies (W120 · 150 · 200 · 250 · 300) stay the same.</li>
-              <li>Endless start point — the run where you cleared W100 is kept for each stage; replay from W101 as often as you like for 1 ticket. Leave before W101 starts and you get the ticket back.</li>
-              <li>Quitting Endless now shows a results screen — this run's rubies and today's Endless rubies, with 2x rubies by watching an ad. No full-screen ad after a run where you watched the 2x ad.</li>
-              <li>Past Endless records — record rubies for Endless records set before the update are paid once ("Reward Arrived!" in the lobby).</li>
-              <li>New lobby side panel design.</li>
-            </ul>
+            <details>
+              <summary>
+                <span class="changelog__head"><span class="changelog__ver">1.3.6 Update</span><span class="changelog__date">2026.12.14</span></span>
+                <span class="changelog__line">Formation info · quick links · tower and gate balance</span>
+              </summary>
+              <p class="changelog__group">Balance</p>
+              <ul>
+                <li>Nerfs: Homing, Upper Cannon, Amp ruby boost; Thundercloud and Zeus chain only within range</li>
+                <li>Buffs: Virus Node and Hades scale with upgrades; Amp also boosts Holo Mirror, Hammer and Earthquake</li>
+                <li>Iron Hide and Bee Swarm mobs also block the effects of deflected hits (freeze, stun, pull, push, gate effects)</li>
+                <li>Gate and accessory values adjusted (Electric, Mirror, Void, World Tree gates; Star Core, Eternal Heart)</li>
+              </ul>
+              <p class="changelog__group">Quality of life</p>
+              <ul>
+                <li>Formation: tap a card for info and Go Upgrade</li>
+                <li>Quick links to Upgrade, Codex and Storage; the Codex shows your level</li>
+                <li>Red dot on Storage when you have cards to use</li>
+                <li>X button on popups that close when you tap outside</li>
+                <li>New lobby hologram panels, golden Ranking button</li>
+                <li>A notice on launch when a new version is out</li>
+              </ul>
+            </details>
           </li>
           <li>
-            <div class="changelog__head">
-              <span class="changelog__ver">1.3.0 Update</span>
-              <span class="changelog__date">2026.12.04</span>
-            </div>
-            <ul>
-              <li>New Stage 5 "Sky Circuit" — unlocks after clearing Stage 4. Flying monsters cross your maze straight to the gate. The same tower costs more from the 9th one.</li>
-              <li>New "Anti-Air Tower" (★★★ Super Rare) — attacks flying monsters only. You get one free when flyers first appear.</li>
-              <li>Each stage now has its own battle background.</li>
-              <li>Pause menu — Continue · Restart · Lobby · music and sound effects on/off, all under one ⏸.</li>
-              <li>Monster limit — over 1,000 monsters on the map means defeat in 10 seconds; over 500 locks calling the next wave early.</li>
-              <li>Broken gates let monsters out one at a time.</li>
-              <li>Gacha — odds now differ by tower · a Divine tower within 300 draws · Free x10 = 3 ads, once a day (see the <a href="/games/mazehold/probability/en/">odds page</a>).</li>
-              <li>Rankings — tap "∞ Infinite" to pick Stage 1–5 directly, and scroll the list to see the top 30.</li>
-              <li>Balance — Spider: freezes 10 for 2s · Stun: 15% · Bounty Beacon: 1 per map · Divine Shot: cost 90, fires every 1s · Poseidon 130 · Chronos 120 · Zeus 100 · Hades: up to 3 souls at once, soul kills make no new soul · drone gate blast slightly bigger.</li>
-              <li>New saw-disc blades for the Gear Saw Tower · the Divine Shot barrel now turns to its target.</li>
-              <li>Rewards — Stage 5: 70 rubies every 10 waves (W10–W90) + 400 for the first clear · 145 bonus rubies for the update.</li>
-            </ul>
+            <details>
+              <summary>
+                <span class="changelog__head"><span class="changelog__ver">1.3.5 Update</span><span class="changelog__date">2026.12.05</span></span>
+                <span class="changelog__line">Daily Missions · My Info · Endless rubies</span>
+              </summary>
+              <p class="changelog__group">New</p>
+              <ul>
+                <li>Daily Missions — right-side lobby panel. 6 missions a day plus a completion bonus, up to 65 rubies a day. They reset at your device's midnight, and unclaimed rewards are paid automatically in the lobby the next day. "Claim All" collects everything at once.</li>
+                <li>My Info — left-side lobby panel. Current stage, stages cleared, Endless best (which stage and wave), towers and gates at a glance.</li>
+                <li>Endless rubies — every 10 waves you pass in Endless (W110, W120 …) pays rubies (Stage 1–5: 4 · 5 · 5 · 6 · 7, up to 60 a day across all stages). Reaching a new 10-wave mark beyond your Endless best pays record rubies (10 · 12 · 12 · 15 · 18 — outside the daily limit). Endless milestone rubies (W120 · 150 · 200 · 250 · 300) stay the same.</li>
+                <li>Endless start point — the run where you cleared W100 is kept for each stage; replay from W101 as often as you like for 1 ticket. Leave before W101 starts and you get the ticket back.</li>
+                <li>Past Endless records — record rubies for Endless records set before the update are paid once ("Reward Arrived!" in the lobby).</li>
+              </ul>
+              <p class="changelog__group">Quality of life</p>
+              <ul>
+                <li>Quitting Endless now shows a results screen — this run's rubies and today's Endless rubies, with 2x rubies by watching an ad. No full-screen ad after a run where you watched the 2x ad.</li>
+                <li>New lobby side panel design.</li>
+              </ul>
+            </details>
           </li>
           <li>
-            <div class="changelog__head">
-              <span class="changelog__ver">1.2.1 Update</span>
-              <span class="changelog__date">2026.12.02</span>
-            </div>
-            <ul>
-              <li>Glacier Tower rebalanced: it now freezes the 5 monsters nearest the gate (8 when upgraded); the rest in range are slowed by 50%</li>
-              <li>Bosses now resist freezing: they stay frozen half as long (shown in the Codex)</li>
-              <li>Thundercloud Tower adjusted: range 3 → 2.5, jumps to up to 4 monsters, losing 30% damage per jump</li>
-              <li>145 rubies have been added as compensation for these changes</li>
-              <li>Options: buttons rearranged</li>
-              <li>Stage 4 records now go to the Google Play Games leaderboard</li>
-            </ul>
+            <details>
+              <summary>
+                <span class="changelog__head"><span class="changelog__ver">1.3.0 Update</span><span class="changelog__date">2026.12.04</span></span>
+                <span class="changelog__line">Stage 5 Sky Circuit · flying monsters · Anti-Air Tower</span>
+              </summary>
+              <p class="changelog__group">New</p>
+              <ul>
+                <li>New Stage 5 "Sky Circuit" — unlocks after clearing Stage 4. Flying monsters cross your maze straight to the gate. The same tower costs more from the 9th one.</li>
+                <li>New "Anti-Air Tower" (★★★ Super Rare) — attacks flying monsters only. You get one free when flyers first appear.</li>
+                <li>Each stage now has its own battle background.</li>
+                <li>Rewards — Stage 5: 70 rubies every 10 waves (W10–W90) + 400 for the first clear · 145 bonus rubies for the update.</li>
+              </ul>
+              <p class="changelog__group">Balance</p>
+              <ul>
+                <li>Monster limit — over 1,000 monsters on the map means defeat in 10 seconds; over 500 locks calling the next wave early.</li>
+                <li>Broken gates let monsters out one at a time.</li>
+                <li>Gacha — odds now differ by tower · a Divine tower within 300 draws · Free x10 = 3 ads, once a day (see the <a href="/games/mazehold/probability/en/">odds page</a>).</li>
+                <li>Balance — Spider: freezes 10 for 2s · Stun: 15% · Bounty Beacon: 1 per map · Divine Shot: cost 90, fires every 1s · Poseidon 130 · Chronos 120 · Zeus 100 · Hades: up to 3 souls at once, soul kills make no new soul · drone gate blast slightly bigger.</li>
+              </ul>
+              <p class="changelog__group">Quality of life</p>
+              <ul>
+                <li>Pause menu — Continue · Restart · Lobby · music and sound effects on/off, all under one ⏸.</li>
+                <li>Rankings — tap "∞ Infinite" to pick Stage 1–5 directly, and scroll the list to see the top 30.</li>
+                <li>New saw-disc blades for the Gear Saw Tower · the Divine Shot barrel now turns to its target.</li>
+              </ul>
+            </details>
           </li>
           <li>
-            <div class="changelog__head">
-              <span class="changelog__ver">1.2.0 Update</span>
-              <span class="changelog__date">2026.11.30</span>
-            </div>
-            <ul>
-              <li>New Stage 4 "Lockdown Circuit": clear Stage 3 to unlock. The hardest stage yet (boost your towers first), with new wave rubies and a clear reward</li>
-              <li>Coupons: enter a code in Options → Coupon to get rewards</li>
-              <li>A tip now shows when Iron Hides first appear, and the next-wave preview warns if your deck can't hit them</li>
-              <li>Slime tip: on maps with two entrances, cover both paths</li>
-              <li>Rankings: Stage 4 tab added</li>
-            </ul>
+            <details>
+              <summary>
+                <span class="changelog__head"><span class="changelog__ver">1.2.1 Update</span><span class="changelog__date">2026.12.02</span></span>
+                <span class="changelog__line">Glacier and Thundercloud changes · 145 bonus rubies</span>
+              </summary>
+              <p class="changelog__group">Balance</p>
+              <ul>
+                <li>Glacier Tower rebalanced: it now freezes the 5 monsters nearest the gate (8 when upgraded); the rest in range are slowed by 50%</li>
+                <li>Bosses now resist freezing: they stay frozen half as long (shown in the Codex)</li>
+                <li>Thundercloud Tower adjusted: range 3 → 2.5, jumps to up to 4 monsters, losing 30% damage per jump</li>
+                <li>145 rubies have been added as compensation for these changes</li>
+              </ul>
+              <p class="changelog__group">Quality of life</p>
+              <ul>
+                <li>Options: buttons rearranged</li>
+                <li>Stage 4 records now go to the Google Play Games leaderboard</li>
+              </ul>
+            </details>
           </li>
           <li>
-            <div class="changelog__head">
-              <span class="changelog__ver">1.1.0 Update</span>
-              <span class="changelog__date">2026.11.27</span>
-            </div>
-            <ul>
-              <li>Flamethrower now burns only the 60° cone in front, with damage 7 → 11</li>
-              <li>Flamethrower and Gear Saw hit up to 5 targets (8 when boosted); Stun holds up to 8</li>
-              <li>Lightning Cloud deals 20% less with each jump</li>
-              <li>Duplicate boosts raise range by +0.1 per 5 copies (max +1)</li>
-              <li>Boost: ▶ FX previews the upgrade effect</li>
-              <li>Tower Shop: up to 30 per tower; price rises from #11 and #21</li>
-              <li>New: Free x10 on the Gacha, filled by watching ads (up to 5 a day)</li>
-              <li>Returning players get 145 rubies for the changes</li>
-            </ul>
+            <details>
+              <summary>
+                <span class="changelog__head"><span class="changelog__ver">1.2.0 Update</span><span class="changelog__date">2026.11.30</span></span>
+                <span class="changelog__line">Stage 4 Lockdown Circuit · coupons</span>
+              </summary>
+              <p class="changelog__group">New</p>
+              <ul>
+                <li>New Stage 4 "Lockdown Circuit": clear Stage 3 to unlock. The hardest stage yet (boost your towers first), with new wave rubies and a clear reward</li>
+                <li>Stage 4 gives 60 rubies every 10 waves (waves 10–90) and 150 for the first clear</li>
+                <li>Coupons: enter a code in Options → Coupon to get rewards</li>
+              </ul>
+              <p class="changelog__group">Quality of life</p>
+              <ul>
+                <li>A tip now shows when Iron Hides first appear, and the next-wave preview warns if your deck can't hit them</li>
+                <li>Slime tip: on maps with two entrances, cover both paths</li>
+                <li>Rankings: Stage 4 tab added</li>
+              </ul>
+            </details>
           </li>
           <li>
-            <div class="changelog__head">
-              <span class="changelog__ver">1.0.1 Update</span>
-              <span class="changelog__date">2026.11.25</span>
-            </div>
-            <ul>
-              <li>Raid: your score now shows at the top left the whole time, with a star count and your weekly best</li>
-              <li>Raid: damage numbers now pop above bosses as you hit them</li>
-              <li>Fixed: a raid boss could get stuck at the entrance if you blocked the entrances before starting</li>
-              <li>Support towers (Holo Mirror, Amplifier, Slow Coil, Life Spring) now show what each upgrade improves, and Holo Mirror, Amplifier and Slow Coil gain more per Ruby level</li>
-            </ul>
+            <details>
+              <summary>
+                <span class="changelog__head"><span class="changelog__ver">1.1.0 Update</span><span class="changelog__date">2026.11.27</span></span>
+                <span class="changelog__line">Flamethrower and Gear Saw changes · Free x10 draws</span>
+              </summary>
+              <p class="changelog__group">New</p>
+              <ul>
+                <li>New: Free x10 on the Gacha, filled by watching ads (up to 5 a day)</li>
+              </ul>
+              <p class="changelog__group">Balance</p>
+              <ul>
+                <li>Flamethrower now burns only the 60° cone in front, with damage 7 → 11</li>
+                <li>Flamethrower and Gear Saw hit up to 5 targets (8 when boosted); Stun holds up to 8</li>
+                <li>Lightning Cloud deals 20% less with each jump</li>
+                <li>Duplicate boosts raise range by +0.1 per 5 copies (max +1)</li>
+                <li>Tower Shop: up to 30 per tower; price rises from #11 and #21</li>
+                <li>Returning players get 145 rubies for the changes</li>
+              </ul>
+              <p class="changelog__group">Quality of life</p>
+              <ul>
+                <li>Boost: ▶ FX previews the upgrade effect</li>
+              </ul>
+            </details>
           </li>
           <li>
-            <div class="changelog__head">
-              <span class="changelog__ver">1.0.0 Launch</span>
-              <span class="changelog__date">2026.11.24</span>
-            </div>
-            <p style="margin:0 0 .5rem">MAZEHOLD is out! Build a maze with your towers and hold the gate.</p>
-            <ul>
-              <li>3 stages, 100 waves each</li>
-              <li>Collect and upgrade towers</li>
-              <li>Weekly raid boss and rankings</li>
-              <li>Endless mode after you clear a stage</li>
-            </ul>
+            <details>
+              <summary>
+                <span class="changelog__head"><span class="changelog__ver">1.0.1 Update</span><span class="changelog__date">2026.11.25</span></span>
+                <span class="changelog__line">Raid score display · blocked entrance fix</span>
+              </summary>
+              <p class="changelog__group">Balance</p>
+              <ul>
+                <li>Support towers (Holo Mirror, Amplifier, Slow Coil, Life Spring) now show what each upgrade improves, and Holo Mirror, Amplifier and Slow Coil gain more per Ruby level</li>
+              </ul>
+              <p class="changelog__group">Quality of life</p>
+              <ul>
+                <li>Raid: your score now shows at the top left the whole time, with a star count and your weekly best</li>
+                <li>Raid: damage numbers now pop above bosses as you hit them</li>
+              </ul>
+              <p class="changelog__group">Fixes</p>
+              <ul>
+                <li>a raid boss could get stuck at the entrance if you blocked the entrances before starting</li>
+              </ul>
+            </details>
+          </li>
+          <li>
+            <details>
+              <summary>
+                <span class="changelog__head"><span class="changelog__ver">1.0.0 Launch</span><span class="changelog__date">2026.11.24</span></span>
+                <span class="changelog__line">Official launch</span>
+              </summary>
+              <p style="margin:0 0 .5rem">MAZEHOLD is out! Build a maze with your towers and hold the gate.</p>
+              <ul>
+                <li>3 stages, 100 waves each</li>
+                <li>Collect and upgrade towers</li>
+                <li>Weekly raid boss and rankings</li>
+                <li>Endless mode after you clear a stage</li>
+              </ul>
+            </details>
           </li>
         </ul>
       </div>
