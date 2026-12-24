@@ -832,7 +832,7 @@ main { flex: 1 0 auto; }
 .plain-list { margin: 0; padding-left: 1.2rem; color: var(--ink-mid); max-width: 74ch; }
 .plain-list li { margin-bottom: .55rem; }
 .trio { display: grid; gap: var(--gap); margin: 0 0 1.5rem; }
-@media (min-width: 760px) { .trio { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+@media (min-width: 760px) { .trio { grid-template-columns: repeat(3, minmax(0, 1fr)); } .trio--two { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
 
 /* 11. About --------------------------------------------------------------- */
 .stat-row { display: grid; gap: var(--gap); }
