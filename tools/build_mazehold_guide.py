@@ -58,7 +58,8 @@ WORDS = {
         'stage': 'STAGE {0}', 'waves': '{0} 웨이브',
         'count': '{0}종',
         'shotAlt': ['타이틀 화면', '스테이지 3 교차 회로 — 두 갈래로 오는 몬스터와 타워 미로', '스테이지 1 외곽 회로 — 타워로 지은 미로',
-                    '타워뽑기 — 1회 · 10회 뽑기와 등급 확률', '타워 강화 — 루비로 타워를 키운다', '로비 — 스테이지 선택 · 레이드 · 게임입장'],
+                    '타워 뽑기 — 1회 · 10회 · 무료 10회 뽑기', '타워 강화 — 루비로 타워를 키운다', '로비 — 스테이지 선택 · 레이드 · 게임입장',
+                    '스테이지 6 심연 회로 — 중력 우물과 블랙홀이 있는 맵의 전투'],
     },
     'en': {
         'noSpecial': 'No special ability',
@@ -68,7 +69,8 @@ WORDS = {
         'stage': 'STAGE {0}', 'waves': '{0} waves',
         'count': '{0}',
         'shotAlt': ['Title screen', 'Stage 3 Cross Circuit — monsters from two sides and a tower maze', 'Stage 1 Outer Circuit — a maze built from towers',
-                    'Gacha — single and ten draws with grade odds', 'Boost — power up towers with rubies', 'Lobby — stage select, Raid and Start'],
+                    'Gacha — Draw once, Draw x10 and Free x10', 'Boost — power up towers with rubies', 'Lobby — stage select, Raid and Start',
+                    'Stage 6 Abyss Circuit — a battle around gravity wells and black holes'],
     },
 }
 
