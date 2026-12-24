@@ -30,12 +30,15 @@
 
 <!--
   ===========================================================================
-  MAINTENANCE NOTE (v1.5, 2026-11-12: MAZEHOLD cloud save, weekly raid ranking and account deletion applied)
+  MAINTENANCE NOTE (v1.6, posted 2026-12-24, effective 2026-12-31: name-only participation in the MAZEHOLD rankings applied)
+                   (v1.5, 2026-11-12: MAZEHOLD cloud save, weekly raid ranking and account deletion applied)
                    (v1.4, 2026-10-27: studio-run in-game ranking (Firebase Authentication + Cloud Firestore) applied)
                    (v1.3, 2026-09-01: Google Play Games Services sign-in + leaderboard applied)
                    (v1.2, 2026-08-20: in-app purchases (ad removal) applied)
                    (v1.1, 2026-08-19: AdMob + Firebase Analytics/Crashlytics applied)
 
+  Updated in v1.6: notice, summary, [S2.1] display name, anonymous user ID and what needs sign-in, [S2.2] Exception 3,
+    [S3], [S4] row and paragraph, [S7], [S9], [S12.5], [S12.6], [S15]. Sortini wording unchanged. Keep in sync with the Korean memo.
   Updated in v1.5: meta description, notice (Section 12.6 sentence), summary, [S2.2] Exception 2
     marked (Sortini) + new Exception 3 (MAZEHOLD cloud save and stage/raid ranking), [S3] purposes,
     [S4] Firestore row (cloud save, weekly raid ranking) and paragraph, [S7] cloud backup sentence,
@@ -123,16 +126,16 @@
         <article class="doc">
 
           <div class="doc-meta">
-            <span><b>Effective</b> 12 November 2026</span>
-            <span><b>Last updated</b> 12 November 2026</span>
-            <span><b>Version</b> 1.5</span>
+            <span><b>Effective</b> 31 December 2026</span>
+            <span><b>Last updated</b> 24 December 2026</span>
+            <span><b>Version</b> 1.6</span>
           </div>
 
           <div class="note">
-            <strong>Notice of revision.</strong> We revised this policy to version 1.5 for MAZEHOLD's cloud save, raid ranking and account deletion.
-            It takes effect on <strong>12 November 2026</strong>. You can delete your in-game ranking record at any time (Section 12.5).
-            You can also delete your account and all of its server data (Section 12.6).
-            See <a href="#s15">15. Revision History</a> for the main changes.
+            <strong>Notice of revision.</strong> We have revised this policy to version 1.6 to introduce name-only participation in the MAZEHOLD rankings.
+            It takes effect on <strong>31 December 2026</strong>. Until then, version 1.5 (effective 12 November 2026) applies,
+            and name-only participation will be available from the effective date.
+            See <a href="#s15">15. Revision History</a> for what is changing.
           </div>
 
           <div class="note note--sky">
@@ -145,6 +148,8 @@
             nickname, highest cleared level, and cumulative best clear time are stored with
             Firebase (Google LLC) and shown to other players. You can erase your ranking record at
             any time with the <em>Delete Ranking Record</em> button in the game's settings.
+            In MAZEHOLD, you can also join the stage and endless rankings without signing in by entering a name
+            of your choice. That name and your records are shown to other players.
             In MAZEHOLD, signing in backs up your game progress to the cloud, and
             <em>Option → Delete Account</em> in the game erases your account and all data stored on our servers.
             Advertising identifiers and device information may be transmitted to
@@ -205,9 +210,17 @@
             dates of birth, phone numbers, or addresses inside the game.
           </p>
           <p>
+            However, to join the rankings, MAZEHOLD asks for a <strong>display name (1–12 characters)</strong> that you
+            choose. Please do not enter your real name or contact details. Firebase Authentication then creates a random
+            <strong>anonymous user ID</strong>; we do not receive an email address or phone number. No anonymous user ID is
+            created if you only view the rankings.
+          </p>
+          <p>
             You may optionally sign in with <strong>Google Play Games</strong> to use the
-            leaderboard and the in-game ranking. Signing in is <strong>optional</strong>; everything
-            except the leaderboard and ranking works without it. When you sign in, the gamer profile
+            leaderboard and the in-game ranking. Signing in is <strong>optional</strong>.
+            Without signing in, you cannot use Google Play Games leaderboards, cloud save, rankings that require sign-in
+            (the Sortini in-game ranking and the MAZEHOLD raid ranking) or sign-in rewards. All other game features remain
+            available. When you sign in, the gamer profile
             that Google Play Games Services derives from your Google account — <strong>player ID,
             gamer nickname, and avatar</strong> — is linked to the game. We do not receive your
             Google account email address or real name.
@@ -268,19 +281,22 @@
             <em>Delete Ranking Record</em> button in Settings (Section 12.5).
           </p>
           <p>
-            <strong>Exception 3: cloud save and in-game ranking (MAZEHOLD)</strong> — if you are signed
-            in to Google Play Games in MAZEHOLD, the following information is stored in
-            <strong>Cloud Firestore</strong> (Google LLC; data location: Seoul, Republic of Korea), keyed by your Firebase user ID.
+            <strong>Exception 3: cloud save and in-game ranking (MAZEHOLD)</strong> — if you sign
+            in to Google Play Games in MAZEHOLD, or join the rankings by entering a name, the following information is stored in
+            <strong>Cloud Firestore</strong> (Google LLC; data location: Seoul, Republic of Korea), keyed by your Firebase user ID
+            (an anonymous user ID if you only entered a name).
           </p>
           <ul>
             <li><strong>Cloud save</strong> — game progress data (currency, owned towers, records). It is a backup that lets you continue on a new phone, and it is stored only when you are signed in.</li>
-            <li><strong>Stage ranking</strong> — display name (Play Games nickname) and score</li>
-            <li><strong>Weekly raid ranking</strong> — display name, score and related raid records</li>
+            <li><strong>Stage and endless rankings</strong> — display name (your Play Games nickname or the name you entered), wave reached, time taken, whether you cleared the stage, score and last update time. These rankings are also visible to players who are not signed in.</li>
+            <li><strong>Weekly raid ranking</strong> — display name, score and related raid records (signed-in players only)</li>
           </ul>
           <p>
             Display names and scores in the rankings are shown to other players on the game's
             ranking screens. You can delete all of this at once with <em>Option → Delete Account</em>
             in the game (Section 12.6).
+            If you joined by entering a name only, you can delete those records with
+            <em>Options → Delete Ranking Record</em> (Section 12.5).
           </p>
           <p>
             Our games include the <strong>Google AdMob</strong> SDK for advertising and the
@@ -328,7 +344,7 @@
           <ul>
             <li>Providing game functionality and saving progress (processed on your device)</li>
             <li>Providing leaderboard rankings (Google Play Games Services — signed-in users only)</li>
-            <li>Providing the in-game ranking — storing ranking records, calculating ranks, and showing them to other players (Firebase Authentication / Cloud Firestore — signed-in users only)</li>
+            <li>Providing the in-game ranking — storing ranking records, calculating ranks, and showing them to other players (Firebase Authentication / Cloud Firestore — only for signed-in players, or players who joined by entering a name in MAZEHOLD)</li>
             <li>Cloud save — restoring game progress when you change phones (MAZEHOLD, Cloud Firestore — signed-in users only)</li>
             <li>Serving advertising and measuring its performance (Google AdMob)</li>
             <li>Diagnosing crashes and improving stability (Firebase Crashlytics)</li>
@@ -386,8 +402,8 @@
                 </tr>
                 <tr>
                   <td>Firebase Authentication / Cloud Firestore (Google LLC)</td>
-                  <td>Sign-in verification and ranking record storage for our own in-game ranking, and cloud save (MAZEHOLD) — Play Games signed-in users only</td>
-                  <td>Firebase user ID (linked to Play Games player ID), Play Games nickname, highest cleared level, cumulative best clear time, ranking score, last update time, cloud save (game progress data — currency, owned towers, records; signed-in users only), weekly raid ranking (display name, score)</td>
+                  <td>Sign-in verification and ranking record storage for our own in-game ranking, and cloud save (MAZEHOLD) — only for signed-in Play Games users, and MAZEHOLD players who joined the rankings by entering a name (cloud save is for signed-in users only)</td>
+                  <td>Firebase user ID (linked to Play Games player ID), Play Games nickname, highest cleared level, cumulative best clear time, ranking score, last update time, cloud save (game progress data — currency, owned towers, records; signed-in users only), weekly raid ranking (display name, score), anonymous user ID, the display name you entered, wave reached, time taken and clear status (MAZEHOLD)</td>
                   <td><a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener noreferrer">View</a></td>
                 </tr>
                 <tr>
@@ -426,8 +442,8 @@
           </p>
           <p>
             Firebase Authentication and Cloud Firestore are used only for the in-game ranking that
-            we operate ourselves and for cloud save. Firebase Authentication verifies players who sign in with their
-            Play Games account, and Cloud Firestore stores the ranking records and cloud save data described in
+            we operate ourselves and for cloud save. Firebase Authentication identifies players signed in
+            with Play Games, or (anonymously) MAZEHOLD players who joined by entering a name, and Cloud Firestore stores the ranking records and cloud save data described in
             Section 2.2. The Google Play Games leaderboard is managed separately by Google and
             continues to be offered alongside it.
           </p>
@@ -499,8 +515,8 @@
             under 14 (Republic of Korea).
           </p>
           <p>
-            We collect no names or contact details inside the game (if you join the in-game
-            ranking, we process only your Play Games nickname and game records; in MAZEHOLD, signing in
+            We do not ask for real names or contact details in our games (if you join an in-game ranking, we
+            process only your Play Games nickname, or the display name you entered in MAZEHOLD, and your game records; in MAZEHOLD, signing in
             also backs up your game progress to the cloud), and we cap AdMob's maximum ad content rating at G (general audiences) so that
             ads unsuitable for children are not shown. If we learn that we have received personal
             information from a child, we will delete it promptly.
@@ -553,6 +569,9 @@
               been updated for a long time may be removed. Your ranking record remains even if you
               uninstall the game or use <em>Reset Data</em>; to delete it, follow Section 12.5.
               MAZEHOLD ranking records are <strong>deleted immediately</strong> when you delete your account (Section 12.6).
+              Records from name-only participation in MAZEHOLD are also kept until you delete them. Once the game is
+              uninstalled the anonymous user ID cannot be recovered, so please delete your records in the game
+              <strong>before uninstalling</strong>.
             </li>
             <li>
               <strong>Cloud save (MAZEHOLD)</strong> — retained by us in Cloud Firestore (Google LLC)
@@ -692,6 +711,12 @@
               include your <strong>Play Games nickname</strong> so we can find your record; we will
               act on it without undue delay once confirmed.
             </li>
+            <li>
+              <strong>If you joined by name only (MAZEHOLD)</strong> — players who joined the MAZEHOLD rankings by name only can also
+              delete their name and records from the rankings right away, without signing in, using <em>Delete Ranking Record</em> in Options.
+              The anonymous user ID that remains afterwards is not linked to any name or ranking record. To delete the anonymous account
+              as well, or if you have already uninstalled the game, follow Section 12.6.
+            </li>
           </ul>
 
           <h3 id="account-delete">12.6 Deleting your account</h3>
@@ -715,6 +740,12 @@
               <strong>Difference from Delete Ranking Record</strong> — <em>Delete Ranking Record</em>
               (Section 12.5) removes only your ranking records and keeps your account and cloud save.
               <em>Delete Account</em> removes your account, cloud save, and ranking records.
+            </li>
+            <li>
+              <strong>If you joined by name only</strong> — <em>Delete Account</em> in the game requires Google Play Games sign-in.
+              If you joined by name only and also want your anonymous account deleted, email us the <strong>name, stage, wave and time</strong>
+              shown in the rankings <strong>before</strong> using <em>Delete Ranking Record</em>. You can use the same method if you have already
+              uninstalled the game. Once we find the record, we delete it together with the anonymous account.
             </li>
           </ul>
           <p>
@@ -757,6 +788,11 @@
                 </tr>
               </thead>
               <tbody>
+                <tr>
+                  <td>1.6</td>
+                  <td>2026-12-31</td>
+                  <td>Revision for name-only participation in the MAZEHOLD rankings — display name entry, anonymous user ID, ranking fields and visibility (including players who are not signed in), retention and deletion [Summary / S2.1 / S2.2 / S3 / S4 / S7 / S9 / S12.5 / S12.6]</td>
+                </tr>
                 <tr>
                   <td>1.5</td>
                   <td>2026-11-12</td>
