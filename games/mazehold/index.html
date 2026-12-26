@@ -28,7 +28,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin />
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap" />
-  <link rel="stylesheet" href="/assets/css/style.css?v=2026122601" />
+  <link rel="stylesheet" href="/assets/css/style.css?v=2026122602" />
   <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -1052,15 +1052,22 @@
                 <li>스테이지 1 의 무료 2배속을 웨이브 3 부터 쓸 수 있습니다(전에는 W10 을 넘긴 뒤)</li>
                 <li>무한모드에서 다시 하면 웨이브 1 이 아니라 저장한 미로로 W101 부터 시작합니다(티켓 1장 · 순위에는 오르지 않습니다)</li>
                 <li>처음 하는 분은 웨이브 5 부터 「다음 웨이브」 를 누를 수 있습니다. 그 전에는 몬스터를 다 잡으면 저절로 넘어갑니다</li>
+                <li>1.4.3과 1.4.4에서 초반이 어떻게 쉬워졌는지는 <a href="/games/mazehold/guide/#easier">「웨이브 50까지 따라 하기」</a>에 표로 정리했습니다</li>
               </ul>
               <p class="changelog__group">고침</p>
               <ul>
                 <li>로비로 나가면 미로가 저장되지 않던 문제. 예전에 깬 스테이지에 저장된 미로가 없으면 스테이지마다 사과 루비 60 을 한 번 드립니다. 예전 미로는 되살릴 수 없어, W100 을 한 번 더 깨면 저장됩니다</li>
-                <li>유도탄이 몬스터가 걷는 길을 비켜 가던 문제</li>
-                <li>입구가 둘인 스테이지에서 하데스 · 유도탄 · 포세이돈 · 리틀 포세이돈이 위쪽 몬스터를 따라가지 못하던 문제</li>
+                <li>유도탄: 몬스터가 걷는 길을 비켜 날아갈 때가 있던 문제. 이제 모든 스테이지에서 몬스터가 걷는 길을 따라 입구 쪽으로 거슬러 날아갑니다</li>
+                <li>유도탄: 입구가 둘인 스테이지(3 교차 회로 · 4 봉쇄 회로)에서 왼쪽 입구 쪽으로만 날아가던 문제. 이제 쏘는 순간 두 길 가운데 맞힐 몬스터가 더 많은 쪽으로 갑니다</li>
+                <li>하데스: 같은 스테이지에서 망령이 늘 왼쪽 입구 쪽으로만 날아가던 문제. 이제 쓰러진 몬스터가 들어온 입구 쪽으로 날아갑니다</li>
+                <li>포세이돈 · 리틀 포세이돈: 같은 스테이지에서 물결이 왼쪽 길만 지나가던 문제. 이제 두 길을 모두 지나갑니다</li>
                 <li>구글 계정을 바꿀 때 두 계정의 진행이 섞일 수 있던 문제</li>
                 <li>마지막 웨이브에서 남은 시간의 끝자리가 잘려 보이던 문제</li>
               </ul>
+              <div class="changelog__clips">
+                <figure class="shot"><video class="loop" src="/assets/img/games/mazehold/guide/ko/22_homing.mp4" poster="/assets/img/games/mazehold/guide/ko/22_homing.webp" width="1280" height="576" muted loop playsinline preload="none" aria-label="유도탄 — 고치기 전에는 몬스터가 없는 곳으로, 지금은 몬스터가 걷는 길로 · 누르면 멈춥니다"></video><figcaption>유도탄 — 고치기 전에는 몬스터가 없는 곳으로, 지금은 몬스터가 걷는 길로 · 누르면 멈춥니다</figcaption></figure>
+                <figure class="shot"><video class="loop" src="/assets/img/games/mazehold/guide/ko/23_hades.mp4" poster="/assets/img/games/mazehold/guide/ko/23_hades.webp" width="1280" height="576" muted loop playsinline preload="none" aria-label="하데스 — 고치기 전에는 망령이 왼쪽 입구 쪽으로, 지금은 몬스터가 들어온 위쪽 입구 쪽으로 · 누르면 멈춥니다"></video><figcaption>하데스 — 고치기 전에는 망령이 왼쪽 입구 쪽으로, 지금은 몬스터가 들어온 위쪽 입구 쪽으로 · 누르면 멈춥니다</figcaption></figure>
+              </div>
               <img class="changelog__shot" src="/assets/img/games/mazehold/guide/ko/20_clear.webp" alt="W100 을 깬 화면 — 「∞ 무한모드 계속 · 순위 도전」 과 「로비로 · 미로 저장」 단추" width="1090" height="550" loading="lazy" />
             </details>
           </li>
@@ -1357,5 +1364,30 @@
       <p class="site-footer__note">일부 그림은 AI 도구로 만들었습니다.</p>
     </div>
   </footer>
+  <!-- 영상: 화면에 들어오면 소리 없이 재생. 움직임 줄이기 설정이면 멈춘 그림(poster)만 보이고, 누르면 재생/멈춤 -->
+  <script>
+    (function () {
+      var calm = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+      var seen = !calm && 'IntersectionObserver' in window && new IntersectionObserver(function (list) {
+        list.forEach(function (e) {
+          var v = e.target;
+          if (e.isIntersecting && !v.dataset.stopped) { var p = v.play(); if (p) p.catch(function () {}); }
+          else v.pause();
+        });
+      }, { threshold: 0.35 });
+      document.querySelectorAll('video.loop').forEach(function (v) {
+        v.muted = true;
+        v.tabIndex = 0;
+        function flip() {
+          if (v.paused) { delete v.dataset.stopped; v.play(); } else { v.dataset.stopped = '1'; v.pause(); }
+        }
+        v.addEventListener('click', flip);
+        v.addEventListener('keydown', function (e) {
+          if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); flip(); }
+        });
+        if (seen) seen.observe(v);
+      });
+    })();
+  </script>
 </body>
 </html>

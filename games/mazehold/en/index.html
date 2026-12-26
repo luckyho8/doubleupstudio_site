@@ -28,7 +28,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin />
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap" />
-  <link rel="stylesheet" href="/assets/css/style.css?v=2026122601" />
+  <link rel="stylesheet" href="/assets/css/style.css?v=2026122602" />
   <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -1037,15 +1037,22 @@
                 <li>Free 2x speed on Stage 1 now starts at wave 3 (it used to start after W10)</li>
                 <li>Restarting an Endless run now starts from W101 with your saved maze instead of wave 1 (1 ticket, not ranked)</li>
                 <li>New players can tap NEXT from wave 5. Before that, the next wave starts by itself once every monster is defeated</li>
+                <li>See <a href="/games/mazehold/guide/en/#easier">"Reach wave 50, step by step"</a> for everything that got easier in 1.4.3 and 1.4.4</li>
               </ul>
               <p class="changelog__group">Fixes</p>
               <ul>
                 <li>Mazes weren't saved if you went back to the lobby. For each stage you cleared before this update that has no saved maze, you get 60 rubies once. Old mazes can't be restored, so clear W100 once more to save one</li>
-                <li>Homing missiles sometimes flew off the path monsters were walking on</li>
-                <li>On stages with two entrances, Hades, Homing, Poseidon and Little Poseidon didn't follow monsters from the top entrance</li>
+                <li>Homing: missiles sometimes flew off the path monsters were walking on. On every stage they now join that path and fly back along it toward the entrance</li>
+                <li>Homing: on Stage 3 Cross Circuit and Stage 4 Lockdown Circuit, missiles only flew toward the left entrance. They now take whichever path has more monsters to hit when fired</li>
+                <li>Hades: on the same stages, souls always flew toward the left entrance. They now fly toward the entrance the fallen monster came from</li>
+                <li>Poseidon and Little Poseidon: on the same stages, their tidal waves only swept the left path. They now sweep both paths</li>
                 <li>Progress from two Google accounts could mix when you switched accounts</li>
                 <li>The last digit of the timer was cut off on the final wave</li>
               </ul>
+              <div class="changelog__clips">
+                <figure class="shot"><video class="loop" src="/assets/img/games/mazehold/guide/en/22_homing.mp4" poster="/assets/img/games/mazehold/guide/en/22_homing.webp" width="1280" height="576" muted loop playsinline preload="none" aria-label="Homing. Before: missiles flew where there were no monsters. Now: they follow the monsters' path · tap to pause"></video><figcaption>Homing. Before: missiles flew where there were no monsters. Now: they follow the monsters' path · tap to pause</figcaption></figure>
+                <figure class="shot"><video class="loop" src="/assets/img/games/mazehold/guide/en/23_hades.mp4" poster="/assets/img/games/mazehold/guide/en/23_hades.webp" width="1280" height="576" muted loop playsinline preload="none" aria-label="Hades. Before: souls flew toward the left entrance. Now: toward the top entrance the monster came from · tap to pause"></video><figcaption>Hades. Before: souls flew toward the left entrance. Now: toward the top entrance the monster came from · tap to pause</figcaption></figure>
+              </div>
               <img class="changelog__shot" src="/assets/img/games/mazehold/guide/en/20_clear.webp" alt="The screen after clearing W100, with the ∞ ENDLESS · RANKED and LOBBY · SAVE MAZE buttons" width="1090" height="550" loading="lazy" />
             </details>
           </li>
@@ -1342,5 +1349,30 @@
       <p class="site-footer__note">Some artwork was made with AI tools.</p>
     </div>
   </footer>
+  <!-- 영상: 화면에 들어오면 소리 없이 재생. 움직임 줄이기 설정이면 멈춘 그림(poster)만 보이고, 누르면 재생/멈춤 -->
+  <script>
+    (function () {
+      var calm = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+      var seen = !calm && 'IntersectionObserver' in window && new IntersectionObserver(function (list) {
+        list.forEach(function (e) {
+          var v = e.target;
+          if (e.isIntersecting && !v.dataset.stopped) { var p = v.play(); if (p) p.catch(function () {}); }
+          else v.pause();
+        });
+      }, { threshold: 0.35 });
+      document.querySelectorAll('video.loop').forEach(function (v) {
+        v.muted = true;
+        v.tabIndex = 0;
+        function flip() {
+          if (v.paused) { delete v.dataset.stopped; v.play(); } else { v.dataset.stopped = '1'; v.pause(); }
+        }
+        v.addEventListener('click', flip);
+        v.addEventListener('keydown', function (e) {
+          if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); flip(); }
+        });
+        if (seen) seen.observe(v);
+      });
+    })();
+  </script>
 </body>
 </html>
