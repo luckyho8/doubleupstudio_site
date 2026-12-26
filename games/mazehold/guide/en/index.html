@@ -28,12 +28,12 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin />
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap" />
-  <link rel="stylesheet" href="/assets/css/style.css?v=2026122401" />
+  <link rel="stylesheet" href="/assets/css/style.css?v=2026122601" />
 </head>
 
 <!--
   MAZEHOLD new player guide (English). Korean: /games/mazehold/guide/ — update both files together.
-  Numbers and names follow the 1.4.3 game data.
+  Numbers and names follow the 1.4.4 game data.
 -->
 
 <body>
@@ -145,7 +145,7 @@
           <li><b>Top left</b> — gold, gate HP, wave, monsters on the map</li>
           <li><b>Left</b> — time left. Most waves last 30 seconds; boss waves (10, 20, 30 …) last 55. When time runs out, the next wave comes.</li>
           <li><b>Right</b> — towers you can build. The number under each one is its gold cost.</li>
-          <li><b>NEXT</b> — calls the next wave early. At first, through wave 9, you need to defeat every monster before you can tap it.</li>
+          <li><b>NEXT</b> — calls the next wave early. When you're new, it unlocks at wave 5; until then, the next wave starts by itself once every monster is defeated.</li>
         </ul>
       </div>
     </section>
@@ -195,9 +195,28 @@
                 <li>100 rubies</li>
                 <li>Long-Range Tower</li>
                 <li>Old Padlock (gate max HP +2)</li>
-                <li>Free 2x speed on Stage 1</li>
               </ul></dd>
             </dl>
+          </div>
+          <div class="wave-steps">
+            <h4>One new thing at a time</h4>
+            <table class="fact-table">
+              <thead><tr><th scope="col">Wave</th><th scope="col">What you learn</th><th scope="col" class="n">Rubies</th></tr></thead>
+              <tbody>
+                <tr><th scope="row">2</th><td>Place a free practice tower and tap it: range, selling, and choosing its target</td><td class="n">20</td></tr>
+                <tr><th scope="row">3</th><td>Turn on 2x speed</td><td class="n">20</td></tr>
+                <tr><th scope="row">5</th><td>Call the next wave early with NEXT</td><td class="n">20</td></tr>
+                <tr><th scope="row">8</th><td>Deck appears: choose the towers you fight with</td><td class="n"></td></tr>
+                <tr><th scope="row">9</th><td>Boost appears: spend rubies to power up towers</td><td class="n"></td></tr>
+                <tr><th scope="row">10</th><td>Wallet Upgrade appears: hold more gold</td><td class="n"></td></tr>
+              </tbody>
+            </table>
+            <p>You get each reward once, the moment you try the step, until you clear wave 10 on Stage 1. If you miss one in your first battle, you can still get it in a later run. The wave 8–10 buttons appear one by one only in your very first battle; after that, they're there from the start.</p>
+            <div class="trio">
+              <figure class="shot shot--map shot--17"><a href="/assets/img/games/mazehold/guide/en/17_practice.webp" target="_blank" rel="noopener"><img src="/assets/img/games/mazehold/guide/en/17_practice.webp" alt="Wave 2 · tap the practice tower" width="1600" height="720" loading="lazy" /></a><figcaption>Wave 2 · tap the practice tower</figcaption></figure>
+              <figure class="shot shot--map shot--18"><a href="/assets/img/games/mazehold/guide/en/18_speed.webp" target="_blank" rel="noopener"><img src="/assets/img/games/mazehold/guide/en/18_speed.webp" alt="Wave 3 · turn on 2x speed" width="1600" height="720" loading="lazy" /></a><figcaption>Wave 3 · turn on 2x speed</figcaption></figure>
+              <figure class="shot shot--map shot--19"><a href="/assets/img/games/mazehold/guide/en/19_next.webp" target="_blank" rel="noopener"><img src="/assets/img/games/mazehold/guide/en/19_next.webp" alt="Wave 5 · call the next wave" width="1600" height="720" loading="lazy" /></a><figcaption>Wave 5 · call the next wave</figcaption></figure>
+            </div>
           </div>
         </article>
         <article class="wave-card" id="w11-20">
@@ -351,6 +370,7 @@
           <li>Stage 1 goes to wave 100. From wave 51, monsters get tougher much faster.</li>
           <li>Clear wave 80 to get the <b>Slime Radar Tower</b>. Slime Mobs appear from wave 81, and normal towers can't target them. If your deck (the towers you take into battle) is full, swap one out right away.</li>
           <li>Clear wave 100 for the first time to get the <b>Divine Shot</b> tower and open Stage 2.</li>
+          <li>Clear wave 100 and your maze is saved, so you can play Endless from wave 101 any time for 1 ticket.</li>
         </ul>
         <div class="link-grid" style="margin-top:2rem">
           <a class="panel link-card" href="/games/mazehold/en/#how">

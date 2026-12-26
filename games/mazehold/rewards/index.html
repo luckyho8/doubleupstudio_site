@@ -28,12 +28,12 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin />
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap" />
-  <link rel="stylesheet" href="/assets/css/style.css?v=2026122402" />
+  <link rel="stylesheet" href="/assets/css/style.css?v=2026122601" />
 </head>
 
 <!--
   메이즈홀드 보상 모아보기 (한국어). 영문판: /games/mazehold/rewards/en/ — 수정 시 두 파일을 함께 갱신.
-  숫자 · 이름 · 조건은 게임 데이터에서 온 것이라 짐작으로 고치지 않는다. 게임이 바뀌면 맨 위 「1.4.3 기준」 도 함께 바꾼다.
+  숫자 · 이름 · 조건은 게임 데이터에서 온 것이라 짐작으로 고치지 않는다. 게임이 바뀌면 맨 위 「1.4.4 기준」 도 함께 바꾼다.
   같은 숫자가 게임 페이지(일일 미션 · 스테이지 · 무한모드)와 처음 하는 분 안내에도 있다 → 함께 맞춘다.
 -->
 
@@ -60,7 +60,7 @@
       <div class="wrap">
         <p class="eyebrow"><a href="/games/mazehold/">MAZEHOLD</a></p>
         <article class="doc reward-doc">
-          <h1>보상 모아보기 <span class="tag tag--lime">1.4.3 기준</span></h1>
+          <h1>보상 모아보기 <span class="tag tag--lime">1.4.4 기준</span></h1>
           <p>메이즈홀드에서 결제 없이 받을 수 있는 보상을 한곳에 모았습니다.</p>
           <nav class="reward-toc" aria-label="이 페이지 바로가기">
             <a href="#daily">매일 루비</a>
@@ -106,8 +106,8 @@
 <li>미션, 무한 루비 한도, 광고 횟수, 무료 10회, 레이드 판 수는 모두 휴대폰 시각 자정에 새로 바뀝니다.</li>
 </ul>
 <h2 id="endless">2. 무한모드 루비</h2>
-<p>웨이브 100을 깬 화면에서 「∞ 무한모드 계속」이나 「나중에 이어가기」를 누르면 그 판이 출발점으로 남습니다. 그 뒤로는 스테이지 카드의 「∞ W101부터」로 티켓 1장에 몇 번이든 다시 할 수 있습니다.</p>
-<p class="note"><strong>「로비로」를 누르면 출발점이 남지 않습니다.</strong> 출발점은 휴대폰에만 저장되므로, 폰을 바꾸거나 앱을 다시 설치하면 웨이브 100을 다시 깨야 합니다.</p>
+<p>웨이브 100을 깨면 그 미로가 저장됩니다. 그 뒤로는 스테이지 카드의 「∞ 무한모드 W101부터」로 티켓 1장에 몇 번이든 다시 할 수 있습니다. 대문과 목숨은 가득 채우고 시작합니다.</p>
+<p class="note"><strong>구글 로그인을 해 두세요.</strong> 로그인하면 저장한 미로도 함께 보관되어, 새 폰에서 같은 계정으로 로그인하면 이어집니다. 로그인하지 않고 앱을 지우면 미로도 사라질 수 있습니다.</p>
 <table class="reward">
 <thead><tr><th scope="col">스테이지</th><th scope="col" class="n">10<wbr />웨이브마다 (매일)</th><th scope="col" class="n">W150 통과까지 한 판</th><th scope="col" class="n">새 기록 10<wbr />웨이브마다</th></tr></thead><tbody>
 <tr><th scope="row">1. 외곽 회로</th><td class="n">4</td><td class="n">20</td><td class="n">10</td></tr>
@@ -121,6 +121,7 @@
 <li><strong>매일 받는 루비:</strong> 모든 스테이지를 합쳐 하루 60까지입니다. 그 웨이브를 통과해 다음 웨이브로 넘어갈 때 받습니다. 새 기록이 아니어도, 어제처럼 W150까지 통과하면 다음 날 다시 받습니다.</li>
 <li><strong>새 기록 루비:</strong> 그 스테이지의 무한 최고 기록을 넘을 때 자리마다 한 번 받습니다. 하루 60과 별개입니다.</li>
 <li><strong>이정표 루비:</strong> 스테이지마다 한 번씩, W120: 20 · W150: 30 · W200: 50 · W250: 70 · W300: 100. 스테이지 하나에 모두 270입니다. 이것도 하루 60과 별개입니다.</li>
+<li><strong>순위:</strong> 저장한 미로로 해도 루비는 똑같이 받습니다. 무한 순위에는 1웨이브부터 이어 간 판만 오릅니다.</li>
 </ul>
 <h2 id="stages">3. 스테이지 보상 (처음 한 번)</h2>
 <table class="reward">
@@ -133,7 +134,7 @@
 <tr><th scope="row">6. 심연 회로</th><td>W10 ~ W90, 10웨이브마다 80</td><td class="n">600</td><td class="n">1,320</td></tr>
 <tr class="total"><th scope="row" colspan="3">모두</th><td class="n">4,640</td></tr>
 </tbody></table>
-<p><strong>광고 2배:</strong> 판이 끝난 결과 화면에서 광고를 보면 그 판에서 받은 루비를 한 번 더 받습니다. 한 판에 한 번이고 패배 루비도 포함됩니다. 스테이지 1의 웨이브 루비는 빠집니다. 도중에 나가면 받을 수 없습니다(무한모드는 W101을 시작했다면 중간에 끝내도 됩니다). 웨이브 100을 깼다면 무한모드로 넘어가기 전에 봐야 합니다.</p>
+<p><strong>광고 2배:</strong> 판이 끝난 결과 화면에서 광고를 보면 그 판에서 받은 루비를 한 번 더 받습니다. 한 판에 한 번이고 패배 루비도 포함됩니다. 스테이지 1의 웨이브 루비와 첫 판 안내 루비는 빠집니다. 도중에 나가면 받을 수 없습니다(무한모드는 W101을 시작했다면 중간에 끝내도 됩니다). 웨이브 100을 깼다면 무한모드로 넘어가기 전에 봐야 합니다.</p>
 <details class="fold">
 <summary><b>타워</b><span>스테이지 1 · 2 · 5에서 받는 타워</span></summary>
 <div class="fold__body">
@@ -188,10 +189,13 @@
 <tr><th scope="row">두 번째 패배</th><td class="n">190</td></tr>
 <tr><th scope="row">구글 Play 게임즈 로그인</th><td class="n">50</td></tr>
 <tr><th scope="row">게임 옵션에서 메이즈홀드 홈페이지 카드를 처음 누를 때</th><td class="n">50</td></tr>
-<tr class="total"><th scope="row">합계</th><td class="n">340</td></tr>
+<tr><th scope="row">스테이지 1 첫 판 안내를 직접 해 볼 때<small>연습 타워 누르기 · 2배속 · 다음 웨이브, 20씩 3번</small></th><td class="n">60</td></tr>
+<tr class="total"><th scope="row">합계</th><td class="n">400</td></tr>
 </tbody></table>
 <ul>
 <li>패배 루비는 어느 스테이지에서 져도 받습니다. 무한모드와 레이드는 세지 않습니다.</li>
+<li>첫 판 안내 루비는 스테이지 1에서 웨이브 10을 아직 깨지 못했을 때 받을 수 있습니다.</li>
+<li>1.4.3 이하에서 웨이브 100을 깼는데 저장된 미로가 없으면, 1.4.4로 업데이트한 뒤 로비에서 그런 스테이지마다 사과 루비 60을 한 번 받습니다. 위 합계에는 넣지 않았습니다. 이런 스테이지는 웨이브 100을 한 번 더 깨면 무한모드가 열립니다.</li>
 </ul>
 <p class="note">홈페이지 루비는 인터넷에 연결된 상태에서 <strong>게임 안 옵션의 카드를 눌러야</strong> 받습니다. 브라우저로 바로 들어오면 받을 수 없습니다.</p>
 <ul>

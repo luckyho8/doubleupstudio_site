@@ -28,12 +28,12 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin />
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap" />
-  <link rel="stylesheet" href="/assets/css/style.css?v=2026122401" />
+  <link rel="stylesheet" href="/assets/css/style.css?v=2026122601" />
 </head>
 
 <!--
   메이즈홀드 처음 하는 분 안내 (한국어). 영문판: /games/mazehold/guide/en/ — 수정 시 두 파일을 함께 갱신.
-  게임 페이지 맨 위 버튼이 이 주소를 연다. 숫자 · 이름은 1.4.3 게임 데이터 기준 — 스테이지 1 웨이브 · 보상 · 선물 타워가 바뀌면 같이 고친다.
+  게임 페이지 맨 위 버튼이 이 주소를 연다. 숫자 · 이름은 1.4.4 게임 데이터 기준 — 스테이지 1 웨이브 · 보상 · 선물 타워가 바뀌면 같이 고친다.
   그림: assets/img/games/mazehold/guide/{ko,en}/ (이름_zoom.webp = 같은 그림에서 대문 앞만 자른 것). 영상은 한국어 화면이라 영문판에는 쓰지 않는다.
 -->
 
@@ -147,7 +147,7 @@
           <li><b>왼쪽 위</b> — 금화 · 대문 체력 · 웨이브 · 맵에 있는 몬스터 수</li>
           <li><b>왼쪽</b> — 남은 시간. 보통 30초, 보스 웨이브(10 · 20 · 30 …)는 55초입니다. 시간이 다 되면 다음 웨이브가 나옵니다.</li>
           <li><b>오른쪽</b> — 세울 수 있는 타워. 그림 아래 숫자가 설치에 드는 금화입니다.</li>
-          <li><b>「다음 웨이브」</b> — 다음 웨이브를 먼저 부릅니다. 처음에는 웨이브 9까지 몬스터를 다 잡아야 누를 수 있습니다.</li>
+          <li><b>「다음 웨이브」</b> — 다음 웨이브를 먼저 부릅니다. 처음에는 웨이브 5부터 누를 수 있고, 그 전에는 몬스터를 다 잡으면 저절로 넘어갑니다.</li>
         </ul>
       </div>
     </section>
@@ -197,9 +197,28 @@
                 <li>루비 100</li>
                 <li>장거리 타워</li>
                 <li>액세서리 「낡은 자물쇠」(대문 최대 체력 +2)</li>
-                <li>스테이지 1에서 2배속 무료</li>
               </ul></dd>
             </dl>
+          </div>
+          <div class="wave-steps">
+            <h4>웨이브마다 하나씩 배웁니다</h4>
+            <table class="fact-table">
+              <thead><tr><th scope="col">웨이브</th><th scope="col">배우는 것</th><th scope="col" class="n">루비</th></tr></thead>
+              <tbody>
+                <tr><th scope="row">2</th><td>무료 연습 타워를 세우고 눌러 보기 — 사거리, 판매, 먼저 쏠 적 고르기</td><td class="n">20</td></tr>
+                <tr><th scope="row">3</th><td>2배속 켜기</td><td class="n">20</td></tr>
+                <tr><th scope="row">5</th><td>「다음 웨이브」로 먼저 부르기</td><td class="n">20</td></tr>
+                <tr><th scope="row">8</th><td>「타워 편성」이 나타남 — 싸울 타워 고르기</td><td class="n"></td></tr>
+                <tr><th scope="row">9</th><td>「타워 강화」가 나타남 — 루비로 타워 키우기</td><td class="n"></td></tr>
+                <tr><th scope="row">10</th><td>「지갑 업그레이드」가 나타남 — 금화 한도 늘리기</td><td class="n"></td></tr>
+              </tbody>
+            </table>
+            <p>루비는 스테이지 1에서 웨이브 10을 깨기 전에, 직접 해 본 순간 한 번씩 받습니다. 첫 판에 못 받은 것은 다음 판에서 받을 수 있습니다. 웨이브 8 ~ 10의 단추는 첫 판에만 하나씩 나타나고, 다음 판부터는 처음부터 보입니다.</p>
+            <div class="trio">
+              <figure class="shot shot--map shot--17"><a href="/assets/img/games/mazehold/guide/ko/17_practice.webp" target="_blank" rel="noopener"><img src="/assets/img/games/mazehold/guide/ko/17_practice.webp" alt="웨이브 2 · 연습 타워 눌러 보기" width="1600" height="720" loading="lazy" /></a><figcaption>웨이브 2 · 연습 타워 눌러 보기</figcaption></figure>
+              <figure class="shot shot--map shot--18"><a href="/assets/img/games/mazehold/guide/ko/18_speed.webp" target="_blank" rel="noopener"><img src="/assets/img/games/mazehold/guide/ko/18_speed.webp" alt="웨이브 3 · 2배속 켜기" width="1600" height="720" loading="lazy" /></a><figcaption>웨이브 3 · 2배속 켜기</figcaption></figure>
+              <figure class="shot shot--map shot--19"><a href="/assets/img/games/mazehold/guide/ko/19_next.webp" target="_blank" rel="noopener"><img src="/assets/img/games/mazehold/guide/ko/19_next.webp" alt="웨이브 5 · 다음 웨이브 부르기" width="1600" height="720" loading="lazy" /></a><figcaption>웨이브 5 · 다음 웨이브 부르기</figcaption></figure>
+            </div>
           </div>
         </article>
         <article class="wave-card" id="w11-20">
@@ -353,6 +372,7 @@
           <li>스테이지 1은 웨이브 100까지 있습니다. 51부터는 몬스터가 훨씬 빠르게 단단해집니다.</li>
           <li>웨이브 80을 깨면 <b>슬라임 탐지 타워</b>를 받습니다. 웨이브 81부터 나오는 슬라임몹은 보통 타워가 노리지 못합니다. 편성(전투에 가져갈 타워 고르기)이 꽉 찼다면 타워 하나를 빼고 바로 넣으세요.</li>
           <li>웨이브 100까지 처음 깨면 <b>신의총성</b> 타워를 받고 스테이지 2가 열립니다.</li>
+          <li>웨이브 100을 깨면 미로가 저장되어, 티켓 1장으로 언제든 웨이브 101부터 무한모드를 할 수 있습니다.</li>
         </ul>
         <div class="link-grid" style="margin-top:2rem">
           <a class="panel link-card" href="/games/mazehold/#how">

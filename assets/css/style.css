@@ -820,6 +820,19 @@ main { flex: 1 0 auto; }
 .wave-card__grid { display: grid; gap: 1.25rem; }
 .wave-card__shots { display: grid; gap: .75rem; align-content: start; }
 @media (min-width: 860px) { .wave-card__grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.75rem; } }
+/* waves 1-10: what each wave teaches (v1.4.4) */
+.wave-steps { margin-top: 1.25rem; padding-top: 1.1rem; border-top: 2px solid var(--line); }
+.wave-steps h4 { margin: 0 0 .7rem; color: var(--ink); }
+.wave-steps .fact-table { margin-bottom: .9rem; max-width: 760px; }
+.wave-steps .fact-table thead th { white-space: nowrap; }
+.wave-steps .fact-table tbody th { width: 3.6em; }
+.wave-steps .fact-table .n { text-align: right; white-space: nowrap; font-variant-numeric: tabular-nums; }
+.wave-steps .fact-table td.n { color: var(--ink); font-weight: 700; }
+@media (max-width: 480px) { .wave-steps .fact-table th, .wave-steps .fact-table td { padding: .5rem .5rem; } }
+.wave-steps > p { max-width: 74ch; margin: 0 0 1.1rem; color: var(--ink-mid); }
+.wave-steps .trio { margin-bottom: 0; }
+.shot--17 img { object-position: 38% 50%; }
+.shot--18 img, .shot--19 img { object-position: 53% 50%; }
 .wave-facts { margin: 0; }
 .wave-facts dt { font-family: var(--font-pixel); font-weight: 700; color: var(--amber); font-size: .92rem; }
 .wave-facts dd { margin: .15rem 0 1rem; color: var(--ink-mid); }

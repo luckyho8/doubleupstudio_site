@@ -28,7 +28,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin />
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap" />
-  <link rel="stylesheet" href="/assets/css/style.css?v=2026122401" />
+  <link rel="stylesheet" href="/assets/css/style.css?v=2026122601" />
   <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -45,7 +45,7 @@
   "operatingSystem": "Android",
   "image": "https://doubleupstudio.com/assets/img/games/mazehold-og.jpg",
   "url": "https://doubleupstudio.com/games/mazehold/en/",
-  "softwareVersion": "1.4.3",
+  "softwareVersion": "1.4.4",
   "datePublished": "2026-11-24",
   "downloadUrl": "https://play.google.com/store/apps/details?id=com.doubleupstudio.mazehold",
   "offers": {
@@ -118,7 +118,7 @@
               <img src="/assets/img/badges/google-play-en.png" alt="Get it on Google Play" width="145" height="56" />
             </a>
           </div>
-          <p class="release-date">v1.4.3 · UPDATED 2026.12.25 · RELEASED 2026.11.24</p>
+          <p class="release-date">v1.4.4 · UPDATED 2026.12.26 · RELEASED 2026.11.24</p>
           <p class="game-links">
             <span class="game-links__notice">Includes random items (paid)</span>
             <a href="/games/mazehold/probability/en/">Probability</a>
@@ -227,7 +227,7 @@
             <details class="fold">
               <summary><b>Waves and the timer</b><span>When time runs out, waves pile up</span></summary>
               <div class="fold__body">
-                <p>Every wave has a timer. When it runs out, the next wave spawns and piles onto the last one. Ready early? Call it in with "NEXT".</p>
+                <p>Every wave has a timer. When it runs out, the next wave spawns and piles onto the last one. Ready early? Call it in with "NEXT". New to Stage 1? NEXT unlocks at wave 5. Until then, the next wave starts by itself once every monster is defeated.</p>
                 <p>Over 500 monsters on the map locks calling the next wave early (it unlocks below 250); over 1,000 means defeat in 10 seconds, unless you cut them down in time.</p>
               </div>
             </details>
@@ -244,7 +244,8 @@
                   <li>New players skip the lobby and start right in battle.</li>
                   <li>Gift towers join every run until you clear wave 50.</li>
                   <li>The first time you clear wave 10, 20, 30, 40 and 50, you get 100 rubies each.</li>
-                  <li>2x speed is free on Stage 1 after wave 10.</li>
+                  <li>2x speed is free on Stage 1 from wave 3.</li>
+                  <li>Before you clear wave 10, try the 3 first-battle steps to get 20 rubies each, 60 in total.</li>
                 </ul>
                 <p><a href="/games/mazehold/guide/en/">Reach wave 50, step by step →</a></p>
               </div>
@@ -325,7 +326,7 @@
             <details class="fold">
               <summary><b>Ranking</b><span>No sign-in needed to view</span></summary>
               <div class="fold__body">
-                <p>You can see the stage and endless rankings without signing in. Sign in with Google to join them or to see the raid rankings.</p>
+                <p>You can see the stage and endless rankings without signing in. Sign in with Google to join them or to see the raid rankings. Only runs played from wave 1 count for the Endless ranking.</p>
               </div>
             </details>
             <details class="fold">
@@ -969,7 +970,8 @@
           <li class="panel mode-card">
             <h3>∞ Endless mode</h3>
             <p>Clear a stage to keep going from wave 101 with no end. Over time, towers break one by one and rocks fill their cells (clear them with gold). Further in, black holes swallow towers. Compete on how far you get.</p>
-            <p>After clearing W100, tap "∞ ENDLESS MODE" or "PLAY LATER" to keep that run as the stage's start point — replay from W101 as often as you like for 1 ticket (leave before W101 starts and you get the ticket back). <b>If you tap "LOBBY", that run isn't kept.</b></p>
+            <p>Clear W100 and that maze is saved. From then on, tap "∞ ENDLESS W101+" on the stage card to replay it as often as you like for 1 ticket, with full gate HP and lives (leave before W101 starts and you get the ticket back). Each stage keeps one maze; clear it again and the game asks which one to keep. If you cleared the stage before 1.4.4 and have no saved maze, clear W100 once more.</p>
+            <p><b>Only runs played from wave 1 count for the Endless ranking.</b> After clearing W100, tap "∞ ENDLESS · RANKED". If you tap "LOBBY · SAVE MAZE", your maze is kept but that ranked run ends. Runs from a saved maze aren't ranked, but they still earn rubies and count toward your personal best.</p>
             <p>Every 10 waves you pass (W110, W120 …) pays rubies (Stage 1–6: 4 · 5 · 5 · 6 · 7 · 8, up to 60 a day across all stages). Reaching a new 10-wave mark beyond your Endless best pays record rubies (10 · 12 · 12 · 15 · 18 · 20 — outside the daily limit). Milestone rubies (W120 · 150 · 200 · 250 · 300) are paid too.</p>
             <p>Quitting also shows a results screen with this run's rubies and today's Endless rubies; watch an ad to double all Endless rubies from that run (once per run — the button shows only when there are rubies to double).</p>
             <p><a href="/games/mazehold/rewards/en/#endless">More on Endless rubies →</a></p>
@@ -1015,6 +1017,40 @@
         <ul class="changelog">
           <li>
             <details open>
+              <summary>
+                <span class="changelog__head"><span class="changelog__ver">1.4.4 Update</span><span class="changelog__date">2026.12.26</span></span>
+                <span class="changelog__line">Saved mazes · an easier first battle · Endless ranking starts over</span>
+              </summary>
+              <p class="changelog__group">New</p>
+              <ul>
+                <li>Clear W100 and your maze is saved. Start Endless from W101 any time for 1 ticket</li>
+                <li>A saved maze starts with full gate HP and lives</li>
+                <li>Sign in with Google to back up your saved mazes, then sign in with the same account on a new phone to get them back</li>
+                <li>Learn the basics by doing them in your first battle: 20 rubies for each of 3 steps, 60 in total (until you clear W10 on Stage 1)</li>
+              </ul>
+              <p class="changelog__group">Balance</p>
+              <ul>
+                <li>The Endless ranking starts over and counts only runs played from wave 1 (your personal best and the stage rankings stay)</li>
+              </ul>
+              <p class="changelog__group">Quality of life</p>
+              <ul>
+                <li>Free 2x speed on Stage 1 now starts at wave 3 (it used to start after W10)</li>
+                <li>Restarting an Endless run now starts from W101 with your saved maze instead of wave 1 (1 ticket, not ranked)</li>
+                <li>New players can tap NEXT from wave 5. Before that, the next wave starts by itself once every monster is defeated</li>
+              </ul>
+              <p class="changelog__group">Fixes</p>
+              <ul>
+                <li>Mazes weren't saved if you went back to the lobby. For each stage you cleared before this update that has no saved maze, you get 60 rubies once. Old mazes can't be restored, so clear W100 once more to save one</li>
+                <li>Homing missiles sometimes flew off the path monsters were walking on</li>
+                <li>On stages with two entrances, Hades, Homing, Poseidon and Little Poseidon didn't follow monsters from the top entrance</li>
+                <li>Progress from two Google accounts could mix when you switched accounts</li>
+                <li>The last digit of the timer was cut off on the final wave</li>
+              </ul>
+              <img class="changelog__shot" src="/assets/img/games/mazehold/guide/en/20_clear.webp" alt="The screen after clearing W100, with the ∞ ENDLESS · RANKED and LOBBY · SAVE MAZE buttons" width="1090" height="550" loading="lazy" />
+            </details>
+          </li>
+          <li>
+            <details>
               <summary>
                 <span class="changelog__head"><span class="changelog__ver">1.4.3 Update</span><span class="changelog__date">2026.12.25</span></span>
                 <span class="changelog__line">An easier first run: gift towers · straight into battle</span>
