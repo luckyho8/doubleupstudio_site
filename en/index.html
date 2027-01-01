@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="en" class="home">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>DoubleUp Studio | A vibe-coding game studio from Korea</title>
+  <meta name="description" content="Say it. Play it. DoubleUp is a vibe-coding studio from Korea. We talk our ideas through with AI and turn them into real mobile games: Sortini, MAZEHOLD and Energy Pang." />
+  <link rel="canonical" href="https://doubleupstudio.com/en/" />
+  <link rel="alternate" hreflang="ko" href="https://doubleupstudio.com/" />
+  <link rel="alternate" hreflang="en" href="https://doubleupstudio.com/en/" />
+  <link rel="alternate" hreflang="x-default" href="https://doubleupstudio.com/en/" />
+
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="DoubleUp Studio" />
+  <meta property="og:url" content="https://doubleupstudio.com/en/" />
+  <meta property="og:title" content="DoubleUp Studio | A vibe-coding game studio from Korea" />
+  <meta property="og:description" content="DoubleUp is a vibe-coding studio. We talk our ideas through with AI and turn them into real games." />
+  <meta property="og:image" content="https://doubleupstudio.com/assets/img/og-en.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="theme-color" content="#ffffff" />
+
+  <link rel="icon" type="image/svg+xml" href="/assets/img/favicon.svg" />
+  <link rel="icon" type="image/png" sizes="64x64" href="/assets/img/favicon-64.png" />
+  <link rel="apple-touch-icon" href="/assets/img/apple-touch-icon.png" />
+
+  <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin />
+  <link rel="preload" as="font" type="font/woff2" crossorigin href="https://cdn.jsdelivr.net/gh/wanteddev/wanted-sans@v1.0.3/packages/wanted-sans/fonts/webfonts/variable/split/woff2/WantedSansVariable.split.90.woff2" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/wanteddev/wanted-sans@v1.0.3/packages/wanted-sans/fonts/webfonts/variable/split/WantedSansVariable.min.css" />
+  <link rel="stylesheet" href="/assets/css/style.css?v=2027010201" />
+  <link rel="stylesheet" href="/assets/css/home.css?v=2027010201" />
+  <script>document.documentElement.classList.add('js');</script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://doubleupstudio.com/#organization",
+      "name": "DoubleUp Studio",
+      "alternateName": [
+        "더블업 스튜디오",
+        "더블업스튜디오",
+        "DoubleUpStudio"
+      ],
+      "description": "A vibe-coding game studio from Korea that makes mobile games together with AI",
+      "url": "https://doubleupstudio.com/",
+      "logo": "https://doubleupstudio.com/assets/img/logo-mark.png",
+      "email": "contact@doubleupstudio.com",
+      "foundingDate": "2026",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KR"
+      },
+      "knowsAbout": [
+        "Mobile games",
+        "Hyper-casual games",
+        "Puzzle games",
+        "Vibe coding",
+        "Unity"
+      ],
+      "sameAs": [
+        "https://www.youtube.com/@doubleup_studio",
+        "https://www.tiktok.com/@doubleup_studio",
+        "https://www.instagram.com/doubleup_studio/",
+        "https://discord.gg/GhQNpfNh7"
+      ]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://doubleupstudio.com/#website",
+      "name": "DoubleUp Studio",
+      "alternateName": [
+        "더블업 스튜디오",
+        "DoubleUpStudio",
+        "doubleupstudio.com"
+      ],
+      "url": "https://doubleupstudio.com/",
+      "inLanguage": [
+        "ko",
+        "en"
+      ],
+      "publisher": {
+        "@id": "https://doubleupstudio.com/#organization"
+      }
+    }
+  ]
+}
+  </script>
+</head>
+
+<body>
+  <a class="skip-link" href="#games">Skip to content</a>
+
+  <main id="main">
+    <!-- ============================== 첫 화면(놀이) ==============================
+         코드: /assets/js/hero.js  ·  스타일: /assets/css/home.css
+         제목과 소개 글은 그냥 HTML 이라 JS 가 없어도 보이고, JS 가 오면 입력창이 채, 보내기 단추가 공이 됩니다. -->
+    <section class="stage" id="top" tabindex="-1" data-state="intro">
+      <canvas id="cv" aria-hidden="true"></canvas>
+
+      <header class="head" role="banner">
+        <a class="brand" id="logo" href="/en/" aria-label="DoubleUp Studio home">
+          <svg class="brand__mark" viewBox="0 0 209 100" aria-hidden="true" focusable="false"><path fill="var(--logo-a,currentColor)" fill-rule="evenodd" d="M0 0H50A50 50 0 0 1 50 100H0ZM11.99 50.84L39.99 24.84A12.5 12.5 0 0 1 57.01 24.84L85.01 50.84A12.5 12.5 0 0 1 67.99 69.16L48.5 51.06L29.01 69.16A12.5 12.5 0 0 1 11.99 50.84ZM109 0H209V50A50 50 0 0 1 109 50ZM122.49 50.84L150.49 24.84A12.5 12.5 0 0 1 167.51 24.84L195.51 50.84A12.5 12.5 0 0 1 178.49 69.16L159 51.06L139.51 69.16A12.5 12.5 0 0 1 122.49 50.84Z"/><path fill="var(--logo-e,transparent)" d="M11.99 50.84L39.99 24.84A12.5 12.5 0 0 1 57.01 24.84L85.01 50.84A12.5 12.5 0 0 1 67.99 69.16L48.5 51.06L29.01 69.16A12.5 12.5 0 0 1 11.99 50.84ZM122.49 50.84L150.49 24.84A12.5 12.5 0 0 1 167.51 24.84L195.51 50.84A12.5 12.5 0 0 1 178.49 69.16L159 51.06L139.51 69.16A12.5 12.5 0 0 1 122.49 50.84Z"/></svg>
+          <svg class="brand__word brand__word--en" viewBox="0 -46 796 192" aria-hidden="true" focusable="false"><path fill="currentColor" d="M0 50a50 50 0 1 1 100 0a50 50 0 1 1 -100 0ZM25 50a25 25 0 1 0 50 0a25 25 0 1 0 -50 0ZM75 -42h25v142h-25ZM111 50a50 50 0 1 1 100 0a50 50 0 1 1 -100 0ZM136 50a25 25 0 1 0 50 0a25 25 0 1 0 -50 0ZM332 50a50 50 0 1 1 100 0a50 50 0 1 1 -100 0ZM357 50a25 25 0 1 0 50 0a25 25 0 1 0 -50 0ZM332 -42h25v142h-25ZM443 -42h25v142h-25ZM696 50a50 50 0 1 1 100 0a50 50 0 1 1 -100 0ZM721 50a25 25 0 1 0 50 0a25 25 0 1 0 -50 0ZM696 0h25v142h-25Z"/><path fill="none" stroke="currentColor" stroke-width="25" d="M234.5 0V54A33.5 33.5 0 0 0 301.5 54V0M493 50H566.5A37.5 37.5 0 1 0 553.8 78.2M598.5 0V54A33.5 33.5 0 0 0 665.5 54V0"/></svg>
+        </a>
+        <div class="head-right" id="head-right">
+          <nav class="site-nav" id="site-nav" data-open="false" aria-label="Main">
+            <ul>
+              <li><a href="/games/en/">Games</a></li>
+              <li><a href="/about/en/">Studio</a></li>
+              <li><a href="/contact/en/">Contact</a></li>
+            </ul>
+          </nav>
+          <nav class="lang-switch" aria-label="Language">
+            <a href="/" hreflang="ko" lang="ko">한국어</a>
+            <span aria-current="true" lang="en">EN</span>
+          </nav>
+          <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Menu"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 8h16"/><path d="M4 16h16"/></svg></button>
+        </div>
+        <div class="hud" id="hud" hidden>
+          <p class="hud-score"><span class="visually-hidden">Score</span><b id="score">0</b></p>
+          <p class="hud-life" id="life" role="img"><i></i><i></i><i></i></p>
+          <button type="button" id="b-sound" class="ico" aria-pressed="false"></button>
+          <button type="button" id="b-pause" class="ico" aria-label="Pause"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8.5 5v14M15.5 5v14"/></svg></button>
+          <button type="button" id="b-exit" class="ico" aria-label="Leave the game"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg></button>
+        </div>
+      </header>
+
+      <div class="copy">
+        <h1 class="title" id="title"><span>Say it.</span> <span>Play it.</span></h1>
+        <p class="sub" id="sub"><b>DoubleUp is a vibe-coding studio.</b> We talk our ideas through with AI and turn them into real games.</p>
+      </div>
+
+      <div class="reply" id="reply" role="status" hidden></div>
+
+      <form class="ask" id="form" autocomplete="off">
+        <div class="bar" id="bar">
+          <i class="slot" id="slot" aria-hidden="true"></i>
+          <label class="visually-hidden" for="ask">Say what you want to play</label>
+          <input id="ask" type="text" maxlength="60" enterkeyhint="send" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" />
+          <span class="say" id="say" aria-hidden="true"><span id="say-t"></span><i id="say-c"></i></span>
+        </div>
+        <button class="send" id="send" type="submit" aria-label="Send and start the game"><svg viewBox="0 0 48 48" aria-hidden="true" focusable="false"><path d="M24 34.5V14.2M14.8 23.2 24 14l9.2 9.2"/></svg></button>
+      </form>
+
+      <p class="fine" id="fine">A demo: it knows a handful of phrases</p>
+      <div class="under" id="under">
+        <div class="chips" id="chips" role="group" aria-label="Say one more thing"></div>
+        <div class="ends" id="ends" hidden></div>
+      </div>
+
+      <p class="visually-hidden" id="live" aria-live="polite"></p>
+    </section>
+
+    <!-- ============================== 게임 ============================== -->
+    <section class="games" id="games" aria-labelledby="games-h">
+      <h2 class="visually-hidden" id="games-h">Out now, and in the works</h2>
+      <ul class="games-row">
+        <li>
+          <a href="/games/sortini/en/">
+            <div class="pic"><img src="/assets/img/games/sortini-keyart.webp?v=20261113" alt="" width="1200" height="750" loading="lazy" decoding="async" /></div>
+            <div class="cap">
+              <h3>Sortini</h3>
+              <p class="st st--live">Out now</p>
+              <p>Sort the balls, one tube at a time</p>
+              <span class="go" aria-hidden="true"><svg viewBox="0 0 48 48" aria-hidden="true" focusable="false"><path d="M24 34.5V14.2M14.8 23.2 24 14l9.2 9.2"/></svg></span>
+            </div>
+          </a>
+        </li>
+        <li>
+          <a href="/games/mazehold/en/">
+            <div class="pic"><img src="/assets/img/games/mazehold-keyart.webp" alt="" width="1200" height="675" loading="lazy" decoding="async" /></div>
+            <div class="cap">
+              <h3>MAZEHOLD</h3>
+              <p class="st st--live">Out now</p>
+              <p>A tower defense where you build the maze</p>
+              <span class="go" aria-hidden="true"><svg viewBox="0 0 48 48" aria-hidden="true" focusable="false"><path d="M24 34.5V14.2M14.8 23.2 24 14l9.2 9.2"/></svg></span>
+            </div>
+          </a>
+        </li>
+        <li>
+          <a href="/games/energypang/en/">
+            <div class="pic"><img src="/assets/img/games/energypang-keyart-en.webp" alt="" width="1200" height="750" loading="lazy" decoding="async" /></div>
+            <div class="cap">
+              <h3>Energy Pang</h3>
+              <p class="st">In the works</p>
+              <p>Tap to bring the lights back</p>
+              <span class="go" aria-hidden="true"><svg viewBox="0 0 48 48" aria-hidden="true" focusable="false"><path d="M24 34.5V14.2M14.8 23.2 24 14l9.2 9.2"/></svg></span>
+            </div>
+          </a>
+        </li>
+      </ul>
+    </section>
+
+    <!-- ============================== 이름 ============================== -->
+    <section class="band w-coral" aria-labelledby="name-h">
+      <div class="wrap">
+        <div class="name-play" aria-hidden="true">
+          <svg viewBox="0 -56 410 162" focusable="false"><path d="M0 -30h70v22h-70ZM0 -30h24v116h-24ZM0 64h70v22h-70ZM98 -44h24v148h-24ZM50 17h62v22h-62Z"/><path class="n-top" d="M150 -44h22v56h-22ZM238 -44h22v56h-22ZM150 -27h110v14h-110ZM150 -2h110v14h-110ZM142 21h126v16h-126Z"/><path class="n-stroke" d="M191 26h28v24h-28Z"/><path d="M150 49h110v14h-110ZM238 49h22v34h-22ZM150 69h110v14h-110ZM150 69h22v35h-22ZM150 90h110v14h-110Z"/><path class="n-bieup" d="M302 56h22v48h-22ZM386 56h24v48h-24ZM302 68h108v14h-108ZM302 90h108v14h-108Z"/><path class="n-arm" d="M356 -16h44v22h-44Z"/><path class="n-stem" d="M386 -44h24v92h-24Z"/><path class="n-ring" d="M286 -5a39 39 0 1 1 78 0a39 39 0 1 1 -78 0ZM308 -5a17 17 0 1 0 34 0a17 17 0 1 0 -34 0Z"/></svg>
+        </div>
+        <div class="band__cols">
+          <h2 id="name-h">It isn’t “double”.<br />It’s “together”.</h2>
+          <div>
+            <p class="lead">Our name comes from <b lang="ko">더불어</b> (deobureo), Korean for “together”. We liked the sound of it, and it turns out to be true: make something together and it’s twice the fun.</p>
+            <div class="btn-row mt-2"><a class="btn btn--solid" href="/about/en/#name">More about the studio</a></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================== 만드는 방식 ============================== -->
+    <section class="section" aria-labelledby="how-h">
+      <div class="wrap">
+        <div class="section-head"><h2 id="how-h">How we make games</h2></div>
+        <ul class="say-list">
+          <li>
+            <h3>We start by talking</h3>
+            <p>Instead of writing a design document, we work the rules out in conversation with AI and turn them into code on the spot. That’s vibe coding: the shortest way from a thought to a first playable build.</p>
+          </li>
+          <li>
+            <h3>The first round explains itself</h3>
+            <p>We like hyper-casual games where your finger moves before you’ve read anything. Easy to open, easy to close, and hard not to play one more.</p>
+          </li>
+          <li>
+            <h3>People decide what’s fun</h3>
+            <p>AI takes care of the repetitive work, so we can spend our time on one question: is this fun? We make builds instead of meetings, and what players tell us goes into the next version.</p>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ============================== 문의 ============================== -->
+    <section class="band w-yellow" aria-labelledby="touch-h">
+      <div class="wrap">
+        <h2 class="band__big" id="touch-h">Make it with us,<br />or just tell us</h2>
+        <p class="lead">Partnerships, publishing offers, bug reports. They’re all welcome, any time.</p>
+        <div class="btn-row mt-2">
+          <a class="btn btn--solid" href="/contact/en/">Contact us</a>
+          <a class="btn btn--ghost" href="mailto:contact@doubleupstudio.com">Send an email</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="site-footer__grid">
+        <div>
+          <p class="site-footer__say">Start light.<br />Double the fun.</p>
+          <a class="site-footer__mail" href="mailto:contact@doubleupstudio.com">contact@doubleupstudio.com</a>
+        </div>
+        <div class="site-footer__links">
+          <ul>
+            <li><a href="/en/">Home</a></li>
+            <li><a href="/games/en/">Games</a></li>
+            <li><a href="/about/en/">Studio</a></li>
+            <li><a href="/contact/en/">Contact</a></li>
+          </ul>
+          <ul class="social" aria-label="DoubleUp Studio channels">
+            <li><a href="https://www.youtube.com/@doubleup_studio" target="_blank" rel="noopener" aria-label="YouTube"><svg aria-hidden="true" focusable="false"><use href="/assets/img/social.svg#youtube"></use></svg></a></li>
+            <li><a href="https://www.tiktok.com/@doubleup_studio" target="_blank" rel="noopener" aria-label="TikTok"><svg aria-hidden="true" focusable="false"><use href="/assets/img/social.svg#tiktok"></use></svg></a></li>
+            <li><a href="https://www.instagram.com/doubleup_studio/" target="_blank" rel="noopener" aria-label="Instagram"><svg aria-hidden="true" focusable="false"><use href="/assets/img/social.svg#instagram"></use></svg></a></li>
+            <li><a href="/discord/" target="_blank" rel="noopener" aria-label="Discord"><svg aria-hidden="true" focusable="false"><use href="/assets/img/social.svg#discord"></use></svg></a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="site-footer__legal">
+        <span>&copy; <span data-year>2027</span> DoubleUp Studio</span>
+        <a href="/privacy/en/">Privacy Policy</a>
+        <a href="/privacy/" hreflang="ko" lang="ko">개인정보처리방침</a>
+      </div>
+    </div>
+    <div class="site-footer__peek"><svg viewBox="0 0 209 100" aria-hidden="true" focusable="false"><path fill="var(--logo-a,currentColor)" fill-rule="evenodd" d="M0 0H50A50 50 0 0 1 50 100H0ZM11.99 50.84L39.99 24.84A12.5 12.5 0 0 1 57.01 24.84L85.01 50.84A12.5 12.5 0 0 1 67.99 69.16L48.5 51.06L29.01 69.16A12.5 12.5 0 0 1 11.99 50.84ZM109 0H209V50A50 50 0 0 1 109 50ZM122.49 50.84L150.49 24.84A12.5 12.5 0 0 1 167.51 24.84L195.51 50.84A12.5 12.5 0 0 1 178.49 69.16L159 51.06L139.51 69.16A12.5 12.5 0 0 1 122.49 50.84Z"/><path fill="var(--logo-e,transparent)" d="M11.99 50.84L39.99 24.84A12.5 12.5 0 0 1 57.01 24.84L85.01 50.84A12.5 12.5 0 0 1 67.99 69.16L48.5 51.06L29.01 69.16A12.5 12.5 0 0 1 11.99 50.84ZM122.49 50.84L150.49 24.84A12.5 12.5 0 0 1 167.51 24.84L195.51 50.84A12.5 12.5 0 0 1 178.49 69.16L159 51.06L139.51 69.16A12.5 12.5 0 0 1 122.49 50.84Z"/></svg></div>
+  </footer>
+
+  <script src="/assets/js/site.js?v=2027010201" defer></script>
+  <script src="/assets/js/hero.js?v=2027010201" defer></script>
+</body>
+</html>

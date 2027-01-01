@@ -2,7 +2,7 @@
 <html lang="ko">
 <head>
   <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
   <title>처음이신가요? 웨이브 50까지 따라 하기 | 메이즈홀드</title>
   <meta name="description" content="메이즈홀드(MAZEHOLD)를 처음 하는 분을 위한 안내. 첫 전투 따라 하기, 화면 보는 법, 웨이브 1 ~ 50 구간별 할 일 · 새 타워 · 조심할 몬스터 · 보스 · 보상, 루비 쓰는 법." />
   <link rel="canonical" href="https://doubleupstudio.com/games/mazehold/guide/" />
@@ -19,16 +19,15 @@
   <meta property="og:image:width" content="1200" />
   <meta property="og:image:height" content="630" />
   <meta name="twitter:card" content="summary_large_image" />
-  <meta name="theme-color" content="#0a0c12" />
+  <meta name="theme-color" content="#160b45" />
 
-  <link rel="icon" type="image/png" href="/assets/img/favicon-64.png" />
+  <link rel="icon" type="image/svg+xml" href="/assets/img/favicon.svg" />
+  <link rel="icon" type="image/png" sizes="64x64" href="/assets/img/favicon-64.png" />
   <link rel="apple-touch-icon" href="/assets/img/apple-touch-icon.png" />
 
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin />
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap" />
-  <link rel="stylesheet" href="/assets/css/style.css?v=2026122602" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/wanteddev/wanted-sans@v1.0.3/packages/wanted-sans/fonts/webfonts/variable/split/WantedSansVariable.min.css" />
+  <link rel="stylesheet" href="/assets/css/style.css?v=2027010201" />
 </head>
 
 <!--
@@ -37,28 +36,26 @@
   그림: assets/img/games/mazehold/guide/{ko,en}/ (이름_zoom.webp = 같은 그림에서 대문 앞만 자른 것). 영상은 한국어 화면이라 영문판에는 쓰지 않는다.
 -->
 
-<body>
+<body class="w-mazehold">
   <a class="skip-link" href="#main">본문 바로가기</a>
 
   <header class="site-header">
-    <div class="wrap">
-      <div class="site-header__bar">
-        <a class="brand" href="/" aria-label="DoubleUp Studio 홈으로">
-          <img src="/assets/img/logo-mark.png" alt="" width="32" height="32" />
-          <span>DoubleUp Studio</span>
-        </a>
-        <nav class="lang-switch" aria-label="언어 선택">
-          <span aria-current="true" lang="ko">KO</span>
-          <a href="/games/mazehold/guide/en/" hreflang="en" lang="en">EN</a>
-        </nav>
-      </div>
+    <div class="wrap site-header__bar">
+      <a class="brand" href="/" aria-label="더블업 스튜디오 홈">
+        <svg class="brand__mark" viewBox="0 0 209 100" aria-hidden="true" focusable="false"><path fill="var(--logo-a,currentColor)" fill-rule="evenodd" d="M0 0H50A50 50 0 0 1 50 100H0ZM11.99 50.84L39.99 24.84A12.5 12.5 0 0 1 57.01 24.84L85.01 50.84A12.5 12.5 0 0 1 67.99 69.16L48.5 51.06L29.01 69.16A12.5 12.5 0 0 1 11.99 50.84ZM109 0H209V50A50 50 0 0 1 109 50ZM122.49 50.84L150.49 24.84A12.5 12.5 0 0 1 167.51 24.84L195.51 50.84A12.5 12.5 0 0 1 178.49 69.16L159 51.06L139.51 69.16A12.5 12.5 0 0 1 122.49 50.84Z"/><path fill="var(--logo-e,transparent)" d="M11.99 50.84L39.99 24.84A12.5 12.5 0 0 1 57.01 24.84L85.01 50.84A12.5 12.5 0 0 1 67.99 69.16L48.5 51.06L29.01 69.16A12.5 12.5 0 0 1 11.99 50.84ZM122.49 50.84L150.49 24.84A12.5 12.5 0 0 1 167.51 24.84L195.51 50.84A12.5 12.5 0 0 1 178.49 69.16L159 51.06L139.51 69.16A12.5 12.5 0 0 1 122.49 50.84Z"/></svg>
+        <svg class="brand__word" viewBox="0 -46 410 152" aria-hidden="true" focusable="false"><path fill="currentColor" d="M0 -30h70v22h-70ZM0 -30h24v116h-24ZM0 64h70v22h-70ZM98 -44h24v148h-24ZM50 17h62v22h-62ZM150 -44h22v56h-22ZM238 -44h22v56h-22ZM150 -27h110v14h-110ZM150 -2h110v14h-110ZM142 21h126v16h-126ZM150 49h110v14h-110ZM238 49h22v34h-22ZM150 69h110v14h-110ZM150 69h22v35h-22ZM150 90h110v14h-110ZM356 -16h44v22h-44ZM286 -5a39 39 0 1 1 78 0a39 39 0 1 1 -78 0ZM309 -5a16 16 0 1 0 32 0a16 16 0 1 0 -32 0ZM386 -44h24v92h-24ZM302 56h22v48h-22ZM386 56h24v48h-24ZM302 68h108v14h-108ZM302 90h108v14h-108Z"/></svg>
+      </a>
+      <nav class="lang-switch" aria-label="언어 선택">
+        <span aria-current="true" lang="ko">한국어</span>
+        <a href="/games/mazehold/guide/en/" hreflang="en" lang="en">EN</a>
+      </nav>
     </div>
   </header>
 
   <main id="main">
     <section class="page-hero">
       <div class="wrap">
-        <p class="eyebrow"><a href="/games/mazehold/" style="color:inherit; text-decoration:none">MAZEHOLD</a></p>
+        <p class="eyebrow"><a href="/games/mazehold/">MAZEHOLD</a></p>
         <h1>처음이신가요?<br />웨이브 50까지 따라 하기</h1>
         <p class="lead">첫 전투를 그림으로 따라 해 보고, 막힌 웨이브가 있으면 그 구간만 골라 보세요.</p>
       </div>
@@ -79,7 +76,6 @@
     <section class="section" id="summary">
       <div class="wrap">
         <div class="section-head">
-          <p class="eyebrow">In 30 seconds</p>
           <h2>30초 요약</h2>
         </div>
         <ul class="feature-list">
@@ -94,7 +90,6 @@
     <section class="section" id="first">
       <div class="wrap">
         <div class="section-head">
-          <p class="eyebrow">First battle</p>
           <h2>첫 전투 따라 하기</h2>
         </div>
         <div style="max-width:860px"><figure class="shot shot--map shot--wide"><video class="loop" src="/assets/img/games/mazehold/guide/ko/open.mp4" poster="/assets/img/games/mazehold/guide/ko/01_gift.webp" width="1280" height="576" muted loop playsinline preload="none" aria-label="선물부터 시작까지 18초(소리 없음). 화면을 누르면 멈추고, 다시 누르면 이어집니다."></video><figcaption>선물부터 시작까지 18초(소리 없음). 화면을 누르면 멈추고, 다시 누르면 이어집니다.</figcaption></figure></div>
@@ -140,7 +135,6 @@
     <section class="section" id="screen">
       <div class="wrap">
         <div class="section-head">
-          <p class="eyebrow">Screen</p>
           <h2>화면 보는 법</h2>
         </div>
         <div style="max-width:860px; margin-bottom:1.25rem"><figure class="shot"><a href="/assets/img/games/mazehold/guide/ko/w20.webp" target="_blank" rel="noopener"><img src="/assets/img/games/mazehold/guide/ko/w20.webp" alt="웨이브 20 전투 화면" width="1600" height="720" loading="lazy" /></a><figcaption>웨이브 20 전투 화면 · 누르면 크게 보기</figcaption></figure></div>
@@ -156,7 +150,6 @@
     <section class="section" id="easier">
       <div class="wrap">
         <div class="section-head">
-          <p class="eyebrow">What got easier</p>
           <h2>스테이지 1, 웨이브 50까지 이렇게 쉬워졌습니다</h2>
         </div>
         <p class="easier-text">예전에 초반에서 막혔다면 다시 해 보세요. 스테이지 1의 앞부분을 새로 다듬었습니다. 표의 「예전」은 1.4.0까지입니다.</p>
@@ -181,7 +174,6 @@
     <section class="section" id="waves">
       <div class="wrap">
         <div class="section-head">
-          <p class="eyebrow">Wave by wave</p>
           <h2>웨이브 50까지 구간별 안내</h2>
         </div>
         <div class="note note--sky"><p style="margin:0 0 .35rem">대문이 버틴 채 다음 웨이브로 넘어가면 그 웨이브를 깬 것입니다.</p><p style="margin:0">웨이브 10 · 20 · 30 · 40 · 50을 <strong>처음 깰 때마다 루비 100</strong>, 모두 500입니다.</p></div>
@@ -373,7 +365,6 @@
     <section class="section" id="rubies">
       <div class="wrap">
         <div class="section-head">
-          <p class="eyebrow">Lost?</p>
           <h2>졌다면 — 루비는 이렇게 쓰세요</h2>
         </div>
         <div class="trio trio--two">
@@ -392,7 +383,6 @@
     <section class="section" id="next">
       <div class="wrap">
         <div class="section-head">
-          <p class="eyebrow">After wave 50</p>
           <h2>웨이브 50 다음은</h2>
         </div>
         <ul class="plain-list">
@@ -430,11 +420,11 @@
     </section>
   </main>
 
-  <footer class="site-footer">
+  <footer class="site-footer site-footer--mini">
     <div class="wrap">
-      <div class="site-footer__legal" style="margin-top:0; border:0; padding-top:0">
-        <span>&copy; 2026 DoubleUp Studio. Google Play 및 Google Play 로고는 Google LLC의 상표입니다.</span>
-        <span class="arcade" style="font-size:.6rem">MAZEHOLD</span>
+      <div class="site-footer__legal">
+        <span>&copy; 2027 DoubleUp Studio. Google Play 및 Google Play 로고는 Google LLC의 상표입니다.</span>
+        <span>MAZEHOLD</span>
       </div>
       <p class="site-footer__note">일부 그림은 AI 도구로 만들었습니다.</p>
     </div>

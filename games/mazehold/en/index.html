@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
   <title>MAZEHOLD Game Guide | DoubleUp Studio</title>
   <meta name="description" content="Don't block the maze. Bend it. MAZEHOLD is a neon pixel tower defense where your towers are the maze. 6 stages × 100 waves, 44 towers, 16 gates and a weekly raid. How to play, towers and gates. Free on Google Play." />
   <link rel="canonical" href="https://doubleupstudio.com/games/mazehold/en/" />
@@ -19,16 +19,15 @@
   <meta property="og:image:width" content="1200" />
   <meta property="og:image:height" content="630" />
   <meta name="twitter:card" content="summary_large_image" />
-  <meta name="theme-color" content="#0a0c12" />
+  <meta name="theme-color" content="#160b45" />
 
-  <link rel="icon" type="image/png" href="/assets/img/favicon-64.png" />
+  <link rel="icon" type="image/svg+xml" href="/assets/img/favicon.svg" />
+  <link rel="icon" type="image/png" sizes="64x64" href="/assets/img/favicon-64.png" />
   <link rel="apple-touch-icon" href="/assets/img/apple-touch-icon.png" />
 
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin />
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap" />
-  <link rel="stylesheet" href="/assets/css/style.css?v=2026122602" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/wanteddev/wanted-sans@v1.0.3/packages/wanted-sans/fonts/webfonts/variable/split/WantedSansVariable.min.css" />
+  <link rel="stylesheet" href="/assets/css/style.css?v=2027010201" />
   <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -69,21 +68,19 @@
   See the Korean file's header comment for the launch checklist (package com.doubleupstudio.mazehold).
 -->
 
-<body>
+<body class="w-mazehold">
   <a class="skip-link" href="#main">Skip to content</a>
 
   <header class="site-header">
-    <div class="wrap">
-      <div class="site-header__bar">
-        <a class="brand" href="/" aria-label="DoubleUp Studio home">
-          <img src="/assets/img/logo-mark.png" alt="" width="32" height="32" />
-          <span>DoubleUp Studio</span>
-        </a>
-        <nav class="lang-switch" aria-label="Language">
-          <a href="/games/mazehold/" hreflang="ko" lang="ko">KO</a>
-          <span aria-current="true" lang="en">EN</span>
-        </nav>
-      </div>
+    <div class="wrap site-header__bar">
+      <a class="brand" href="/en/" aria-label="DoubleUp Studio home">
+        <svg class="brand__mark" viewBox="0 0 209 100" aria-hidden="true" focusable="false"><path fill="var(--logo-a,currentColor)" fill-rule="evenodd" d="M0 0H50A50 50 0 0 1 50 100H0ZM11.99 50.84L39.99 24.84A12.5 12.5 0 0 1 57.01 24.84L85.01 50.84A12.5 12.5 0 0 1 67.99 69.16L48.5 51.06L29.01 69.16A12.5 12.5 0 0 1 11.99 50.84ZM109 0H209V50A50 50 0 0 1 109 50ZM122.49 50.84L150.49 24.84A12.5 12.5 0 0 1 167.51 24.84L195.51 50.84A12.5 12.5 0 0 1 178.49 69.16L159 51.06L139.51 69.16A12.5 12.5 0 0 1 122.49 50.84Z"/><path fill="var(--logo-e,transparent)" d="M11.99 50.84L39.99 24.84A12.5 12.5 0 0 1 57.01 24.84L85.01 50.84A12.5 12.5 0 0 1 67.99 69.16L48.5 51.06L29.01 69.16A12.5 12.5 0 0 1 11.99 50.84ZM122.49 50.84L150.49 24.84A12.5 12.5 0 0 1 167.51 24.84L195.51 50.84A12.5 12.5 0 0 1 178.49 69.16L159 51.06L139.51 69.16A12.5 12.5 0 0 1 122.49 50.84Z"/></svg>
+        <svg class="brand__word brand__word--en" viewBox="0 -46 796 192" aria-hidden="true" focusable="false"><path fill="currentColor" d="M0 50a50 50 0 1 1 100 0a50 50 0 1 1 -100 0ZM25 50a25 25 0 1 0 50 0a25 25 0 1 0 -50 0ZM75 -42h25v142h-25ZM111 50a50 50 0 1 1 100 0a50 50 0 1 1 -100 0ZM136 50a25 25 0 1 0 50 0a25 25 0 1 0 -50 0ZM332 50a50 50 0 1 1 100 0a50 50 0 1 1 -100 0ZM357 50a25 25 0 1 0 50 0a25 25 0 1 0 -50 0ZM332 -42h25v142h-25ZM443 -42h25v142h-25ZM696 50a50 50 0 1 1 100 0a50 50 0 1 1 -100 0ZM721 50a25 25 0 1 0 50 0a25 25 0 1 0 -50 0ZM696 0h25v142h-25Z"/><path fill="none" stroke="currentColor" stroke-width="25" d="M234.5 0V54A33.5 33.5 0 0 0 301.5 54V0M493 50H566.5A37.5 37.5 0 1 0 553.8 78.2M598.5 0V54A33.5 33.5 0 0 0 665.5 54V0"/></svg>
+      </a>
+      <nav class="lang-switch" aria-label="Language">
+        <a href="/games/mazehold/" hreflang="ko" lang="ko">한국어</a>
+        <span aria-current="true" lang="en">EN</span>
+      </nav>
     </div>
   </header>
 
@@ -160,7 +157,6 @@
     <section class="section" id="about">
       <div class="wrap">
         <div class="section-head">
-          <p class="eyebrow">Game Guide</p>
           <h2>Game Guide</h2>
         </div>
         <div class="doc">
@@ -201,7 +197,6 @@
     <section class="section" id="how">
       <div class="wrap">
         <div class="section-head">
-          <p class="eyebrow">Rules</p>
           <h2>Game rules</h2>
         </div>
         <table class="fact-table">
@@ -344,7 +339,6 @@
     <section class="section" id="stages">
       <div class="wrap">
         <div class="section-head">
-          <p class="eyebrow">Stages</p>
           <h2>Stages</h2>
         </div>
         <p class="guide-lead">Clear a stage to open the next one. Rubies are paid the first time you clear the listed waves on each stage.</p>
@@ -424,7 +418,6 @@
     <section class="section" id="towers">
       <div class="wrap">
         <div class="section-head">
-          <p class="eyebrow">Towers</p>
           <h2>Towers</h2>
         </div>
         <p class="guide-lead">Higher grades come with stronger special abilities. Divine Shot is not in the Gacha — you get it for clearing Stage 1.</p>
@@ -805,7 +798,6 @@
     <section class="section" id="gates">
       <div class="wrap">
         <div class="section-head">
-          <p class="eyebrow">Gates</p>
           <h2>Gates</h2>
         </div>
         <p class="guide-lead">Each gate has its own HP and special ability. You start with one basic gate; buy the rest with rubies in "Gate".</p>
@@ -955,7 +947,6 @@
     <section class="section" id="modes">
       <div class="wrap">
         <div class="section-head">
-          <p class="eyebrow">Modes</p>
           <h2>Modes</h2>
         </div>
         <ul class="mode-grid">
@@ -984,7 +975,6 @@
     <section class="section" id="odds">
       <div class="wrap">
         <div class="section-head">
-          <p class="eyebrow">Odds</p>
           <h2>Odds</h2>
         </div>
         <a class="panel link-card link-card--wide" href="/games/mazehold/probability/en/">
@@ -999,11 +989,10 @@
     <section class="section" id="news">
       <div class="wrap">
         <div class="section-head">
-          <p class="eyebrow">Updates</p>
           <h2>Updates</h2>
         </div>
         <!-- 1.5 odds pre-notice (2026-12-28) — linked from the probability page banner (#odds-1-5). Add the release date under "When" once it is set. Remove after the version that follows 1.5 -->
-        <div class="note note--sky" id="odds-1-5" style="scroll-margin-top:5rem">
+        <div class="note note--sky" id="odds-1-5">
           <p style="margin:0 0 .75rem"><strong>[Notice] Update 1.5 adds new towers, so individual tower odds will change</strong> <span class="muted">(posted 2026.12.28)</span></p>
           <p style="margin:0 0 .25rem"><strong>When</strong></p>
           <p style="margin:0 0 .5rem">The new odds start with update 1.5, which will arrive no earlier than January 5, 2027. We will add the exact date here once it is set.</p>
@@ -1103,7 +1092,7 @@
           <p style="margin:0 0 .5rem">Individual odds are rounded to 4 decimal places. After the update, you can check them under "Odds" on the gacha screen or on our website.</p>
         </div>
         <!-- coupon codes box (2026-11-30) — delete this whole box when the codes expire (after 2027-12-31). No private/special codes here -->
-        <div class="note" id="coupon" style="scroll-margin-top:90px">
+        <div class="note" id="coupon">
           <p style="margin:0 0 .5rem"><strong>Coupon codes</strong> — In the lobby, go to "Options" → "Enter Coupon", enter a code and tap "Redeem". Each code works once per save.</p>
           <ul style="margin:0">
             <li><code>ThankyouPlay</code> — 200 ruby · until 2027-12-31</li>
@@ -1413,7 +1402,6 @@
     <section class="section" id="support">
       <div class="wrap">
         <div class="section-head">
-          <p class="eyebrow">Support</p>
           <h2>Support</h2>
         </div>
         <div class="link-grid">
@@ -1441,7 +1429,6 @@
     <section class="section">
       <div class="wrap">
         <div class="panel panel--sky center">
-          <p class="eyebrow">Download</p>
           <h2>Play free now</h2>
           <div class="store-row" style="justify-content:center">
             <a class="store-badge" href="https://play.google.com/store/apps/details?id=com.doubleupstudio.mazehold&amp;referrer=utm_source%3Dsite%26utm_medium%3Dbadge%26utm_campaign%3Dopen"
@@ -1450,7 +1437,7 @@
             </a>
           </div>
           <p class="muted" style="margin-top:1.5rem">
-            Send your thoughts on the game to <a href="mailto:contact@doubleupstudio.com">contact@doubleupstudio.com</a> or on <a href="/discord/" target="_blank" rel="noopener">Discord</a> — I read every one.<br />
+            Send your thoughts on the game to <a href="mailto:contact@doubleupstudio.com">contact@doubleupstudio.com</a> or on <a href="/discord/" target="_blank" rel="noopener">Discord</a> — we read every one.<br />
             — DoubleUp Studio
           </p>
         </div>
@@ -1458,11 +1445,11 @@
     </section>
   </main>
 
-  <footer class="site-footer">
+  <footer class="site-footer site-footer--mini">
     <div class="wrap">
-      <div class="site-footer__legal" style="margin-top:0; border:0; padding-top:0">
-        <span>&copy; 2026 DoubleUp Studio. Google Play and the Google Play logo are trademarks of Google LLC.</span>
-        <span class="arcade" style="font-size:.6rem">MAZEHOLD</span>
+      <div class="site-footer__legal">
+        <span>&copy; 2027 DoubleUp Studio. Google Play and the Google Play logo are trademarks of Google LLC.</span>
+        <span>MAZEHOLD</span>
       </div>
       <p class="site-footer__note">Some artwork was made with AI tools.</p>
     </div>

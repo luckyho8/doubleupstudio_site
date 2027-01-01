@@ -2,7 +2,7 @@
 <html lang="ko">
 <head>
   <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
   <title>메이즈홀드 (MAZEHOLD) 게임 가이드 | DoubleUp Studio</title>
   <meta name="description" content="막지 마라. 길을 비틀어라. 타워가 곧 미로가 되는 네온 픽셀 타워 디펜스, 메이즈홀드(MAZEHOLD). 스테이지 6개 × 100 웨이브, 타워 44종, 대문 16종, 매주 레이드. 게임 방법 · 타워 · 대문 가이드. Google Play에서 무료로 즐기세요." />
   <link rel="canonical" href="https://doubleupstudio.com/games/mazehold/" />
@@ -19,16 +19,15 @@
   <meta property="og:image:width" content="1200" />
   <meta property="og:image:height" content="630" />
   <meta name="twitter:card" content="summary_large_image" />
-  <meta name="theme-color" content="#0a0c12" />
+  <meta name="theme-color" content="#160b45" />
 
-  <link rel="icon" type="image/png" href="/assets/img/favicon-64.png" />
+  <link rel="icon" type="image/svg+xml" href="/assets/img/favicon.svg" />
+  <link rel="icon" type="image/png" sizes="64x64" href="/assets/img/favicon-64.png" />
   <link rel="apple-touch-icon" href="/assets/img/apple-touch-icon.png" />
 
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin />
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap" />
-  <link rel="stylesheet" href="/assets/css/style.css?v=2026122602" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/wanteddev/wanted-sans@v1.0.3/packages/wanted-sans/fonts/webfonts/variable/split/WantedSansVariable.min.css" />
+  <link rel="stylesheet" href="/assets/css/style.css?v=2027010201" />
   <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -84,21 +83,19 @@
     - 업데이트 칸: 새 버전 이름이 생길 때만 판 추가(같은 1.0.0 빌드 교체는 안 올림)
 -->
 
-<body>
+<body class="w-mazehold">
   <a class="skip-link" href="#main">본문 바로가기</a>
 
   <header class="site-header">
-    <div class="wrap">
-      <div class="site-header__bar">
-        <a class="brand" href="/" aria-label="DoubleUp Studio 홈으로">
-          <img src="/assets/img/logo-mark.png" alt="" width="32" height="32" />
-          <span>DoubleUp Studio</span>
-        </a>
-        <nav class="lang-switch" aria-label="언어 선택">
-          <span aria-current="true" lang="ko">KO</span>
-          <a href="/games/mazehold/en/" hreflang="en" lang="en">EN</a>
-        </nav>
-      </div>
+    <div class="wrap site-header__bar">
+      <a class="brand" href="/" aria-label="더블업 스튜디오 홈">
+        <svg class="brand__mark" viewBox="0 0 209 100" aria-hidden="true" focusable="false"><path fill="var(--logo-a,currentColor)" fill-rule="evenodd" d="M0 0H50A50 50 0 0 1 50 100H0ZM11.99 50.84L39.99 24.84A12.5 12.5 0 0 1 57.01 24.84L85.01 50.84A12.5 12.5 0 0 1 67.99 69.16L48.5 51.06L29.01 69.16A12.5 12.5 0 0 1 11.99 50.84ZM109 0H209V50A50 50 0 0 1 109 50ZM122.49 50.84L150.49 24.84A12.5 12.5 0 0 1 167.51 24.84L195.51 50.84A12.5 12.5 0 0 1 178.49 69.16L159 51.06L139.51 69.16A12.5 12.5 0 0 1 122.49 50.84Z"/><path fill="var(--logo-e,transparent)" d="M11.99 50.84L39.99 24.84A12.5 12.5 0 0 1 57.01 24.84L85.01 50.84A12.5 12.5 0 0 1 67.99 69.16L48.5 51.06L29.01 69.16A12.5 12.5 0 0 1 11.99 50.84ZM122.49 50.84L150.49 24.84A12.5 12.5 0 0 1 167.51 24.84L195.51 50.84A12.5 12.5 0 0 1 178.49 69.16L159 51.06L139.51 69.16A12.5 12.5 0 0 1 122.49 50.84Z"/></svg>
+        <svg class="brand__word" viewBox="0 -46 410 152" aria-hidden="true" focusable="false"><path fill="currentColor" d="M0 -30h70v22h-70ZM0 -30h24v116h-24ZM0 64h70v22h-70ZM98 -44h24v148h-24ZM50 17h62v22h-62ZM150 -44h22v56h-22ZM238 -44h22v56h-22ZM150 -27h110v14h-110ZM150 -2h110v14h-110ZM142 21h126v16h-126ZM150 49h110v14h-110ZM238 49h22v34h-22ZM150 69h110v14h-110ZM150 69h22v35h-22ZM150 90h110v14h-110ZM356 -16h44v22h-44ZM286 -5a39 39 0 1 1 78 0a39 39 0 1 1 -78 0ZM309 -5a16 16 0 1 0 32 0a16 16 0 1 0 -32 0ZM386 -44h24v92h-24ZM302 56h22v48h-22ZM386 56h24v48h-24ZM302 68h108v14h-108ZM302 90h108v14h-108Z"/></svg>
+      </a>
+      <nav class="lang-switch" aria-label="언어 선택">
+        <span aria-current="true" lang="ko">한국어</span>
+        <a href="/games/mazehold/en/" hreflang="en" lang="en">EN</a>
+      </nav>
     </div>
   </header>
 
@@ -175,7 +172,6 @@
     <section class="section" id="about">
       <div class="wrap">
         <div class="section-head">
-          <p class="eyebrow">Game Guide</p>
           <h2>게임 가이드</h2>
         </div>
         <div class="doc">
@@ -216,7 +212,6 @@
     <section class="section" id="how">
       <div class="wrap">
         <div class="section-head">
-          <p class="eyebrow">Rules</p>
           <h2>게임 규칙</h2>
         </div>
         <table class="fact-table">
@@ -359,7 +354,6 @@
     <section class="section" id="stages">
       <div class="wrap">
         <div class="section-head">
-          <p class="eyebrow">Stages</p>
           <h2>스테이지</h2>
         </div>
         <p class="guide-lead">스테이지는 앞 스테이지를 깨면 하나씩 열립니다. 루비는 스테이지마다 정해진 웨이브를 처음 깰 때 받아요.</p>
@@ -439,7 +433,6 @@
     <section class="section" id="towers">
       <div class="wrap">
         <div class="section-head">
-          <p class="eyebrow">Towers</p>
           <h2>타워</h2>
         </div>
         <p class="guide-lead">등급이 높을수록 특수 능력이 강해집니다. 신의총성은 뽑기에서 나오지 않고 스테이지 1을 깨면 받아요.</p>
@@ -820,7 +813,6 @@
     <section class="section" id="gates">
       <div class="wrap">
         <div class="section-head">
-          <p class="eyebrow">Gates</p>
           <h2>대문</h2>
         </div>
         <p class="guide-lead">대문마다 체력과 특수 기능이 다릅니다. 처음에는 기본 대문 하나가 있고, 나머지는 「대문 편성」 에서 루비로 삽니다.</p>
@@ -970,7 +962,6 @@
     <section class="section" id="modes">
       <div class="wrap">
         <div class="section-head">
-          <p class="eyebrow">Modes</p>
           <h2>모드</h2>
         </div>
         <ul class="mode-grid">
@@ -999,7 +990,6 @@
     <section class="section" id="odds">
       <div class="wrap">
         <div class="section-head">
-          <p class="eyebrow">Probability</p>
           <h2>확률</h2>
         </div>
         <a class="panel link-card link-card--wide" href="/games/mazehold/probability/">
@@ -1014,11 +1004,10 @@
     <section class="section" id="news">
       <div class="wrap">
         <div class="section-head">
-          <p class="eyebrow">Updates</p>
           <h2>업데이트</h2>
         </div>
         <!-- 1.5 확률 사전 공지 (2026-12-28) — 확률 페이지 띠가 #odds-1-5 로 링크함. 게시일이 정해지면 「언제」 에 날짜를 적는다. 1.5 게시 뒤 다음 버전이 나오면 내린다 -->
-        <div class="note note--sky" id="odds-1-5" style="scroll-margin-top:5rem">
+        <div class="note note--sky" id="odds-1-5">
           <p style="margin:0 0 .75rem"><strong>[사전 안내] 1.5 업데이트 — 새 타워가 들어와 타워별 뽑기 확률이 바뀝니다</strong> <span class="muted">(공지 2026.12.28)</span></p>
           <p style="margin:0 0 .25rem"><strong>언제</strong></p>
           <p style="margin:0 0 .5rem">1.5 업데이트부터입니다. 2027년 1월 5일 이후에 낼 예정이고, 날짜가 정해지면 이 글에 적겠습니다.</p>
@@ -1118,7 +1107,7 @@
           <p style="margin:0 0 .5rem">개별 확률은 소수 넷째 자리까지 반올림해 적었습니다. 업데이트한 뒤에는 게임 안 「확률표」 와 홈페이지 확률 정보에서 볼 수 있습니다.</p>
         </div>
         <!-- 쿠폰 코드 칸 (2026-11-30) — 기간(2027-12-31)이 끝나면 이 칸을 통째로 지운다. 지인용 스페셜 코드는 넣지 않는다 -->
-        <div class="note" id="coupon" style="scroll-margin-top:90px">
+        <div class="note" id="coupon">
           <p style="margin:0 0 .5rem"><strong>쿠폰 코드</strong> — 로비 → 「옵션」 → 「쿠폰 입력」 에서 코드를 넣고 「받기」 를 누르세요. 코드마다 한 저장에 한 번씩 쓸 수 있어요.</p>
           <ul style="margin:0">
             <li><code>ThankyouPlay</code> — 루비 200 · 2027-12-31 까지</li>
@@ -1428,7 +1417,6 @@
     <section class="section" id="support">
       <div class="wrap">
         <div class="section-head">
-          <p class="eyebrow">Support</p>
           <h2>지원</h2>
         </div>
         <div class="link-grid">
@@ -1456,7 +1444,6 @@
     <section class="section">
       <div class="wrap">
         <div class="panel panel--sky center">
-          <p class="eyebrow">Download</p>
           <h2>지금 무료로 플레이하세요</h2>
           <div class="store-row" style="justify-content:center">
             <a class="store-badge" href="https://play.google.com/store/apps/details?id=com.doubleupstudio.mazehold&amp;referrer=utm_source%3Dsite%26utm_medium%3Dbadge%26utm_campaign%3Dopen"
@@ -1473,11 +1460,11 @@
     </section>
   </main>
 
-  <footer class="site-footer">
+  <footer class="site-footer site-footer--mini">
     <div class="wrap">
-      <div class="site-footer__legal" style="margin-top:0; border:0; padding-top:0">
-        <span>&copy; 2026 DoubleUp Studio. Google Play 및 Google Play 로고는 Google LLC의 상표입니다.</span>
-        <span class="arcade" style="font-size:.6rem">MAZEHOLD</span>
+      <div class="site-footer__legal">
+        <span>&copy; 2027 DoubleUp Studio. Google Play 및 Google Play 로고는 Google LLC의 상표입니다.</span>
+        <span>MAZEHOLD</span>
       </div>
       <p class="site-footer__note">일부 그림은 AI 도구로 만들었습니다.</p>
     </div>

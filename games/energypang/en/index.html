@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
   <title>Energy Pang | DoubleUp Studio</title>
   <meta name="description" content="Energy Pang is a pixel idle clicker. Tap to gather energy and bring the lights back. In development for Android by DoubleUpStudio." />
   <link rel="canonical" href="https://doubleupstudio.com/games/energypang/en/" />
@@ -19,16 +19,15 @@
   <meta property="og:image:width" content="1200" />
   <meta property="og:image:height" content="630" />
   <meta name="twitter:card" content="summary_large_image" />
-  <meta name="theme-color" content="#0a0c12" />
+  <meta name="theme-color" content="#ffb524" />
 
-  <link rel="icon" type="image/png" href="/assets/img/favicon-64.png" />
+  <link rel="icon" type="image/svg+xml" href="/assets/img/favicon.svg" />
+  <link rel="icon" type="image/png" sizes="64x64" href="/assets/img/favicon-64.png" />
   <link rel="apple-touch-icon" href="/assets/img/apple-touch-icon.png" />
 
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin />
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap" />
-  <link rel="stylesheet" href="/assets/css/style.css?v=2026122401" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/wanteddev/wanted-sans@v1.0.3/packages/wanted-sans/fonts/webfonts/variable/split/WantedSansVariable.min.css" />
+  <link rel="stylesheet" href="/assets/css/style.css?v=2027010201" />
   <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -61,21 +60,19 @@
   Status: in development. The release-day checklist is in the Korean file's comment.
 -->
 
-<body>
+<body class="w-energypang">
   <a class="skip-link" href="#main">Skip to content</a>
 
   <header class="site-header">
-    <div class="wrap">
-      <div class="site-header__bar">
-        <a class="brand" href="/" aria-label="DoubleUp Studio home">
-          <img src="/assets/img/logo-mark.png" alt="" width="32" height="32" />
-          <span>DoubleUp Studio</span>
-        </a>
-        <nav class="lang-switch" aria-label="Language">
-          <a href="/games/energypang/" hreflang="ko" lang="ko">KO</a>
-          <span aria-current="true" lang="en">EN</span>
-        </nav>
-      </div>
+    <div class="wrap site-header__bar">
+      <a class="brand" href="/en/" aria-label="DoubleUp Studio home">
+        <svg class="brand__mark" viewBox="0 0 209 100" aria-hidden="true" focusable="false"><path fill="var(--logo-a,currentColor)" fill-rule="evenodd" d="M0 0H50A50 50 0 0 1 50 100H0ZM11.99 50.84L39.99 24.84A12.5 12.5 0 0 1 57.01 24.84L85.01 50.84A12.5 12.5 0 0 1 67.99 69.16L48.5 51.06L29.01 69.16A12.5 12.5 0 0 1 11.99 50.84ZM109 0H209V50A50 50 0 0 1 109 50ZM122.49 50.84L150.49 24.84A12.5 12.5 0 0 1 167.51 24.84L195.51 50.84A12.5 12.5 0 0 1 178.49 69.16L159 51.06L139.51 69.16A12.5 12.5 0 0 1 122.49 50.84Z"/><path fill="var(--logo-e,transparent)" d="M11.99 50.84L39.99 24.84A12.5 12.5 0 0 1 57.01 24.84L85.01 50.84A12.5 12.5 0 0 1 67.99 69.16L48.5 51.06L29.01 69.16A12.5 12.5 0 0 1 11.99 50.84ZM122.49 50.84L150.49 24.84A12.5 12.5 0 0 1 167.51 24.84L195.51 50.84A12.5 12.5 0 0 1 178.49 69.16L159 51.06L139.51 69.16A12.5 12.5 0 0 1 122.49 50.84Z"/></svg>
+        <svg class="brand__word brand__word--en" viewBox="0 -46 796 192" aria-hidden="true" focusable="false"><path fill="currentColor" d="M0 50a50 50 0 1 1 100 0a50 50 0 1 1 -100 0ZM25 50a25 25 0 1 0 50 0a25 25 0 1 0 -50 0ZM75 -42h25v142h-25ZM111 50a50 50 0 1 1 100 0a50 50 0 1 1 -100 0ZM136 50a25 25 0 1 0 50 0a25 25 0 1 0 -50 0ZM332 50a50 50 0 1 1 100 0a50 50 0 1 1 -100 0ZM357 50a25 25 0 1 0 50 0a25 25 0 1 0 -50 0ZM332 -42h25v142h-25ZM443 -42h25v142h-25ZM696 50a50 50 0 1 1 100 0a50 50 0 1 1 -100 0ZM721 50a25 25 0 1 0 50 0a25 25 0 1 0 -50 0ZM696 0h25v142h-25Z"/><path fill="none" stroke="currentColor" stroke-width="25" d="M234.5 0V54A33.5 33.5 0 0 0 301.5 54V0M493 50H566.5A37.5 37.5 0 1 0 553.8 78.2M598.5 0V54A33.5 33.5 0 0 0 665.5 54V0"/></svg>
+      </a>
+      <nav class="lang-switch" aria-label="Language">
+        <a href="/games/energypang/" hreflang="ko" lang="ko">한국어</a>
+        <span aria-current="true" lang="en">EN</span>
+      </nav>
     </div>
   </header>
 
@@ -120,7 +117,6 @@
     <section class="section">
       <div class="wrap">
         <div class="section-head">
-          <p class="eyebrow">About</p>
           <h2>The lights went out. Light them up again</h2>
         </div>
         <div class="doc">
@@ -134,7 +130,6 @@
     <section class="section">
       <div class="wrap">
         <div class="section-head">
-          <p class="eyebrow">Features</p>
           <h2>What's in Energy Pang</h2>
         </div>
         <ul class="feature-list">
@@ -154,7 +149,6 @@
     <section class="section">
       <div class="wrap">
         <div class="section-head">
-          <p class="eyebrow">Screenshots</p>
           <h2>Screenshots</h2>
         </div>
         <div class="shots shots--store">
@@ -175,11 +169,10 @@
     <section class="section">
       <div class="wrap">
         <div class="section-head">
-          <p class="eyebrow">Dev Status</p>
           <h2>Development news</h2>
         </div>
         <div class="doc">
-          <p>Energy Pang is in active development. Right now I'm polishing how each tap feels and sounds.</p>
+          <p>Energy Pang is in active development. Right now we're polishing how each tap feels and sounds.</p>
           <p>Subscribe on YouTube <a href="https://www.youtube.com/@doubleup_studio" target="_blank" rel="noopener">@doubleup_studio</a> to hear the news first.</p>
         </div>
       </div>
@@ -189,7 +182,6 @@
     <section class="section">
       <div class="wrap">
         <div class="panel panel--sky center">
-          <p class="eyebrow">Coming Soon</p>
           <h2>See you soon</h2>
           <div class="store-row" style="justify-content:center">
             <span class="store-soon" aria-label="Google Play version in development">Google Play · In development</span>
@@ -203,11 +195,11 @@
     </section>
   </main>
 
-  <footer class="site-footer">
+  <footer class="site-footer site-footer--mini">
     <div class="wrap">
-      <div class="site-footer__legal" style="margin-top:0; border:0; padding-top:0">
-        <span>&copy; 2026 DoubleUp Studio. Google Play and the Google Play logo are trademarks of Google LLC.</span>
-        <span class="arcade" style="font-size:.6rem">ENERGY PANG</span>
+      <div class="site-footer__legal">
+        <span>&copy; 2027 DoubleUp Studio. Google Play and the Google Play logo are trademarks of Google LLC.</span>
+        <span>ENERGY PANG</span>
       </div>
     </div>
   </footer>

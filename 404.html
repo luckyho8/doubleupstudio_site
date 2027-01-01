@@ -2,80 +2,89 @@
 <html lang="ko">
 <head>
   <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
   <title>404 | DoubleUp Studio</title>
   <meta name="description" content="요청하신 페이지를 찾을 수 없습니다." />
   <meta name="robots" content="noindex" />
-  <meta name="theme-color" content="#0a0c12" />
+  <meta name="theme-color" content="#ff5b36" />
 
-  <link rel="icon" type="image/png" href="/assets/img/favicon-64.png" />
+  <link rel="icon" type="image/svg+xml" href="/assets/img/favicon.svg" />
+  <link rel="icon" type="image/png" sizes="64x64" href="/assets/img/favicon-64.png" />
   <link rel="apple-touch-icon" href="/assets/img/apple-touch-icon.png" />
 
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin />
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap" />
-  <link rel="stylesheet" href="/assets/css/style.css?v=2026122401" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/wanteddev/wanted-sans@v1.0.3/packages/wanted-sans/fonts/webfonts/variable/split/WantedSansVariable.min.css" />
+  <link rel="stylesheet" href="/assets/css/style.css?v=2027010201" />
+  <script>document.documentElement.classList.add('js');</script>
 </head>
 
-<body>
+<body class="w-coral page-404">
   <a class="skip-link" href="#main">본문 바로가기</a>
 
-  <!-- ============================== header ============================== -->
   <header class="site-header">
-    <div class="wrap">
-      <div class="site-header__bar">
-        <a class="brand" href="/">
-          <img src="/assets/img/logo-mark.png" alt="" width="32" height="32" />
-          <span>DoubleUp Studio</span>
-        </a>
-        <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">MENU</button>
-      </div>
+    <div class="wrap site-header__bar">
+      <a class="brand" href="/" aria-label="더블업 스튜디오 홈">
+        <svg class="brand__mark" viewBox="0 0 209 100" aria-hidden="true" focusable="false"><path fill="var(--logo-a,currentColor)" fill-rule="evenodd" d="M0 0H50A50 50 0 0 1 50 100H0ZM11.99 50.84L39.99 24.84A12.5 12.5 0 0 1 57.01 24.84L85.01 50.84A12.5 12.5 0 0 1 67.99 69.16L48.5 51.06L29.01 69.16A12.5 12.5 0 0 1 11.99 50.84ZM109 0H209V50A50 50 0 0 1 109 50ZM122.49 50.84L150.49 24.84A12.5 12.5 0 0 1 167.51 24.84L195.51 50.84A12.5 12.5 0 0 1 178.49 69.16L159 51.06L139.51 69.16A12.5 12.5 0 0 1 122.49 50.84Z"/><path fill="var(--logo-e,transparent)" d="M11.99 50.84L39.99 24.84A12.5 12.5 0 0 1 57.01 24.84L85.01 50.84A12.5 12.5 0 0 1 67.99 69.16L48.5 51.06L29.01 69.16A12.5 12.5 0 0 1 11.99 50.84ZM122.49 50.84L150.49 24.84A12.5 12.5 0 0 1 167.51 24.84L195.51 50.84A12.5 12.5 0 0 1 178.49 69.16L159 51.06L139.51 69.16A12.5 12.5 0 0 1 122.49 50.84Z"/></svg>
+        <svg class="brand__word" viewBox="0 -46 410 152" aria-hidden="true" focusable="false"><path fill="currentColor" d="M0 -30h70v22h-70ZM0 -30h24v116h-24ZM0 64h70v22h-70ZM98 -44h24v148h-24ZM50 17h62v22h-62ZM150 -44h22v56h-22ZM238 -44h22v56h-22ZM150 -27h110v14h-110ZM150 -2h110v14h-110ZM142 21h126v16h-126ZM150 49h110v14h-110ZM238 49h22v34h-22ZM150 69h110v14h-110ZM150 69h22v35h-22ZM150 90h110v14h-110ZM356 -16h44v22h-44ZM286 -5a39 39 0 1 1 78 0a39 39 0 1 1 -78 0ZM309 -5a16 16 0 1 0 32 0a16 16 0 1 0 -32 0ZM386 -44h24v92h-24ZM302 56h22v48h-22ZM386 56h24v48h-24ZM302 68h108v14h-108ZM302 90h108v14h-108Z"/></svg>
+      </a>
       <nav class="site-nav" id="site-nav" data-open="false" aria-label="주 메뉴">
         <ul>
-          <li><a href="/">홈</a></li>
-          <li><a href="/games/">Games</a></li>
-          <li><a href="/about/">About</a></li>
-          <li><a href="/contact/">Contact</a></li>
-          <li><a href="/privacy/">Privacy</a></li>
+          <li><a href="/games/">게임</a></li>
+          <li><a href="/about/">스튜디오</a></li>
+          <li><a href="/contact/">문의</a></li>
         </ul>
       </nav>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="메뉴"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 8h16"/><path d="M4 16h16"/></svg></button>
     </div>
   </header>
 
   <main id="main">
-    <section class="hero hero--center">
+    <section class="page-hero">
       <div class="wrap">
-        <p class="eyebrow">Error 404</p>
-        <h1 class="caret" style="font-size:clamp(2.5rem,12vw,5rem)">404</h1>
-        <p class="lead hero__sub">
-          게임 오버. 요청하신 페이지를 찾을 수 없습니다.<br />
-          주소가 바뀌었거나 삭제된 페이지일 수 있어요.
-        </p>
+        <h1>게임 오버</h1>
+        <p class="lead">요청하신 페이지를 찾을 수 없습니다. 주소가 바뀌었거나 삭제된 페이지일 수 있어요.</p>
+        <p class="lead" lang="en">404. We can’t find that page. It may have moved or been removed.</p>
         <div class="btn-row mt-2">
-          <a class="btn btn--solid" href="/">홈으로 돌아가기</a>
+          <a class="btn btn--solid" href="/">한 판 더, 홈으로</a>
           <a class="btn btn--ghost" href="/games/">게임 보러가기</a>
+          <a class="btn btn--ghost" href="/en/" hreflang="en" lang="en">English home</a>
         </div>
       </div>
+      <!-- 여기서만 눈을 뒤집습니다: ^^ → vv -->
+      <div class="page-hero__peek" aria-hidden="true"><svg viewBox="0 0 209 100" focusable="false"><path fill="currentColor" d="M0 0H50A50 50 0 0 1 50 100H0ZM109 0H209V50A50 50 0 0 1 109 50Z"/><path fill="var(--logo-e,currentColor)" transform="matrix(1 0 0 -1 0 96)" d="M11.99 50.84L39.99 24.84A12.5 12.5 0 0 1 57.01 24.84L85.01 50.84A12.5 12.5 0 0 1 67.99 69.16L48.5 51.06L29.01 69.16A12.5 12.5 0 0 1 11.99 50.84ZM122.49 50.84L150.49 24.84A12.5 12.5 0 0 1 167.51 24.84L195.51 50.84A12.5 12.5 0 0 1 178.49 69.16L159 51.06L139.51 69.16A12.5 12.5 0 0 1 122.49 50.84Z"/></svg></div>
     </section>
   </main>
 
-  <!-- ============================== footer ============================== -->
   <footer class="site-footer">
     <div class="wrap">
-      <div class="site-footer__legal" style="margin-top:0; border:0; padding-top:0">
-        <span>&copy; <span data-year>2026</span> DoubleUp Studio. All rights reserved.</span>
-        <ul class="social" aria-label="DoubleUp Studio 소셜 채널">
-          <li><a href="https://www.youtube.com/@doubleup_studio" target="_blank" rel="noopener" aria-label="YouTube"><svg aria-hidden="true" focusable="false"><use href="/assets/img/social.svg#youtube"></use></svg></a></li>
-          <li><a href="https://www.tiktok.com/@doubleup_studio" target="_blank" rel="noopener" aria-label="TikTok"><svg aria-hidden="true" focusable="false"><use href="/assets/img/social.svg#tiktok"></use></svg></a></li>
-          <li><a href="https://www.instagram.com/doubleup_studio/" target="_blank" rel="noopener" aria-label="Instagram"><svg aria-hidden="true" focusable="false"><use href="/assets/img/social.svg#instagram"></use></svg></a></li>
-          <li><a href="/discord/" target="_blank" rel="noopener" aria-label="Discord"><svg aria-hidden="true" focusable="false"><use href="/assets/img/social.svg#discord"></use></svg></a></li>
-        </ul>
-        <span class="arcade" style="font-size:.6rem">DOUBLEUPSTUDIO.COM</span>
+      <div class="site-footer__grid">
+        <div>
+          <p class="site-footer__say">가볍게 시작해서,<br />재미는 두 배로.</p>
+          <a class="site-footer__mail" href="mailto:contact@doubleupstudio.com">contact@doubleupstudio.com</a>
+        </div>
+        <div class="site-footer__links">
+          <ul>
+            <li><a href="/">홈</a></li>
+            <li><a href="/games/">게임</a></li>
+            <li><a href="/about/">스튜디오</a></li>
+            <li><a href="/contact/">문의</a></li>
+          </ul>
+          <ul class="social" aria-label="더블업 스튜디오 채널">
+            <li><a href="https://www.youtube.com/@doubleup_studio" target="_blank" rel="noopener" aria-label="YouTube"><svg aria-hidden="true" focusable="false"><use href="/assets/img/social.svg#youtube"></use></svg></a></li>
+            <li><a href="https://www.tiktok.com/@doubleup_studio" target="_blank" rel="noopener" aria-label="TikTok"><svg aria-hidden="true" focusable="false"><use href="/assets/img/social.svg#tiktok"></use></svg></a></li>
+            <li><a href="https://www.instagram.com/doubleup_studio/" target="_blank" rel="noopener" aria-label="Instagram"><svg aria-hidden="true" focusable="false"><use href="/assets/img/social.svg#instagram"></use></svg></a></li>
+            <li><a href="/discord/" target="_blank" rel="noopener" aria-label="Discord"><svg aria-hidden="true" focusable="false"><use href="/assets/img/social.svg#discord"></use></svg></a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="site-footer__legal">
+        <span>&copy; <span data-year>2027</span> DoubleUp Studio</span>
+        <a href="/privacy/">개인정보처리방침</a>
+        <a href="/privacy/en/" hreflang="en" lang="en">Privacy Policy</a>
       </div>
     </div>
   </footer>
 
-  <script src="/assets/js/site.js?v=20260923" defer></script>
+  <script src="/assets/js/site.js?v=2027010201" defer></script>
 </body>
 </html>
