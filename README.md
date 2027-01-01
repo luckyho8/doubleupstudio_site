@@ -14,41 +14,30 @@ GitHub Pages가 `main` 브랜치 루트를 그대로 서빙합니다.
 
 ## 구조
 
-한국어가 기본 주소이고, 영어는 같은 주소 뒤에 `en/`을 붙입니다.
-
 ```
 .
-├── index.html · en/                 홈 (첫 화면이 곧 벽돌깨기 — 아래 참고)
-├── games/ · games/en/               게임 목록
-├── games/sortini/ · en/             소르티니
-├── games/energypang/ · en/          에너지팡
-├── games/mazehold/ · en/            메이즈홀드 게임 가이드
-│   ├── guide/ · rewards/            초보 가이드, 보상 모아보기 (각각 en/)
-│   └── probability/ · delete-account/   확률 정보, 계정 삭제 안내 (각각 en/)
-├── about/ · about/en/               스튜디오 소개
-├── contact/ · contact/en/           문의
-├── privacy/ · privacy/en/           개인정보처리방침
-├── discord/                         Discord 초대로 넘겨 주는 주소
-├── 404.html
+├── index.html              홈 (플레이어블 히어로 — 아래 참고)
+├── games/index.html        게임 목록
+├── about/index.html        스튜디오 소개
+├── contact/index.html      문의
+├── privacy/index.html      개인정보처리방침 (한국어)
+├── privacy/en/index.html   Privacy Policy (English)
+├── 404.html                404 페이지
 ├── assets/
-│   ├── css/style.css                모든 페이지가 쓰는 스타일
-│   ├── css/home.css                 홈 첫 화면 전용
-│   ├── js/site.js                   메뉴 열고 닫기, 이름 이야기, 푸터 연도
-│   ├── js/hero.js                   홈 첫 화면 게임
-│   └── img/                         로고(favicon · logo-mark · logo-wordmark), 공유 그림(og · og-en), 게임 그림
-├── doubleupstudio_logo_01.png       2026년 로고 (옛 링크 미리보기용으로 유지)
-├── doubleupstudio_logo_02.png       2026년 로고 (옛 링크 미리보기용으로 유지)
+│   ├── css/style.css       전체 페이지가 공유하는 유일한 스타일시트
+│   ├── js/site.js          모바일 메뉴 토글, 푸터 연도
+│   ├── js/hero-game.js     홈 전용 캔버스 슈터 (아래 참고)
+│   └── img/                로고 파생 이미지 (워드마크 / 마크 / 파비콘)
+├── doubleupstudio_logo_01.png   원본 로고 (OG 이미지용으로 유지)
+├── doubleupstudio_logo_02.png   원본 로고 (OG 이미지용으로 유지)
 ├── CNAME
 ├── robots.txt
 └── sitemap.xml
 ```
 
 헤더와 푸터는 빌드 도구가 없으므로 각 HTML 파일에 그대로 복사되어 있습니다.
-메뉴를 바꿀 때는 메뉴가 있는 페이지(홈, 게임 목록, 스튜디오, 문의, 개인정보처리방침의 한국어 · 영어판과 `404.html`)를 함께 수정하세요.
-게임 페이지에는 메뉴 없이 로고와 언어 선택만 있습니다.
-
-`/games/mazehold/`, `/games/mazehold/probability/`, `/games/mazehold/delete-account/`, `/contact/`, `/discord/`는
-게임과 스토어가 여는 주소라 옮기지 않습니다.
+메뉴를 바꿀 때는 6개 페이지(`index`, `games`, `about`, `contact`, `privacy`,
+`privacy/en`)와 `404.html`을 함께 수정하세요.
 
 ## 로컬에서 보기
 
@@ -60,21 +49,17 @@ python -m http.server 8000
 
 `http://localhost:8000` 접속.
 
-## 디자인
-
-- 흰 종이에 검은 글자, 굵은 글자와 2.5px 선이 기본입니다. 페이지마다 색 한 벌을 입습니다.
-  `<body class="w-…">`로 고르며 `w-paper`, `w-coral`, `w-yellow`, `w-pink`, `w-green`, 게임용 `w-sortini`, `w-mazehold`, `w-energypang`이 있습니다.
-  색은 `style.css` 맨 위의 `--w-bg`(바탕), `--w-fg`(글자), `--w-acc`(로고와 강조), `--soft`(옅은 상자) 등으로 정합니다.
-- 로고는 D와 U가 나란히 서면 웃는 얼굴이 되는 그림입니다. 눈은 뚫려 있어 바탕색이 비치고, 주황 바탕에서만 검은색으로 채웁니다.
-  주황은 `#ff5b36`, 검정은 `#14121a`. D와 U는 늘 같은 색으로 씁니다.
-- CSS나 JS를 고치면 모든 페이지의 `?v=` 번호를 올립니다(브라우저에 남은 옛 파일 때문).
-
 ## 자주 하는 작업
 
 ### 게임 추가
 
-`games/index.html`과 `games/en/index.html`에서 `<a class="game-card …">` 블록을 복사해 내용을 바꾸고,
-홈(`index.html`, `en/index.html`)의 `.games-row`에도 같은 게임을 넣습니다. 새 게임 색은 `style.css` 위쪽에 `.w-게임이름`으로 추가합니다.
+`games/index.html`에서 `<article class="game-card">` 블록을 복사해 내용을 바꾸고,
+비어 있는 `game-card--empty` 슬롯을 하나 지웁니다. 홈의 미리보기 카드도 같이 갱신하세요.
+
+### 게임 출시 반영
+
+`games/index.html`의 `game:sortini` 주석 블록에 순서가 적혀 있습니다.
+스크린샷 교체 → 상태 태그 변경 → 스토어 링크 주석 해제.
 
 ### AdMob 도입
 
@@ -82,18 +67,31 @@ python -m http.server 8000
 교체용 문안이 들어 있습니다. `privacy/en/index.html`도 동일하게 수정하고,
 Play Console 데이터 보안 양식과 App Store Connect 개인정보 라벨도 함께 갱신해야 합니다.
 
-## 홈 첫 화면 「말하면, 게임이 됩니다」
+## 플레이어블 히어로 (홈)
 
-입력창에 말을 보내면 보내기 단추가 공이 되고, 제목 글자가 벽돌이 되고, 입력창이 채가 되는 벽돌깨기입니다.
-바닐라 JS 파일 하나(`assets/js/hero.js`), 의존성과 서버 없음.
+홈 첫 화면은 로켓(로고) 슈터 미니게임입니다. 바닐라 JS 단일 파일
+`assets/js/hero-game.js`, 의존성·백엔드 없음. 핵심 설계:
 
-- **시작은 방문자가 정함.** 보내기 단추(또는 Enter)를 누르기 전에는 혼자 시연만 돌고, 스크롤은 가로채지 않습니다.
-- **말에 따라 바뀜.** "공 두 배로", "젤리처럼", "밤으로", "고양이로" 같은 정해 둔 말에 반응합니다. 실제 AI를 부르지 않습니다.
-- **멈추기와 나가기**: 머리말의 멈춤 단추(또는 Esc)로 멈추고 ✕로 나갑니다. 화면 밖으로 스크롤하거나 탭을 벗어나면 저절로 멈춥니다.
-- **JS가 없거나 움직임 줄이기를 켠 경우**에도 제목과 소개 글은 HTML 그대로 보입니다.
-- 최고 점수와 소리 설정은 방문자 브라우저의 localStorage(`dus-best-word`, `dus-mute`)에만 남습니다.
-- 디버그: 콘솔에서 `__hero` (`__hero.info()`, `__hero.step(밀리초)`, `__hero.say("밤으로")`).
+- **스크롤은 절대 가로채지 않음.** 게임→홈 전환은 scrollY를 읽어 sticky 스테이지에
+  transform을 입히는 스크롤 연동 방식(중간 40~60% 구간에서 멈춤 plateau).
+  `.game-track`(250vh 활주로) + `.page-body`(margin-top:-100svh)가 커튼 효과를 만듭니다.
+- **진입은 옵트인.** 데스크탑 PRESS START(또는 Enter), 모바일 TAP TO PLAY.
+  시작 전엔 어트랙트 모드(자동 비행·발사)이고 터치·스크롤이 100% 네이티브입니다.
+- **모바일 조작**: 한 손가락 상대 드래그 + 상시 오토파이어. 플레이 중에만
+  스테이지에 `touch-action:none` + pull-to-refresh 차단이 걸리고, 손을 떼면
+  일시정지 오버레이(RESUME / 홈 보기)가 뜹니다.
+- **이탈 경로 3중화**: HP 0 게임오버(+부드러운 자동 스크롤 1회), HUD의 EXIT ▼,
+  ESC. SKIP ▼ 링크는 상시 표시.
+- **파괴 요소**: h1 글자(span.glyph)와 픽셀 별을 총알로 부술 수 있고 8초 후 재생성.
+- **폴백**: JS 미로드 / `prefers-reduced-motion` → 정적 히어로 그대로.
+  콘텐츠는 전부 첫 바이트부터 실제 HTML(SEO/LCP는 h1 텍스트 담당).
+- 베스트 스코어는 localStorage(`dus-best`), 음소거는 `dus-mute`.
+- 디버그: 콘솔에서 `__dusGame` (state/score/tick(n)/start()/exit()).
 
 ## 폰트
 
-**Wanted Sans**(SIL OFL) 하나만 씁니다. jsDelivr에서 쓰는 글자 조각만 내려받습니다.
+- **Galmuri11** (SIL OFL) — 한글 픽셀 폰트, jsDelivr CDN
+- **Press Start 2P** (SIL OFL) — 라틴 전용 액센트, Google Fonts
+
+본문은 시스템 폰트 스택을 쓰고, 픽셀 폰트는 제목·버튼·라벨에만 적용해
+가독성과 로딩 무게를 맞췄습니다.
